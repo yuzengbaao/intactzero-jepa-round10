@@ -6,6 +6,7 @@
 
 
 - 生成时点：2027-01-01T09:00:00+08:00
+- 重算时点：2027-01-01T11:10:40+08:00（按第四版论文 v4 重算 01_paper 三件指纹；其余条目未改）
 - 资产根：`<WORK>/DELIVERY_20270101/`
 - 源目录（只读保留，未改）：`<WORK>/REWRITE_20261230/`
 - 全量文件数：148（不含各 INDEX.md 与根级两份说明）
@@ -35,7 +36,7 @@ DELIVERY_20270101/
 
 | 目录 | 文件数 | 说明 |
 |---|---|---|
-| `01_paper/` | 4 | 终版论文：源稿 v3 + 渲染 PDF + 渲染中间件 + 主线图 |
+| `01_paper/` | 4 | 终版论文：源稿 v4 + 渲染 PDF + 渲染中间件 + 主线图 |
 | `02_repro_pkg/` | 2 | 复现包：仅描述符 manifest.json + 归档 tar.gz（硬链接） |
 | `03_evidence/` | 105 | 证据件：复算/校验/矩阵/核对/清理/移出留档全量（105 件） |
 | `04_verify/` | 33 | 可执行校验件：五项校验脚本 + 结构复算脚本 + 渲染/自检脚本 + 正负对照 |
@@ -47,9 +48,9 @@ DELIVERY_20270101/
 
 | # | 相对路径 | 字节数 | sha256 | 用途 |
 |---|---|---|---|---|
-| 1 | `01_paper/PAPER_ROUND10_REWRITE_v3.html` | 69955 | `dbe520af9ba4dff5f7758492ba1570ee643bb548c4854a9f9da3339e5a9e2c3b` | v3 渲染中间件（md→html→pdf 链的中间产物） |
-| 2 | `01_paper/PAPER_ROUND10_REWRITE_v3.md` | 57018 | `4b2051f34996e9ebd3eb058db8e441dfd7fd35784f899b1f75aa8d317714bc97` | 终版论文源稿（v3），sha256 前半 4b2051f34996e9eb；六项结构复算对象 |
-| 3 | `01_paper/PAPER_ROUND10_REWRITE_v3.pdf` | 1641239 | `fd0accc0224404d86c242c83c6cbc21b6a09ad3280ddcc8f3f507014d01d14a9` | 终版论文渲染件（18 页 A4），字节 1,641,239 |
+| 1 | `01_paper/PAPER_ROUND10_REWRITE_v4.html` | 72214 | `1b66d5ffd7cd6610b7c57918ab548611ee364ea428ce26fbb05bff21bd4b898b` | v4 渲染中间件（md→html→pdf 链的中间产物） |
+| 2 | `01_paper/PAPER_ROUND10_REWRITE_v4.md` | 59097 | `1aadbb635b7a101a3433c073fc1e6944cfa16abd7311892f062dfa66a0d742c7` | 终版论文源稿（v4），sha256 前半 1aadbb635b7a101a；六项结构复算对象 |
+| 3 | `01_paper/PAPER_ROUND10_REWRITE_v4.pdf` | 1663881 | `d35e4faa94d9984d742e3511e8661785d8943360d4c8011e7efb22aedae18d9f` | 终版论文渲染件（18 页 A4），字节 1,663,881 |
 | 4 | `01_paper/figures/fig1_main_result.png` | 136582 | `7111e0f549990c4a5d64cdc6a7db1e87c9ed3b41c5e32d074a017a0c71edfa7c` | 论文图 1（主线图）图像源文件 |
 
 ### 02_repro_pkg（2 件）
