@@ -6,7 +6,7 @@
 
 
 > 资产根：`<WORK>/DELIVERY_20270101/`
-> 生成时点：2027-01-01T09:00:00+08:00
+> 生成时点：2027-01-01T09:00:00+08:00 ｜ 重算：2027-01-01T11:10:40+08:00（按 v4）
 > 本指南里的每一条命令都在本次交付里**原样跑过**，真实输出贴在命令下方；未在本指南重跑的项单独标注。
 
 ```bash
@@ -37,10 +37,10 @@ find 0[1-5]_* -type f ! -name INDEX.md -print0 | sort -z | xargs -0 sha256sum | 
 03_evidence files=105 rows=105
 04_verify files=33 rows=33
 05_cognition files=4 rows=4
-8b77222e283f3df626f075f20dd3e97ca0d3f8538a4301d14076b43b5ff677e2  -
+781e57d1579898bce8e22f0b9ee40de6c0b7c1b34e85c68ee2e4726ac35b1887  -
 ```
 
-**判据**：五个目录的 `files == rows`（每目录 INDEX 行数等于文件数，共 148 件，不含 INDEX 与根级两份说明）；根级汇总哈希 `8b77222e…` 必须等于上一行输出。该哈希绑定了本交付时点；任何增删文件都会变。
+**判据**：五个目录的 `files == rows`（每目录 INDEX 行数等于文件数，共 148 件，不含 INDEX 与根级两份说明）；根级汇总哈希 `781e57d1…` 必须等于上一行输出。该哈希绑定了本交付时点；任何增删文件都会变。
 
 逐件核对（逐行解析五个 INDEX 的 路径/字节/sha256 并与磁盘实算比对）：
 
@@ -72,22 +72,22 @@ cd "$P/01_paper" && find . -type f ! -name INDEX.md -print0 | sort -z | xargs -0
 ```bash
 cd "$P/01_paper"
 /usr/bin/python3.10 ../04_verify/recompute_structure.py \
-  --md PAPER_ROUND10_REWRITE_v3.md --json-out /tmp/recompute_check.json
+  --md PAPER_ROUND10_REWRITE_v4.md --json-out /tmp/recompute_check.json
 echo "RC=$?"
 ```
 
 **真实输出**
 
 ```
-md: <WORK>/DELIVERY_20270101/01_paper/PAPER_ROUND10_REWRITE_v3.md
+md: <WORK>/DELIVERY_20270101/01_paper/PAPER_ROUND10_REWRITE_v4.md
 baseline body_cjk=19723 -> limit=11833
   h2_count               value=13       INFO
-  h3_count               value=16       INFO
-  results_subsections    value=8        PASS (thr <= 8)
+  h3_count               value=15       INFO
+  results_subsections    value=7        PASS (thr <= 8)
   table_rows             value=74       PASS (thr <= 120)
-  body_cjk               value=7461     PASS (thr <= 11833)
+  body_cjk               value=7960     PASS (thr <= 11833)
   images                 value=1        PASS (thr >= 1)
-  abstract_cjk           value=260      PASS (thr <= 300)
+  abstract_cjk           value=285      PASS (thr <= 300)
   leak_hits              value=0        PASS (thr == 0)
 overall_pass=True exit_code=0
 RC=0
@@ -97,14 +97,14 @@ RC=0
 
 | 量 | 旧稿基线 | 阈值 | 本次读数 | 判定 |
 |---|---|---|---|---|
-| 结果章子节数 | 21 | ≤ 8 | 8 | PASS |
+| 结果章子节数 | 21 | ≤ 8 | 7 | PASS |
 | 表格行数（`^|`） | 222 | ≤ 120 | 74 | PASS |
-| 正文字数（不含附录与参考文献） | 19723 | ≤ 旧稿 60% = 11833 | 7461 | PASS |
+| 正文字数（不含附录与参考文献） | 19723 | ≤ 旧稿 60% = 11833 | 7960 | PASS |
 | 图片数 | 0 | ≥ 1 | 1 | PASS |
-| 摘要字数 | — | ≤ 300 | 260 | PASS |
+| 摘要字数 | — | ≤ 300 | 285 | PASS |
 | 匿名化泄露命中 | ≥ 2 | = 0 | 0 | PASS |
 
-**加分自检（PDF）**：`/usr/bin/python3.10 ../04_verify/check_v3.py` 读 PDF 的页数/每页解码/CJK 字体/图片数；本轮 PDF 页数为 18（`pymupdf` 直读：`pdf_pages= 18`）。
+**加分自检（PDF）**：本轮 PDF 页数为 18（`pymupdf` 直读：`pdf_pages= 18`；第 1 页 chars=1674；`pages_with_U+FFFD= none`）。注：`04_verify/check_v3.py` 为 v3 专用自检脚本（历史件），不适用于 v4。
 **判据**：`RC=0`、`overall_pass=True`、六项 `PASS` 与上表逐项一致。
 
 ---
@@ -140,7 +140,7 @@ json-out: /tmp/verify_check.json
 RC=0
 ```
 
-耗时约 21 s（`time` 实测 real 0m20.925s）。
+耗时约 25 s（`time` 实测 real 0m24.986s）。
 
 **阴性对照（证明校验器有判别力，不是全放行）**
 
@@ -268,8 +268,8 @@ REGRESSIONS(0->1 vs v6): []
 
 ```bash
 cd "$P"
-sha256sum 02_repro_pkg/REPRO_PKG.tar.gz 01_paper/PAPER_ROUND10_REWRITE_v3.md 01_paper/PAPER_ROUND10_REWRITE_v3.pdf
-stat -c '%s %n' 02_repro_pkg/REPRO_PKG.tar.gz 01_paper/PAPER_ROUND10_REWRITE_v3.pdf
+sha256sum 02_repro_pkg/REPRO_PKG.tar.gz 01_paper/PAPER_ROUND10_REWRITE_v4.md 01_paper/PAPER_ROUND10_REWRITE_v4.pdf
+stat -c '%s %n' 02_repro_pkg/REPRO_PKG.tar.gz 01_paper/PAPER_ROUND10_REWRITE_v4.pdf
 stat -c '%i %h %n' 02_repro_pkg/REPRO_PKG.tar.gz ../REWRITE_20261230/REPRO_PKG.tar.gz
 ```
 
@@ -277,15 +277,15 @@ stat -c '%i %h %n' 02_repro_pkg/REPRO_PKG.tar.gz ../REWRITE_20261230/REPRO_PKG.t
 
 ```
 0703c770f43a12f2a300344272a1e0b59d08fd5f0e1f03e0809b87ac74af0d2e  02_repro_pkg/REPRO_PKG.tar.gz
-4b2051f34996e9ebd3eb058db8e441dfd7fd35784f899b1f75aa8d317714bc97  01_paper/PAPER_ROUND10_REWRITE_v3.md
-fd0accc0224404d86c242c83c6cbc21b6a09ad3280ddcc8f3f507014d01d14a9  01_paper/PAPER_ROUND10_REWRITE_v3.pdf
+1aadbb635b7a101a3433c073fc1e6944cfa16abd7311892f062dfa66a0d742c7  01_paper/PAPER_ROUND10_REWRITE_v4.md
+d35e4faa94d9984d742e3511e8661785d8943360d4c8011e7efb22aedae18d9f  01_paper/PAPER_ROUND10_REWRITE_v4.pdf
 881923879 02_repro_pkg/REPRO_PKG.tar.gz
-1641239 01_paper/PAPER_ROUND10_REWRITE_v3.pdf
+1663881 01_paper/PAPER_ROUND10_REWRITE_v4.pdf
 1689883 2 02_repro_pkg/REPRO_PKG.tar.gz
 1689883 2 ../REWRITE_20261230/REPRO_PKG.tar.gz
 ```
 
-**判据**：tar = 881,923,879 B / `0703c770…`；论文 md = `4b2051f3…`；PDF = 1,641,239 B / `fd0accc0…`；同 inode（1689883）、链接数 2 → 是硬链接，不是复制件（`df` 未因 tar 减少）。
+**判据**：tar = 881,923,879 B / `0703c770…`；论文 md = `1aadbb63…`；PDF = 1,663,881 B / `d35e4faa…`；同 inode（1689883）、链接数 2 → 是硬链接，不是复制件（`df` 未因 tar 减少）。
 
 ---
 
@@ -299,7 +299,7 @@ fd0accc0224404d86c242c83c6cbc21b6a09ad3280ddcc8f3f507014d01d14a9  01_paper/PAPER
 | Lean 4 仓库（`jepa-fv`、`lean_refrozen_20261231`） | 外部仓，F1 脚本按环境变量 `LEAN_FV_DIR`/`LEAN_MIRROR_DIR` 读取 | `FAILURES.md`、`script_run_matrix_v7.json` env 段 |
 | round9 全资产树（6.2 GiB）、`ASSETS_ROUND9.json`（4.2 MB）、视频/帧 PNG | 三类承诺资产之外，按体积约定不入包 | `FAILURES.md §4` |
 | `P0-4_repro.md` / `round9_code.tar.gz` / `.sha256` | 打包产物在 round9 内也不存在（verify_p0_4 第 2–4 项 FAILED，已随脚本移出） | `FAILURES.md §1/§4` |
-| v1 / v2 旧稿（`PAPER_ROUND10_REWRITE.md`、`_v2.*`） | 留在源目录不入交付，避免版本歧义；交付只认 v3 | `../REWRITE_20261230/` |
+| v1 / v2 旧稿（`PAPER_ROUND10_REWRITE.md`、`_v2.*`） | 留在源目录不入交付，避免版本歧义；交付只认 v4 | `../REWRITE_20261230/` |
 | 网盘 / <HOST> / GitHub 三处异地副本 | 属另一条交付线，不在本资产根内；本根只证明本地可核 | 需另行核对（本节点 §4 已标未取证） |
 
 **注（环境依赖）**：`04_verify` 的脚本内部含指向源目录的绝对路径（`<WORK>/REWRITE_20261230`）；若只拿交付根到别的机器，先把 `../REWRITE_20261230/` 按其 tar 解包并改这两处路径（`recompute_structure.py` 的 `OLD_DRAFT_DEFAULT` 与 `verify_package.py` 的 `--pkg` 参数），再跑 §1/§2。
