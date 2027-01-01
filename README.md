@@ -1,7 +1,7 @@
 # intactzero-jepa-round10
 
 **论文**：《JEPA 的潜在空间预测是否参与决策：同种子配对消融下的通道承重与归因边界》
-（终版 v3；`01_paper/PAPER_ROUND10_REWRITE_v3.md` / `.pdf` / `.html`）
+（终版 v4；`01_paper/PAPER_ROUND10_REWRITE_v4.md` / `.pdf` / `.html`）
 
 **一句话结论**：在 SADL/INTACT 官方线 four_task seed3072 的四任务上做同 checkpoint、同种子、同 episodes 的 predictor-bypass 配对闭环消融（n=50，精确 McNemar），四任务均显著退化，且仓外计数 intact 每 solve 调用 predictor 5 次、bypass 0 次；据此**只**能支持「predictor 输出通道在决策闭环中被消费（通道承重）」，**不能**支持「预测参与决策」，也**不能**支持泛化成立（P10 Task D 15/16 无法分辨、M2 整体判死/不可判定、E4 保真度门 FAIL）。
 
@@ -15,9 +15,9 @@
 .
 ├── README.md
 ├── 01_paper/
-│   ├── PAPER_ROUND10_REWRITE_v3.md     源稿（Markdown，57,018 B）
-│   ├── PAPER_ROUND10_REWRITE_v3.pdf    渲染件（18 页，1,641,239 B）
-│   ├── PAPER_ROUND10_REWRITE_v3.html   渲染中间件（69,955 B）
+│   ├── PAPER_ROUND10_REWRITE_v4.md     源稿（Markdown，59,097 B）
+│   ├── PAPER_ROUND10_REWRITE_v4.pdf    渲染件（18 页，1,663,881 B）
+│   ├── PAPER_ROUND10_REWRITE_v4.html   渲染中间件（72,214 B）
 │   └── figures/fig1_main_result.png    主线图（136,582 B）
 └── 02_repro_pkg/
     ├── REPRO_PKG.tar.gz.part001..010   复现包分卷（9×90 MiB + 32,577,319 B）
@@ -44,21 +44,21 @@ cd intactzero-jepa-round10
 ### 1) 关键件指纹（不依赖任何脚本）
 
 ```bash
-sha256sum 01_paper/PAPER_ROUND10_REWRITE_v3.md \
-          01_paper/PAPER_ROUND10_REWRITE_v3.pdf \
-          01_paper/PAPER_ROUND10_REWRITE_v3.html \
+sha256sum 01_paper/PAPER_ROUND10_REWRITE_v4.md \
+          01_paper/PAPER_ROUND10_REWRITE_v4.pdf \
+          01_paper/PAPER_ROUND10_REWRITE_v4.html \
           01_paper/figures/fig1_main_result.png
-stat -c '%s %n' 01_paper/PAPER_ROUND10_REWRITE_v3.* 01_paper/figures/fig1_main_result.png
+stat -c '%s %n' 01_paper/PAPER_ROUND10_REWRITE_v4.* 01_paper/figures/fig1_main_result.png
 ```
 
 ```
-4b2051f34996e9ebd3eb058db8e441dfd7fd35784f899b1f75aa8d317714bc97  01_paper/PAPER_ROUND10_REWRITE_v3.md
-fd0accc0224404d86c242c83c6cbc21b6a09ad3280ddcc8f3f507014d01d14a9  01_paper/PAPER_ROUND10_REWRITE_v3.pdf
-dbe520af9ba4dff5f7758492ba1570ee643bb548c4854a9f9da3339e5a9e2c3b  01_paper/PAPER_ROUND10_REWRITE_v3.html
+1aadbb635b7a101a3433c073fc1e6944cfa16abd7311892f062dfa66a0d742c7  01_paper/PAPER_ROUND10_REWRITE_v4.md
+d35e4faa94d9984d742e3511e8661785d8943360d4c8011e7efb22aedae18d9f  01_paper/PAPER_ROUND10_REWRITE_v4.pdf
+1b66d5ffd7cd6610b7c57918ab548611ee364ea428ce26fbb05bff21bd4b898b  01_paper/PAPER_ROUND10_REWRITE_v4.html
 7111e0f549990c4a5d64cdc6a7db1e87c9ed3b41c5e32d074a017a0c71edfa7c  01_paper/figures/fig1_main_result.png
-57018 01_paper/PAPER_ROUND10_REWRITE_v3.md
-1641239 01_paper/PAPER_ROUND10_REWRITE_v3.pdf
-69955 01_paper/PAPER_ROUND10_REWRITE_v3.html
+59097 01_paper/PAPER_ROUND10_REWRITE_v4.md
+1663881 01_paper/PAPER_ROUND10_REWRITE_v4.pdf
+72214 01_paper/PAPER_ROUND10_REWRITE_v4.html
 136582 01_paper/figures/fig1_main_result.png
 ```
 
@@ -119,9 +119,9 @@ checked=4000 bad=0
 
 ### 4) 论文结构读数（交付时实测值，供核对）
 
-交付时由 `recompute_structure.py` 在 v3 源稿上实测（**该脚本未入库，见缺口**），读数为：
-结果章子节数 8（阈值 ≤8）、表格行数 74（≤120）、正文字数 7461（≤旧稿 60%=11833）、
-图片数 1（≥1）、摘要字数 260（≤300）、匿名化泄露命中 0（=0）。
+由 `04_verify_portable/recompute_structure.py` 在 v4 源稿上实测（本轮 rc=0），读数为：
+结果章子节数 7（阈值 ≤8）、表格行数 74（≤120）、正文字数 7960（≤旧稿 60%=11833）、
+图片数 1（≥1）、摘要字数 285（≤300）、匿名化泄露命中 0（=0）。
 拿到 md 后可用 `grep -c '^|'`、数 `##`/`###` 等自行做量级核对；
 PDF 页数 18（`pymupdf` 直读 `pdf_pages=18`）。
 
@@ -148,7 +148,7 @@ PDF 页数 18（`pymupdf` 直读 `pdf_pages=18`）。
 3. **Lean 4 仓库不随包**：`jepa-fv` 与 `lean_refrozen_20261231` 为外部仓，F1 脚本按环境变量
    `LEAN_FV_DIR` / `LEAN_MIRROR_DIR` 读取；缺这两个环境变量时 F1 的相应脚本读数不可复算。
 4. **round9 全资产树（6.2 GiB）、`ASSETS_ROUND9.json`、视频/帧 PNG** 按体积约定不入包；
-   `P0-4_repro.md` / `round9_code.tar.gz` 在打包时已不存在；v1/v2 旧稿只留源目录，本仓只认 v3。
+   `P0-4_repro.md` / `round9_code.tar.gz` 在打包时已不存在；v1/v2/v3 旧稿只留源目录，本仓只认 v4。
 
 **本仓库相比交付根少的东西（逐项说明，未自行放行）**
 
@@ -169,7 +169,7 @@ PDF 页数 18（`pymupdf` 直读 `pdf_pages=18`）。
 - 仓库：`https://github.com/yuzengbaao/intactzero-jepa-round10`（公开）
 - 复现包原包 sha256：`0703c770f43a12f2a300344272a1e0b59d08fd5f0e1f03e0809b87ac74af0d2e`（881,923,879 B）
 - 分卷：10 卷，单卷 ≤ 90 MiB；逐卷 sha256 见 `02_repro_pkg/PARTS.sha256`
-- 论文源稿 sha256：`4b2051f34996e9ebd3eb058db8e441dfd7fd35784f899b1f75aa8d317714bc97`
+- 论文源稿 sha256：`1aadbb635b7a101a3433c073fc1e6944cfa16abd7311892f062dfa66a0d742c7`
 - 无 LICENSE 文件；引用与再利用请保留出处与指纹。
 
 ---
@@ -180,4 +180,4 @@ PDF 页数 18（`pymupdf` 直读 `pdf_pages=18`）。
 
 替换原因与改动范围见根目录 `VERSION.md`。复现包内容未变，`02_repro_pkg/` 的十个分卷与 manifest 保持原样。
 
-注意：`05_index_sanitized/` 与 `VERIFY_GUIDE_sanitized.md` 里记录的文件指纹仍对应 v3 交付时的状态，尚未按 v4 重算；复现包本身的校验不受影响。
+已按 v4 重算：`05_index_sanitized/ASSET_INDEX.md`、五个目录 `INDEX.md`、`05_index_sanitized/VERIFY_GUIDE.md` 与根目录 `VERIFY_GUIDE_sanitized.md` 的论文指纹/结构读数已更新为 v4 实测值（2027-01-01 11:15）；复现包与 manifest 条目未变。
