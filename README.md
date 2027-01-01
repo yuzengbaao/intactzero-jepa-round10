@@ -171,3 +171,13 @@ PDF 页数 18（`pymupdf` 直读 `pdf_pages=18`）。
 - 分卷：10 卷，单卷 ≤ 90 MiB；逐卷 sha256 见 `02_repro_pkg/PARTS.sha256`
 - 论文源稿 sha256：`4b2051f34996e9ebd3eb058db8e441dfd7fd35784f899b1f75aa8d317714bc97`
 - 无 LICENSE 文件；引用与再利用请保留出处与指纹。
+
+---
+
+## 版本更新（2027-01-01）
+
+**当前发布版为 `01_paper/PAPER_ROUND10_REWRITE_v4`（md / pdf / html），v3 已被替换并从仓库移除（git 历史仍可追溯）。**
+
+替换原因与改动范围见根目录 `VERSION.md`。复现包内容未变，`02_repro_pkg/` 的十个分卷与 manifest 保持原样。
+
+注意：`05_index_sanitized/` 与 `VERIFY_GUIDE_sanitized.md` 里记录的文件指纹仍对应 v3 交付时的状态，尚未按 v4 重算；复现包本身的校验不受影响。
