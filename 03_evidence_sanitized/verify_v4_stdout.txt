@@ -1,0 +1,12 @@
+========================================================================
+verify_package.py  pkg=<WORK>/REWRITE_20261230/REPRO_PKG
+tar=<WORK>/REWRITE_20261230/REPRO_PKG.tar.gz
+========================================================================
+[P1] 完整性  PASS
+[P2] 可跑性  PASS
+[P3] 匿名化  PASS
+[P4] 校验   PASS
+[P5] 诚实   PASS
+------------------------------------------------------------------------
+OVERALL: PASS  (exit 0)
+json-out: <WORK>/REWRITE_20261230/evidence/verify_pkg_result_v4.json

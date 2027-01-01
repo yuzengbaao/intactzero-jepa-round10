@@ -1,0 +1,342 @@
+{
+  "schema": "path_bench/v1",
+  "generated_at": "2026-12-31T09:56:54+08:00",
+  "round": "20261231",
+  "purpose": "VPS<-><HOST> 三条通道双向实测吞吐，供 verify/pick_path.py 选路",
+  "test_file": {
+    "name": "bench12m.bin",
+    "bytes": 12582912,
+    "sha256": "4127cf563a5298af72d4279cfafd2df0a27da76f02eb4c73eb82b7ae49a9f40a"
+  },
+  "cap_s": 30,
+  "cap_note": "每条路径每个方向 30s 硬上限(进程组 SIGKILL)；未传完的按 已传字节/实耗 计，并标 timed_out=true",
+  "paths": {
+    "fast<HOST>": {
+      "label": "<HOST> 快通道 scp (ssh win11 → 跳板 <JUMP_IP> 反向隧道 2222 → <HOST>:22)",
+      "kind": "direct",
+      "protocol": "scp over ssh",
+      "directions": {
+        "VPS-><HOST>": {
+          "available": true,
+          "mbps_median": 2.249,
+          "mbps_min": 2.026,
+          "mbps_max": 2.262,
+          "samples_mbps": [
+            2.026,
+            2.249,
+            2.262
+          ],
+          "samples": [
+            {
+              "bytes": 12582912,
+              "sec": 5.924,
+              "mbps": 2.026
+            },
+            {
+              "bytes": 12582912,
+              "sec": 5.335,
+              "mbps": 2.249
+            },
+            {
+              "bytes": 12582912,
+              "sec": 5.304,
+              "mbps": 2.262
+            }
+          ],
+          "n": 3,
+          "sample_bytes": 12582912
+        },
+        "<HOST>->VPS": {
+          "available": true,
+          "mbps_median": 3.744,
+          "mbps_min": 3.635,
+          "mbps_max": 3.823,
+          "samples_mbps": [
+            3.744,
+            3.635,
+            3.823
+          ],
+          "samples": [
+            {
+              "bytes": 12582912,
+              "sec": 3.205,
+              "mbps": 3.744
+            },
+            {
+              "bytes": 12582912,
+              "sec": 3.301,
+              "mbps": 3.635
+            },
+            {
+              "bytes": 12582912,
+              "sec": 3.139,
+              "mbps": 3.823
+            }
+          ],
+          "n": 3,
+          "sample_bytes": 12582912
+        }
+      },
+      "overhead_s": 1.5,
+      "overhead_note": "ssh 握手+进程启动，对 <2MB 小件占主导"
+    },
+    "tailscale": {
+      "label": "Tailscale 直连 (ssh win11-slow → <TAILSCALE_IP>:22, 实测全走 DERP 中继)",
+      "kind": "direct",
+      "protocol": "scp over ssh",
+      "directions": {
+        "VPS-><HOST>": {
+          "available": true,
+          "mbps_median": 0.276,
+          "mbps_min": 0.221,
+          "mbps_max": 0.28,
+          "samples_mbps": [
+            0.221,
+            0.28,
+            0.276
+          ],
+          "samples": [
+            {
+              "bytes": 6979584,
+              "sec": 30.129,
+              "mbps": 0.221,
+              "timed_out": true
+            },
+            {
+              "bytes": 8847360,
+              "sec": 30.137,
+              "mbps": 0.28,
+              "timed_out": true
+            },
+            {
+              "bytes": 8716288,
+              "sec": 30.077,
+              "mbps": 0.276,
+              "timed_out": true
+            }
+          ],
+          "n": 3,
+          "sample_bytes": 12582912,
+          "note": "30s 硬上限下只传完部分(6-8.4MB/12MB)，mbps=已传字节/30s"
+        },
+        "<HOST>->VPS": {
+          "available": true,
+          "mbps_median": 0.126,
+          "mbps_min": 0.108,
+          "mbps_max": 0.139,
+          "samples_mbps": [
+            0.108,
+            0.126,
+            0.139
+          ],
+          "samples": [
+            {
+              "bytes": 3424256,
+              "sec": 30.121,
+              "mbps": 0.108,
+              "timed_out": true
+            },
+            {
+              "bytes": 3981312,
+              "sec": 30.117,
+              "mbps": 0.126,
+              "timed_out": true
+            },
+            {
+              "bytes": 4374528,
+              "sec": 30.101,
+              "mbps": 0.139,
+              "timed_out": true
+            }
+          ],
+          "n": 3,
+          "sample_bytes": 12582912,
+          "note": "30s 硬上限下只传完部分(3.3-4.2MB/12MB)，mbps=已传字节/30s"
+        }
+      },
+      "overhead_s": 1.5,
+      "overhead_note": "DERP 中继；ping 342ms"
+    },
+    "netdisk": {
+      "label": "百度网盘中继 (BaiduPCS-Go 上传 /orbit_relay → 对端下载两跳)",
+      "kind": "relay",
+      "protocol": "BaiduPCS-Go CLI x2",
+      "directions": {
+        "VPS-><HOST>": {
+          "available": true,
+          "mbps_median": 1.255,
+          "mbps_min": 1.193,
+          "mbps_max": 1.391,
+          "samples_mbps": [
+            1.193,
+            1.391,
+            1.255
+          ],
+          "samples": [
+            {
+              "bytes": 12582912,
+              "sec": 10.058,
+              "mbps": 1.193
+            },
+            {
+              "bytes": 12582912,
+              "sec": 8.626,
+              "mbps": 1.391
+            },
+            {
+              "bytes": 12582912,
+              "sec": 9.563,
+              "mbps": 1.255
+            }
+          ],
+          "n": 3,
+          "sample_bytes": 12582912,
+          "note": "端到端 = VPS 上传墙钟 + <HOST> 下载墙钟(两条 CLI 各自启动/校验开销已含在内)",
+          "legs": {
+            "vps_upload": {
+              "available": true,
+              "mbps_median": 2.549,
+              "mbps_min": 2.344,
+              "mbps_max": 2.554,
+              "samples_mbps": [
+                2.344,
+                2.554,
+                2.549
+              ],
+              "samples": [
+                {
+                  "bytes": 12582912,
+                  "sec": 5.12,
+                  "mbps": 2.344
+                },
+                {
+                  "bytes": 12582912,
+                  "sec": 4.699,
+                  "mbps": 2.554
+                },
+                {
+                  "bytes": 12582912,
+                  "sec": 4.708,
+                  "mbps": 2.549
+                }
+              ],
+              "n": 3,
+              "sample_bytes": 12582912
+            },
+            "<HOST>_download": {
+              "available": true,
+              "mbps_median": 2.472,
+              "mbps_min": 2.43,
+              "mbps_max": 3.056,
+              "samples_mbps": [
+                2.43,
+                3.056,
+                2.472
+              ],
+              "samples": [
+                {
+                  "bytes": 12582912,
+                  "sec": 4.938,
+                  "mbps": 2.43
+                },
+                {
+                  "bytes": 12582912,
+                  "sec": 3.927,
+                  "mbps": 3.056
+                },
+                {
+                  "bytes": 12582912,
+                  "sec": 4.855,
+                  "mbps": 2.472
+                }
+              ],
+              "n": 3,
+              "sample_bytes": 12582912
+            }
+          }
+        },
+        "<HOST>->VPS": {
+          "available": false,
+          "status": "未实测(不可用)",
+          "reason": "<HOST> 侧 BaiduPCS-Go 上传失败: '获取用户uk错误, 请确保登录信息包含了STOKEN' code 2 (ptoken 为空 → 取不到 UK)，2/2 复现；下载跳可用。",
+          "n": 0,
+          "samples": [],
+          "legs": {
+            "<HOST>_upload": null,
+            "vps_download": {
+              "available": true,
+              "mbps_median": 0.558,
+              "samples": [
+                {
+                  "bytes": 12582912,
+                  "sec": 21.497,
+                  "mbps": 0.558
+                }
+              ],
+              "n": 1,
+              "note": "仅这一跳单独实测(VPS 从网盘下载 12MB 用时 21.5s)；整条路径不可用"
+            }
+          }
+        }
+      },
+      "overhead_s": 2.0,
+      "overhead_note": "两条 CLI 各一次启动+md5/校验开销；e2e 实测值已含"
+    }
+  },
+  "probes": {
+    "tailscale_ping": {
+      "target": "<TAILSCALE_IP>",
+      "ok": true,
+      "relay": "DERP",
+      "rtt_ms": 342
+    },
+    "ssh_win11": {
+      "ok": true,
+      "route": "jump-host reverse tunnel 127.0.0.1:2222"
+    },
+    "ssh_win11_slow": {
+      "ok": true,
+      "route": "<TAILSCALE_IP>:22 / DERP"
+    },
+    "baidu_vps": {
+      "logged_in": true,
+      "upload_works": true,
+      "download_works": true,
+      "cli": "<HOME>/baidupcs-go-fixed"
+    },
+    "baidu_<HOST>": {
+      "logged_in": true,
+      "logged_in_evidence": "who 返回 uid 字段",
+      "upload_works": false,
+      "upload_error": "获取用户uk错误, 请确保登录信息包含了STOKEN (code 2)",
+      "download_works": true,
+      "cli": "<WINHOME>\\BaiduPCS-Go.exe (v4.0.2-dev)"
+    },
+    "disk_<HOST>": {
+      "D_drive_exists": false,
+      "relay_dir_used": "E:/_<HOST>_relay",
+      "note": "Get-PSDrive 只有 C/E/F/G/J/K，无 D:；旧 panrelay.sh 里硬编码的 D:\\BAIDU 已不存在"
+    }
+  },
+  "invalidated_samples": [
+    {
+      "path": "tailscale",
+      "direction": "VPS-><HOST>",
+      "bytes": 4767744,
+      "sec": 41.518,
+      "why": "cap 未生效(p.kill 只杀 scp，ssh 子进程续传)，时长口径不可比，剔除不计入 n"
+    },
+    {
+      "path": "tailscale",
+      "direction": "<HOST>->VPS",
+      "bytes": 4669440,
+      "sec": 30.805,
+      "why": "同上"
+    }
+  ],
+  "notes": [
+    "两侧 <HOST> read/write 均核对: scp 完整 12582912 字节 = 本地 stat 一致；netdisk 下载 SIZE=12582912。",
+    "旧技能读数(2026-09-27): scp 0.29MB/s、VPS 上传 3.44、VPS 下载 0.074、<HOST> 上传 9.83。今天复测: 快通道 scp 2.2-3.8MB/s、VPS 上传 2.55、VPS 下载 0.558、<HOST> 上传不可用 —— 一律以本文件实测为准，旧值只作对照。",
+    "VPS-><HOST> 三条路都可用；<HOST>->VPS 网盘路今天不可用(<HOST> 上传取 UK 失败)，不是测速问题而是凭证/登录态问题。"
+  ]
+}

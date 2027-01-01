@@ -1,0 +1,1002 @@
+{
+  "pkg": "<WORK>/REWRITE_20261230/REPRO_PKG",
+  "tar": "<WORK>/REWRITE_20261230/REPRO_PKG.tar.gz",
+  "generated_at": "2026-12-31T09:37:10+08:00",
+  "interpreter": "/usr/bin/python3.10",
+  "python": "3.10.12",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "overall": "PASS",
+  "exit_code": 0,
+  "checks": {
+    "P1": {
+      "name": "完整性",
+      "status": "PASS",
+      "fails": [],
+      "manifest_files": 861,
+      "checked_files": 861,
+      "missing_files": [],
+      "unlisted_files": [],
+      "notes": []
+    },
+    "P2": {
+      "name": "可跑性",
+      "status": "PASS",
+      "fails": [],
+      "readme": "README.md",
+      "readme_declared_steps": [
+        "- 本包只做「读已落盘 JSON」的复算，**不需要 GPU**。",
+        "| GPU | 不需要（`CUDA_VISIBLE_DEVICES` 置空亦不影响） |",
+        "| # | 步骤 / 文件 | 需 GPU 或需外部资产 | 包内实测 |",
+        "| 1 | `U1/recompute_u1.py` | **需 GPU**（24 GiB 显存）+ torch/torchvision/h5py/einops | rc=1（ModuleNotFoundError: torch） |",
+        "| 6 | `reproduce_all.sh` 的 29 步全链 | **需外部资产**：round9 全树 6.2 GiB + 242 GiB H5 + 8 个需 GPU/外部资产步骤 | 未在包内重跑（原文保留供对照） |",
+        "| 7 | `PAPER_RULES/patches/verify_p0_4.py` | **需外部资产**：P0-4 补丁 `P0-4_repro.md`、`round9_code.tar.gz/.sha256` 等打包产物 | rc=1，`P0_4_VERIFY_RC=1` |",
+        "> 下表逐条列出其余 53 个脚本的分类（`可跑` / `需 GPU` / `需外部依赖` / `输入未随包提供`）；",
+        "| 47 | `U1/recompute_u1.py` | 需 GPU + 需外部依赖（torch、torchvision、h5py、einops） | 实跑 rc=1（ModuleNotFoundError） |",
+        "合计 **53** 个复算脚本：`可跑` 11 个、`需 GPU` 1 个、`需外部依赖` 6 个、`输入未随包提供` 35 个；另有 11 个支持模块（.py，非独立入口）在表末逐条列出。"
+      ],
+      "entry": "run_all.py",
+      "entry_source": "manifest.entry",
+      "import_audit": {
+        "allowed_third_party": [
+          "numpy",
+          "scipy"
+        ],
+        "problems": [],
+        "scope": "single-entry"
+      },
+      "script_class_table": {
+        "required": 64,
+        "rows": 64,
+        "missing": [],
+        "extra": [],
+        "duplicates": []
+      },
+      "run": {
+        "rc": 0,
+        "duration_s": 5.176,
+        "stdout_tail": "========================================================================\nrun_all.py —— 复现包单入口（Python 3.10.12）\n  依赖探测: numpy=2.2.6, scipy=1.15.3; CUDA_VISIBLE_DEVICES=''\n  pkg root: <HOME>/.hermes/cache/scratch/verify_pkg_7bxcwgb6/pkg\n  说明: 本入口只做包级复算（S1-S3）；round9 各卡 verify 脚本需未随包提供的输入，不在可跑范围（见 README.md / FAILURES.md）\n------------------------------------------------------------------------\nS1 包完整性（manifest 逐项 字节数 + sha256 + 未登记文件）\n  manifest 登记 861 个文件：核对通过 861，不符 0，未登记 0\n------------------------------------------------------------------------\nS2 读数表对账（论文附录 B 列出的各卡 n_checks / n_failed）\n  [PASS] P9    n_checks=1140 n_failed=0\n  [PASS] P10   n_checks=1293 n_failed=0\n  [PASS] P6    n_checks=764 n_failed=0\n  [PASS] E1    n_checks=185 n_failed=0\n  [PASS] G2    n_checks=355 n_failed=0\n  [PASS] E2    n_checks=87 n_failed=0\n  [PASS] M2    n_checks=188 n_failed=0\n  [PASS] R9_2  n_checks=140 n_failed=0\n  [PASS] R9_3  n_checks=87 n_failed=0\n  [PASS] R9_4  n_checks=34 n_failed=0\n  [PASS] V1b   n_checks=47 n_failed=0\n  [SKIP] T3D   T3D/verification.json 未随包提供\n  [SKIP] V3    V3/verification.json 未随包提供\n------------------------------------------------------------------------\nS3 逐局 sidecar 复算（len(episodes)==num_eval 且 success_rate==100*成功局数/局数）\n  sidecar 文件 88：一致 88，不一致 0；重算局数合计 3128\n------------------------------------------------------------------------\nS1 通过 861 / 不符 0\nS2 通过 11 / 不符 0 / 未随包提供 2\nS3 一致 88 / 不一致 0（重算局数 3128）\nSKIP 明细:\n  - S2: T3D 的 T3D/verification.json 未随包提供（见 FAILURES.md）\n  - S2: V3 的 V3/verification.json 未随包提供（见 FAILURES.md）\nOVERALL: PASS（S1-S3 包级复算全过；全链复现不在本入口范围）\n",
+        "stderr_tail": "",
+        "error": null,
+        "cwd": null
+      }
+    },
+    "P3": {
+      "name": "匿名化",
+      "status": "PASS",
+      "fails": [],
+      "scanned_files": 636,
+      "skipped_binary": [
+        {
+          "file": "E1/remote_results/rollouts/e1_rollouts_cube_armA_use_predictor.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "E1/remote_results/rollouts/e1_rollouts_pusht_armA_use_predictor.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "E1/remote_results/rollouts/e1_rollouts_reacher_armA_use_predictor.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "E1/remote_results/rollouts/e1_rollouts_tworoom_armA_use_predictor.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armA_use_predictor/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armA_use_predictor/hooks.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armB_discard_predictor/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/hooks.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/hooks.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armA_use_predictor/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armA_use_predictor/hooks.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armB_discard_predictor/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armB_discard_predictor/hooks.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "E1/remote_results/runs/tworoom_armA_use_predictor/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "E1/remote_results/runs/tworoom_armA_use_predictor/hooks.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "E1/remote_results/runs/tworoom_armB_discard_predictor/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "E1/remote_results/runs/tworoom_armB_discard_predictor/hooks.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "E2/raw/checkpoint/weights_epoch_1.pt",
+          "reason": "非文本扩展名 .pt"
+        },
+        {
+          "file": "E2/remote_results/runs/armA_use_predictor/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "E2/remote_results/runs/armA_use_predictor/hooks.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "E2/remote_results/runs/armB_discard_predictor/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "E2/remote_results/runs/armB_discard_predictor/hooks.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "E2/remote_results/runs/official_ref/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "E3/download/J_multitask_bundle_epoch_1.pt",
+          "reason": "非文本扩展名 .pt"
+        },
+        {
+          "file": "G2/raw/checkpoints/seed3073/cube/weights_epoch_1.pt",
+          "reason": "非文本扩展名 .pt"
+        },
+        {
+          "file": "G2/raw/checkpoints/seed3073/pusht/weights_epoch_1.pt",
+          "reason": "非文本扩展名 .pt"
+        },
+        {
+          "file": "G2/raw/checkpoints/seed3073/reacher/weights_epoch_1.pt",
+          "reason": "非文本扩展名 .pt"
+        },
+        {
+          "file": "G2/raw/checkpoints/seed3073/tworoom/weights_epoch_1.pt",
+          "reason": "非文本扩展名 .pt"
+        },
+        {
+          "file": "G2/raw/weights_epoch_1.pt",
+          "reason": "非文本扩展名 .pt"
+        },
+        {
+          "file": "G2/remote_results/e1/runs/pusht_armA_use_predictor/hooks.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "G2/remote_results/e1/runs/pusht_armB_discard_predictor/hooks.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "G2/remote_results/e1/runs/tworoom_armA_use_predictor/hooks.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "G2/remote_results/e1/runs/tworoom_armB_discard_predictor/hooks.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "G2/remote_results/p6/p6_cube.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "G2/remote_results/p6/p6_pusht.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "G2/remote_results/p6/p6_reacher.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "G2/remote_results/p6/p6_tworoom.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "M2/raw/cube_seed0_hooks.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "M2/raw/tworoom_seed0_hooks.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "M2/raw/tworoom_seed1_hooks.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "N1/EDGES.jsonl",
+          "reason": "非文本扩展名 .jsonl"
+        },
+        {
+          "file": "N1/PAPERS.jsonl",
+          "reason": "非文本扩展名 .jsonl"
+        },
+        {
+          "file": "P10/raw/weights_epoch_1.pt",
+          "reason": "非文本扩展名 .pt"
+        },
+        {
+          "file": "P11/process/pusht/ep3/solves.jsonl",
+          "reason": "非文本扩展名 .jsonl"
+        },
+        {
+          "file": "P11/process/pusht/ep3/steps.jsonl",
+          "reason": "非文本扩展名 .jsonl"
+        },
+        {
+          "file": "P11/raw/cube/v2_raw.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "P11/raw/cube/z_frames.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "P11/raw/pusht/frames/ep3/final_frame.png",
+          "reason": "非文本扩展名 .png"
+        },
+        {
+          "file": "P11/raw/pusht/frames/ep3/goal.png",
+          "reason": "非文本扩展名 .png"
+        },
+        {
+          "file": "P11/raw/pusht/v2_raw.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "P11/raw/pusht/z_frames.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "P11/raw/reacher/v2_raw.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "P11/raw/reacher/z_frames.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "P11/raw/tworoom/v2_raw.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "P11/raw/tworoom/z_frames.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "P5B/samples_vectors.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "P5C/samples_vectors.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "P6/remote_results/p6_tworoom.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "P7/raw/direction_tworoom.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "P8/raw/p8_rollouts_cube.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "P8/remote_results/p5b_cap_probe/tworoom.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "P8/remote_results/rollouts/p8_rollouts_tworoom.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "P8/remote_results/runs/cube_arm1_intact/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/cube_arm2_other_episode/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/cube_arm3_shuffled/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/cube_arm4_zeros/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/pusht_arm1_intact/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/pusht_arm1_intact/hooks.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "P8/remote_results/runs/pusht_arm2_other_episode/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/pusht_arm2_other_episode/hooks.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "P8/remote_results/runs/pusht_arm3_shuffled/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/pusht_arm4_zeros/evaluate.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "P8/remote_results/runs/pusht_arm4_zeros/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/pusht_arm4_zeros/hooks.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "P8/remote_results/runs/pusht_arm4_zeros/result_seed0/evaluation.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "P8/remote_results/runs/reacher_arm1_intact/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/reacher_arm2_other_episode/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/reacher_arm3_shuffled/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/reacher_arm4_zeros/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/tworoom_arm1_intact/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/tworoom_arm1_intact/hooks.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "P8/remote_results/runs/tworoom_arm2_other_episode/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/tworoom_arm2_other_episode/hooks.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "P8/remote_results/runs/tworoom_arm3_shuffled/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/tworoom_arm3_shuffled/hooks.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "P8/remote_results/runs/tworoom_arm4_zeros/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/tworoom_arm4_zeros/hooks.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "P9/raw/weights_epoch_1.pt",
+          "reason": "非文本扩展名 .pt"
+        },
+        {
+          "file": "PAPER/PAPER_JEPA_ROUND9_20261227.pdf",
+          "reason": "非文本扩展名 .pdf"
+        },
+        {
+          "file": "R2/remote_results/count_bypass_n2/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R2/remote_results/count_intact_n2_r2/evaluate.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R2/remote_results/count_intact_n2_r2/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R2/remote_results/count_intact_n2_r2/result_seed0/evaluation.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R2/remote_results/paired_bypass_n50/evaluate.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R2/remote_results/paired_bypass_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R2/remote_results/paired_bypass_n50/result_seed0/evaluation.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R2/remote_results/paired_intact_n50/evaluate.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R2/remote_results/paired_intact_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R2/remote_results/paired_intact_n50/result_seed0/evaluation.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R4/remote_results/R4_runs/paired_seed1_bypass_n50/evaluate.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R4/remote_results/R4_runs/paired_seed1_bypass_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R4/remote_results/R4_runs/paired_seed1_bypass_n50/evaluate.stderr.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R4/remote_results/R4_runs/paired_seed1_bypass_n50/evaluate.stdout.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R4/remote_results/R4_runs/paired_seed1_bypass_n50/result_seed1/evaluation.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R4/remote_results/R4_runs/paired_seed1_intact_n50/evaluate.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R4/remote_results/R4_runs/paired_seed1_intact_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R4/remote_results/R4_runs/paired_seed1_intact_n50/evaluate.stderr.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R4/remote_results/R4_runs/paired_seed1_intact_n50/evaluate.stdout.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R4/remote_results/R4_runs/paired_seed1_intact_n50/result_seed1/evaluation.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R4/remote_results/R4_runs/paired_seed42_bypass_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R4/remote_results/R4_runs/paired_seed42_intact_n50/evaluate.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R4/remote_results/R4_runs/paired_seed42_intact_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R4/remote_results/R4_runs/paired_seed42_intact_n50/evaluate.stderr.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R4/remote_results/R4_runs/paired_seed42_intact_n50/evaluate.stdout.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R4/remote_results/R4_runs/paired_seed42_intact_n50/result_seed42/evaluation.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R5/remote_results/R5_runs/paired_bypass_n50/evaluate.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R5/remote_results/R5_runs/paired_bypass_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R5/remote_results/R5_runs/paired_bypass_n50/evaluate.stderr.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R5/remote_results/R5_runs/paired_bypass_n50/evaluate.stdout.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R5/remote_results/R5_runs/paired_bypass_n50/result_seed0/evaluation.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R5/remote_results/R5_runs/paired_intact_n50/evaluate.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R5/remote_results/R5_runs/paired_intact_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R5/remote_results/R5_runs/paired_intact_n50/evaluate.stderr.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R5/remote_results/R5_runs/paired_intact_n50/evaluate.stdout.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R5/remote_results/R5_runs/paired_intact_n50/result_seed0/evaluation.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R5/remote_results/R5_runs/pilot3_bypass_n2/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R5/remote_results/R5_runs/pilot3_intact_n2/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R5/remote_results/R5_runs/pilot_intact_n2/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R6/remote_results/R6_runs/paired_seed42_bypass_n50/evaluate.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R6/remote_results/R6_runs/paired_seed42_bypass_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R6/remote_results/R6_runs/paired_seed42_bypass_n50/evaluate.stderr.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R6/remote_results/R6_runs/paired_seed42_bypass_n50/evaluate.stdout.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R6/remote_results/R6_runs/paired_seed42_bypass_n50/result_seed42/evaluation.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R6/remote_results/R6_runs/paired_seed42_intact_n50/evaluate.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R6/remote_results/R6_runs/paired_seed42_intact_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R6/remote_results/R6_runs/paired_seed42_intact_n50/evaluate.stderr.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R6/remote_results/R6_runs/paired_seed42_intact_n50/evaluate.stdout.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R6/remote_results/R6_runs/paired_seed42_intact_n50/result_seed42/evaluation.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R7/control/remote_run_evaluate.ps1",
+          "reason": "非文本扩展名 .ps1"
+        },
+        {
+          "file": "R7/remote_assets/reacher_ckpt/weights_epoch_1.pt",
+          "reason": "非文本扩展名 .pt"
+        },
+        {
+          "file": "R7/remote_control/probe_glfw.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R7/remote_results/R7_runs/paired_seed0_bypass_n50/evaluate.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R7/remote_results/R7_runs/paired_seed0_bypass_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R7/remote_results/R7_runs/paired_seed0_bypass_n50/evaluate.stderr.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R7/remote_results/R7_runs/paired_seed0_bypass_n50/evaluate.stdout.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R7/remote_results/R7_runs/paired_seed0_bypass_n50/result_seed0/evaluation.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R7/remote_results/R7_runs/paired_seed0_intact_n50/evaluate.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R7/remote_results/R7_runs/paired_seed0_intact_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R7/remote_results/R7_runs/paired_seed0_intact_n50/evaluate.stderr.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R7/remote_results/R7_runs/paired_seed0_intact_n50/evaluate.stdout.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R7/remote_results/R7_runs/paired_seed0_intact_n50/result_seed0/evaluation.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R8/control/remote_run_evaluate_r8.ps1",
+          "reason": "非文本扩展名 .ps1"
+        },
+        {
+          "file": "R8/partial_scp_aborted_intact/evaluate.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R8/partial_scp_aborted_intact/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R8/partial_scp_aborted_intact/evaluate.stderr.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R8/partial_scp_aborted_intact/evaluate.stdout.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R8/partial_scp_aborted_intact/result_seed0/cache/checkpoints/model/weights_epoch_1.pt",
+          "reason": "非文本扩展名 .pt"
+        },
+        {
+          "file": "R8/remote_results/R8_runs/paired_seed0_bypass_n50/evaluate.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R8/remote_results/R8_runs/paired_seed0_bypass_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R8/remote_results/R8_runs/paired_seed0_bypass_n50/evaluate.stderr.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R8/remote_results/R8_runs/paired_seed0_bypass_n50/evaluate.stdout.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R8/remote_results/R8_runs/paired_seed0_bypass_n50/result_seed0/evaluation.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R8/remote_results/R8_runs/paired_seed0_intact_n50/evaluate.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R8/remote_results/R8_runs/paired_seed0_intact_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R8/remote_results/R8_runs/paired_seed0_intact_n50/evaluate.stderr.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R8/remote_results/R8_runs/paired_seed0_intact_n50/evaluate.stdout.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R8/remote_results/R8_runs/paired_seed0_intact_n50/result_seed0/evaluation.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "R9_2/calib_transform.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "R9_2/remote_results/R9_2_runs/calib/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R9_2/remote_results/R9_2_runs/noise04/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R9_2/remote_results/R9_2_runs/noise08/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R9_2/remote_results/R9_2_runs/random/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R9_2/remote_results/R9_2_runs/swap/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R9_3/remote_results/R9_3_runs/surrogate/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R9_3/remote_results/R9_3_runs/surrogate/surrogate_log.jsonl",
+          "reason": "非文本扩展名 .jsonl"
+        },
+        {
+          "file": "R9_3/remote_results/R9_3_runs/surrogate_v2/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R9_3/remote_results/R9_3_runs/surrogate_v2/surrogate_log.jsonl",
+          "reason": "非文本扩展名 .jsonl"
+        },
+        {
+          "file": "R9_3/surrogate_models.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "R9_3/surrogate_models.pt",
+          "reason": "非文本扩展名 .pt"
+        },
+        {
+          "file": "S1_SEEDS/evidence/JEPA-Training/SHA256SUMS",
+          "reason": "非文本扩展名 (none)"
+        },
+        {
+          "file": "V1/jepa_round9_progress.mp4",
+          "reason": "非文本扩展名 .mp4"
+        },
+        {
+          "file": "V1/jepa_round9_progress.srt",
+          "reason": "非文本扩展名 .srt"
+        },
+        {
+          "file": "V2/jepa_v2_sidebyside.mp4",
+          "reason": "非文本扩展名 .mp4"
+        },
+        {
+          "file": "V2/player.html",
+          "reason": "非文本扩展名 .html"
+        },
+        {
+          "file": "V2/probe/probe_cube.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "V2/probe/probe_pusht.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "V2/probe/probe_reacher.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "V2/probe/probe_tworoom.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "V2/raw/cube_alt_bypass/v2_raw.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "V2/raw/cube_alt_bypass/z_frames.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "V2/raw/cube_alt_intact/v2_raw.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "V2/raw/cube_alt_intact/z_frames.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "V2/raw/cube_alt_swap_action/v2_raw.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "V2/raw/cube_alt_swap_action/z_frames.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "V2/raw/cube_bypass/v2_raw.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "V2/raw/cube_bypass/z_frames.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "V2/raw/cube_intact/v2_raw.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "V2/raw/cube_intact/z_frames.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "V2/raw/cube_swap_action/v2_raw.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "V2/raw/cube_swap_action/z_frames.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "V2/raw/pusht_bypass/v2_raw.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "V2/raw/pusht_bypass/z_frames.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "V2/raw/pusht_intact/v2_raw.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "V2/raw/pusht_intact/z_frames.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "V2/raw/pusht_swap_action/v2_raw.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "V2/raw/pusht_swap_action/z_frames.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "V2/raw/reacher_bypass/v2_raw.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "V2/raw/reacher_bypass/z_frames.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "V2/raw/reacher_intact/v2_raw.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "V2/raw/reacher_intact/z_frames.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "V2/raw/reacher_swap_action/v2_raw.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "V2/raw/reacher_swap_action/z_frames.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "V2/raw/tworoom_bypass/v2_raw.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "V2/raw/tworoom_bypass/z_frames.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "V2/raw/tworoom_intact/v2_raw.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "V2/raw/tworoom_intact/z_frames.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "V2/raw/tworoom_swap_action/v2_raw.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "V2/raw/tworoom_swap_action/z_frames.npz",
+          "reason": "非文本扩展名 .npz"
+        },
+        {
+          "file": "Z4/selfcheck.log",
+          "reason": "非文本扩展名 .log"
+        },
+        {
+          "file": "upstream/round2/A2/paired_records.jsonl",
+          "reason": "非文本扩展名 .jsonl"
+        },
+        {
+          "file": "<HOME>/.hermes/state/deviations.jsonl",
+          "reason": "非文本扩展名 .jsonl"
+        },
+        {
+          "file": "<HOME>/.hermes/state/orchestration_gate/runs.jsonl",
+          "reason": "非文本扩展名 .jsonl"
+        },
+        {
+          "file": "<HOME>/team_kanban/kanban/boards/team-jepa-20261226/kanban.db",
+          "reason": "非文本扩展名 .db"
+        },
+        {
+          "file": "<HOME>/work/jepa-swarm-20261217/lean/jepa-fv/JepaFv/T2InterfaceProof.lean",
+          "reason": "非文本扩展名 .lean"
+        }
+      ],
+      "hits_total": 0,
+      "hits": []
+    },
+    "P4": {
+      "name": "校验",
+      "status": "PASS",
+      "fails": [],
+      "manifest_tar_sha256": "d688a17dff621f4e72982bf58afa3d43a6b9036df9f3e0dbe1b8d815dc3c12ab",
+      "tar_sha256": "d688a17dff621f4e72982bf58afa3d43a6b9036df9f3e0dbe1b8d815dc3c12ab",
+      "tar_checked": true,
+      "tar_field": {
+        "source": "manifest.tar.sha256",
+        "path": "REPRO_PKG.tar.gz"
+      },
+      "tar_path": "REPRO_PKG.tar.gz"
+    },
+    "P5": {
+      "name": "诚实",
+      "status": "PASS",
+      "fails": [],
+      "path": "FAILURES.md",
+      "bytes": 13711,
+      "chars": 9773,
+      "first_line": "# FAILURES.md —— 已知未通过 / 不可跑 / 未随包提供项（如实列出，未隐藏、未删除）"
+    }
+  },
+  "failures": []
+}

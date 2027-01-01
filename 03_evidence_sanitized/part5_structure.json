@@ -1,0 +1,124 @@
+{
+  "input": {
+    "md_path": "<WORK>/REWRITE_20261230/sections/part5_back.md",
+    "md_bytes": 24096,
+    "md_lines": 183,
+    "md_sha256": "ab92d643e564f4c1b31db2f574364b37f453504e746ab4a622f1690ec49ee0cc"
+  },
+  "metrics": {
+    "h2_count": {
+      "value": 8,
+      "threshold": null,
+      "pass": null,
+      "note": "PREREG 未设阈值，仅记录"
+    },
+    "h3_count": {
+      "value": 3,
+      "threshold": null,
+      "pass": null,
+      "note": "PREREG 未设阈值，仅记录"
+    },
+    "results_subsections": {
+      "value": 0,
+      "threshold": {
+        "op": "<=",
+        "value": 8
+      },
+      "pass": true,
+      "note": "标题含「结果」的二级节下的三级子节数（节存在=False）"
+    },
+    "table_rows": {
+      "value": 18,
+      "threshold": {
+        "op": "<=",
+        "value": 120
+      },
+      "pass": true,
+      "note": "以 | 开头的行（全文）"
+    },
+    "body_cjk": {
+      "value": 1785,
+      "threshold": {
+        "op": "<=",
+        "value": 11833,
+        "formula": "floor(旧稿正文CJK × 0.60)",
+        "baseline_body_cjk": 19723,
+        "ratio": 0.6
+      },
+      "pass": true,
+      "note": "排除参考文献与附录两节"
+    },
+    "images": {
+      "value": 0,
+      "threshold": {
+        "op": ">=",
+        "value": 1
+      },
+      "pass": false,
+      "note": "Markdown ![alt](path) 形式"
+    },
+    "abstract_cjk": {
+      "value": 0,
+      "threshold": {
+        "op": "<=",
+        "value": 300
+      },
+      "pass": true,
+      "note": "标题含「摘要」的二级节正文 CJK（节存在=False）"
+    },
+    "leak_hits": {
+      "value": 0,
+      "threshold": {
+        "op": "==",
+        "value": 0
+      },
+      "pass": true,
+      "note": "匹配 <OWNER> / <HOME>/ / <HOST> / <OWNER>"
+    }
+  },
+  "leaks": {
+    "hits": 0,
+    "hit_line_count": 0,
+    "hit_lines": [],
+    "details": [],
+    "details_truncated": false
+  },
+  "checks": {
+    "h2_count": "INFO",
+    "h3_count": "INFO",
+    "results_subsections": "PASS",
+    "table_rows": "PASS",
+    "body_cjk": "PASS",
+    "images": "FAIL",
+    "abstract_cjk": "PASS",
+    "leak_hits": "PASS"
+  },
+  "failed": [
+    "images"
+  ],
+  "overall_pass": false,
+  "exit_code": 2,
+  "baseline": {
+    "md_path": "<HOME>/work/intactzero-full-20261225/round9/PAPER_20261230/PAPER_JEPA_ROUND9_20261230.md",
+    "body_cjk": 19723,
+    "body_cjk_60pct_floor": 11833
+  },
+  "prereg": {
+    "file": "<WORK>/REWRITE_20261230/PREREG_20261230.md",
+    "thresholds": {
+      "results_subsections": "<= 8",
+      "table_rows": "<= 120",
+      "body_cjk": "<= floor(旧稿正文CJK x 0.60)",
+      "images": ">= 1",
+      "abstract_cjk": "<= 300",
+      "leak_hits": "== 0",
+      "h2_count": "no threshold",
+      "h3_count": "no threshold"
+    }
+  },
+  "generated_at": "2026-12-30T22:41:33.615682+08:00",
+  "script": {
+    "path": "<WORK>/REWRITE_20261230/verify/recompute_structure.py",
+    "sha256": "fce3b88856a06c46ff09d0bac52abfe08d841bfc32dc72bdd9bd13325dec483e"
+  }
+}

@@ -1,0 +1,16 @@
+{
+ "note": "tailscale 方向的独立复测(进程组 SUID kill, 30s 硬上限); 由 bench_ts3.py 产出, stdout 存档",
+ "file_bytes": 12582912,
+ "cap_s": 30.0,
+ "results": [
+  {"path": "tailscale", "direction": "VPS-><HOST>", "tool": "scp", "bytes": 6979584, "sec": 30.129, "mbps": 0.221, "timed_out": true, "partial": true},
+  {"path": "tailscale", "direction": "<HOST>->VPS", "tool": "scp", "bytes": 3424256, "sec": 30.121, "mbps": 0.108, "timed_out": true, "partial": true}
+ ],
+ "invalidated": {
+  "note": "bench_scp.py 首次 tailscale 试跑: p.kill() 只杀 scp 未杀 ssh 子进程, 实际运行 41.5s/30.8s, 时间口径不可比, 已作废不计入 n",
+  "results": [
+   {"direction": "VPS-><HOST>", "bytes": 4767744, "sec": 41.518},
+   {"direction": "<HOST>->VPS", "bytes": 4669440, "sec": 30.805}
+  ]
+ }
+}

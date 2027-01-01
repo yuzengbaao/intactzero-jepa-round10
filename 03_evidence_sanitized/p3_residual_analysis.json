@@ -1,0 +1,127 @@
+{
+ "note": "P3 残余命中逐处分类：numeric=数值/十六进制位串内偶然出现；identifier=标识字段（应为0）",
+ "hits_total_lines": 2315,
+ "numeric_occurrences": 2319,
+ "identifier_occurrences": 0,
+ "files": {
+  "manifest.json": 1,
+  "P8/readings.json": 1,
+  "P8/remote_results/runs/pusht_arm4_zeros/result_seed0/evaluation.txt.json": 69,
+  "P8/remote_results/runs/reacher_arm4_zeros/result_seed0/evaluation.txt.json": 66,
+  "P8/remote_results/runs/pusht_arm3_shuffled/result_seed0/evaluation.txt.json": 17,
+  "P8/remote_results/runs/cube_arm4_zeros/result_seed0/evaluation.txt.json": 16,
+  "P8/remote_results/runs/pusht_arm1_intact/result_seed0/evaluation.txt.json": 49,
+  "P8/remote_results/runs/pusht_arm2_other_episode/result_seed0/evaluation.txt.json": 48,
+  "P8/remote_results/runs/cube_arm1_intact/result_seed0/evaluation.txt.json": 16,
+  "P8/remote_results/runs/cube_arm3_shuffled/result_seed0/evaluation.txt.json": 21,
+  "P8/remote_results/runs/reacher_arm1_intact/result_seed0/evaluation.txt.json": 61,
+  "P8/remote_results/runs/reacher_arm3_shuffled/result_seed0/evaluation.txt.json": 61,
+  "P8/remote_results/runs/tworoom_arm2_other_episode/result_seed0/evaluation.txt.json": 2,
+  "P8/remote_results/runs/tworoom_arm4_zeros/result_seed0/evaluation.txt.json": 2,
+  "P8/remote_results/runs/reacher_arm2_other_episode/result_seed0/evaluation.txt.json": 63,
+  "P8/remote_results/runs/tworoom_arm3_shuffled/result_seed0/evaluation.txt.json": 2,
+  "P8/remote_results/runs/cube_arm2_other_episode/result_seed0/evaluation.txt.json": 16,
+  "P11/raw/pusht/evaluation.txt.json": 2,
+  "P11/raw/remote/pusht/evaluation.txt.json": 1,
+  "P11/raw/remote/cube/evaluation.txt.json": 1,
+  "P11/raw/remote_v2/pusht/evaluation.txt.json": 2,
+  "P11/raw/remote_v2/cube/evaluation.txt.json": 1,
+  "P11/raw/cube/evaluation.txt.json": 1,
+  "R6/remote_results/R6_runs/paired_seed42_intact_n50/result_seed42/evaluation.txt.json": 65,
+  "R6/remote_results/R6_runs/paired_seed42_bypass_n50/result_seed42/evaluation.txt.json": 121,
+  "R5/remote_results/R5_runs/paired_bypass_n50/result_seed0/evaluation.txt.json": 76,
+  "R5/remote_results/R5_runs/paired_intact_n50/result_seed0/evaluation.txt.json": 50,
+  "E2/remote_results/runs/armA_use_predictor/result_seed0/evaluation.txt.json": 63,
+  "E2/remote_results/runs/official_ref/result_seed0/evaluation.txt.json": 63,
+  "E2/remote_results/runs/armB_discard_predictor/result_seed0/evaluation.txt.json": 63,
+  "P6/readings.json": 3,
+  "G2/readings.json": 1,
+  "G2/remote_results/e1/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json": 51,
+  "G2/remote_results/e1/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json": 18,
+  "G2/remote_results/e1/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json": 26,
+  "G2/remote_results/e1/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json": 15,
+  "G2/remote_results/e1/runs/reacher_armA_use_predictor/result_seed0/evaluation.txt.json": 62,
+  "G2/remote_results/e1/runs/reacher_armB_discard_predictor/result_seed0/evaluation.txt.json": 61,
+  "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json": 49,
+  "E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json": 33,
+  "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json": 69,
+  "E1/remote_results/runs/tworoom_armB_discard_predictor/result_seed0/evaluation.txt.json": 2,
+  "E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json": 15,
+  "E1/remote_results/runs/reacher_armA_use_predictor/result_seed0/evaluation.txt.json": 61,
+  "E1/remote_results/runs/reacher_armB_discard_predictor/result_seed0/evaluation.txt.json": 66,
+  "R9_3/remote_results/R9_3_runs/surrogate/evaluation.txt.json": 61,
+  "R9_3/remote_results/R9_3_runs/surrogate_v2/evaluation.txt.json": 67,
+  "P9/readings.json": 2,
+  "R8/remote_results/R8_runs/paired_seed0_bypass_n50/result_seed0/evaluation.txt.json": 19,
+  "R8/remote_results/R8_runs/paired_seed0_intact_n50/result_seed0/evaluation.txt.json": 18,
+  "P5B/readings.json": 3,
+  "P5B/remote_results/pusht_evaluation.txt.json": 47,
+  "P5B/remote_results/reacher_evaluation.txt.json": 61,
+  "P5B/remote_results/cube_evaluation.txt.json": 20,
+  "V1/records/pusht_bypass/evaluation.txt.json": 1,
+  "P10/readings.json": 4,
+  "R4/remote_results/R4_runs/paired_seed42_intact_n50/result_seed42/evaluation.txt.json": 4,
+  "R7/remote_results/R7_runs/paired_seed0_bypass_n50/result_seed0/evaluation.txt.json": 67,
+  "R7/remote_results/R7_runs/paired_seed0_intact_n50/result_seed0/evaluation.txt.json": 61,
+  "R9_2/remote_results/R9_2_runs/noise08/evaluation.txt.json": 65,
+  "R9_2/remote_results/R9_2_runs/calib/evaluation.txt.json": 69,
+  "R9_2/remote_results/R9_2_runs/random/evaluation.txt.json": 67,
+  "R9_2/remote_results/R9_2_runs/noise04/evaluation.txt.json": 64,
+  "R9_2/remote_results/R9_2_runs/swap/evaluation.txt.json": 67
+ },
+ "sample": [
+  {
+   "file": "manifest.json",
+   "line": 763,
+   "ctx": "\"sha256\": \"3090008e56c2c474ff98a99aa437e"
+  },
+  {
+   "file": "P8/readings.json",
+   "line": 1646,
+   "ctx": "s_median\": 0.021172571927309036,"
+  },
+  {
+   "file": "P8/remote_results/runs/pusht_arm4_zeros/result_seed0/evaluation.txt.json",
+   "line": 2535,
+   "ctx": "281.5979309082031,"
+  },
+  {
+   "file": "P8/remote_results/runs/pusht_arm4_zeros/result_seed0/evaluation.txt.json",
+   "line": 5286,
+   "ctx": "281.5979309082031,"
+  },
+  {
+   "file": "P8/remote_results/runs/pusht_arm4_zeros/result_seed0/evaluation.txt.json",
+   "line": 6636,
+   "ctx": "281.5979309082031,"
+  },
+  {
+   "file": "P8/remote_results/runs/pusht_arm4_zeros/result_seed0/evaluation.txt.json",
+   "line": 6745,
+   "ctx": "268.97930908203125,"
+  },
+  {
+   "file": "P8/remote_results/runs/pusht_arm4_zeros/result_seed0/evaluation.txt.json",
+   "line": 7986,
+   "ctx": "281.5979309082031,"
+  },
+  {
+   "file": "P8/remote_results/runs/pusht_arm4_zeros/result_seed0/evaluation.txt.json",
+   "line": 9336,
+   "ctx": "281.5979309082031,"
+  }
+ ],
+ "n_files": 64,
+ "data_files_only": {
+  "hits_lines": 2314,
+  "n_files": 63
+ },
+ "manifest_self_hits": 1,
+ "word_boundary_scan": {
+  "pattern": "(?<![0-9.])<HOST>(?![0-9.])",
+  "hits": 0,
+  "files": [],
+  "other_tokens_occurrences": 0,
+  "note": "同盘点报告所用词边界口径：浮点数位串不再误报；结果为 0 则说明无标识类残留"
+ }
+}

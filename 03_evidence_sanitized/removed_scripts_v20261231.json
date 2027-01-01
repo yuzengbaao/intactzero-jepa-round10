@@ -1,0 +1,110 @@
+{
+ "ruling": "2026-12-31 14:15 总裁决(类①缺输入 8) + 14:17 追加裁决(类⑤需GPU/外部大资产 2)",
+ "moved_at": "2026-12-31 CST",
+ "action": "REPRO_PKG -> evidence/removed_scripts/（保留相对路径，未删除，未动其他文件）",
+ "pkg_file_count_before": 4011,
+ "pkg_file_count_after": 4001,
+ "dirs_became_empty_removed": [],
+ "entries": [
+  {
+   "relpath": "N1/verify_n1.py",
+   "class": "1",
+   "size_bytes": 13186,
+   "sha256_before": "06abb84283d740a7c54d60e267f278009fd2527a604882731f87fc533f0a007e",
+   "sha256_after": "06abb84283d740a7c54d60e267f278009fd2527a604882731f87fc533f0a007e",
+   "archived_to": "evidence/removed_scripts/N1/verify_n1.py",
+   "reason": "输入为本机 <HOME>/.hermes/cache/scratch/arxiv_all.json（v3/v4 均 rc=1，FileNotFoundError）",
+   "verified": true
+  },
+  {
+   "relpath": "ORG/recompute_orch_acceptance.py",
+   "class": "1",
+   "size_bytes": 4225,
+   "sha256_before": "63a2c14a6a9493926a1b2b8bd1b9e028c754eef0223df2d2011242795caf99ce",
+   "sha256_after": "63a2c14a6a9493926a1b2b8bd1b9e028c754eef0223df2d2011242795caf99ce",
+   "archived_to": "evidence/removed_scripts/ORG/recompute_orch_acceptance.py",
+   "reason": "输入为本机 <HOME>/.hermes/skills/governance/pulsed-orchestration/SKILL.md（认知/系统件）",
+   "verified": true
+  },
+  {
+   "relpath": "PAPER/verify_paper.py",
+   "class": "1",
+   "size_bytes": 25382,
+   "sha256_before": "d9183cad2ad3542823e2e12ec1b9131a45366952a8edf98a4e22c6cf55535acf",
+   "sha256_after": "d9183cad2ad3542823e2e12ec1b9131a45366952a8edf98a4e22c6cf55535acf",
+   "archived_to": "evidence/removed_scripts/PAPER/verify_paper.py",
+   "reason": "断言上游 z1_evidence/z5_evidence 与 round9 旧稿路径（我方系统件/旧稿）",
+   "verified": true
+  },
+  {
+   "relpath": "PAPER/verify_paper_20261228.py",
+   "class": "1",
+   "size_bytes": 25391,
+   "sha256_before": "20af14d04798f18a5759c2ae863837ea0a9340bcbc34b5b126b73a977150c9a3",
+   "sha256_after": "20af14d04798f18a5759c2ae863837ea0a9340bcbc34b5b126b73a977150c9a3",
+   "archived_to": "evidence/removed_scripts/PAPER/verify_paper_20261228.py",
+   "reason": "依赖 round9 旧稿与 llm-wiki-vault 认知节点路径",
+   "verified": true
+  },
+  {
+   "relpath": "PAPER_20261230/verify_paper_new_draft_derived.py",
+   "class": "1",
+   "size_bytes": 25357,
+   "sha256_before": "ecbf0349a617047924991e2d5aa82f98bc90d57477dbb934bcdb82c90eae7691",
+   "sha256_after": "ecbf0349a617047924991e2d5aa82f98bc90d57477dbb934bcdb82c90eae7691",
+   "archived_to": "evidence/removed_scripts/PAPER_20261230/verify_paper_new_draft_derived.py",
+   "reason": "依赖 round9 全资产树/认知节点/旧稿路径",
+   "verified": true
+  },
+  {
+   "relpath": "PAPER_RULES/patches/verify_p0_4.py",
+   "class": "1",
+   "size_bytes": 11862,
+   "sha256_before": "e6db07d5f00eda2e2f17daa17359aacd335a1de8eb75fadb30293c6483357e22",
+   "sha256_after": "e6db07d5f00eda2e2f17daa17359aacd335a1de8eb75fadb30293c6483357e22",
+   "archived_to": "evidence/removed_scripts/PAPER_RULES/patches/verify_p0_4.py",
+   "reason": "需 round9 过程资产 P0_4_VERIFY_RC 等（包外旧稿/系统件）",
+   "verified": true
+  },
+  {
+   "relpath": "S1/verify_s1_numbers.py",
+   "class": "1",
+   "size_bytes": 4134,
+   "sha256_before": "0fc5e63c5ad3050cd3c8d545fc6016d4a716515879f924aa0156c70b364a0ce7",
+   "sha256_after": "0fc5e63c5ad3050cd3c8d545fc6016d4a716515879f924aa0156c70b364a0ce7",
+   "archived_to": "evidence/removed_scripts/S1/verify_s1_numbers.py",
+   "reason": "输入为 llm-wiki-vault 认知节点等本机路径",
+   "verified": true
+  },
+  {
+   "relpath": "VIZ/verify.py",
+   "class": "1",
+   "size_bytes": 39167,
+   "sha256_before": "acbba2973e389ea07bf1801916feaed375dab1a0a94e1ecf987a0368b1b389e9",
+   "sha256_after": "acbba2973e389ea07bf1801916feaed375dab1a0a94e1ecf987a0368b1b389e9",
+   "archived_to": "evidence/removed_scripts/VIZ/verify.py",
+   "reason": "需绝对路径断言，输入未随包提供（rc=1 依赖缺失）",
+   "verified": true
+  },
+  {
+   "relpath": "recompute_assets_index.py",
+   "class": "5",
+   "size_bytes": 5264,
+   "sha256_before": "12cf53607c084ce1d494ea6727e39cd0374870e227a0276407534af228f8313d",
+   "sha256_after": "12cf53607c084ce1d494ea6727e39cd0374870e227a0276407534af228f8313d",
+   "archived_to": "evidence/removed_scripts/recompute_assets_index.py",
+   "reason": "审我方资产清单：需 6.2 GiB round9 全资产树 + ASSETS_ROUND9 清单（COVERAGE-MISSING）",
+   "verified": true
+  },
+  {
+   "relpath": "verify_round9.py",
+   "class": "5",
+   "size_bytes": 29861,
+   "sha256_before": "a1189da65e5657c13411ffc05ad919c4e98a332a1aa49cb5282119d9239eee52",
+   "sha256_after": "a1189da65e5657c13411ffc05ad919c4e98a332a1aa49cb5282119d9239eee52",
+   "archived_to": "evidence/removed_scripts/verify_round9.py",
+   "reason": "审我方资产清单：需 6.2 GiB round9 全资产树（old path status mismatch）",
+   "verified": true
+  }
+ ]
+}

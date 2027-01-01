@@ -1,0 +1,326 @@
+[
+ {
+  "script": "D2/raw/verify_probe.py",
+  "rc": 1,
+  "elapsed_s": 0.04,
+  "tail": ".py\", line 148, in <module> |     main() |   File \"<HOME>/.hermes/cache/scratch/matrix/pkg/D2/raw/verify_probe.py\", line 141, in main |     with open(outp + \".tmp\", \"w\", encoding=\"utf-8\") as f: | FileNotFoundError: [Errno 2] No such file or directory: '<WINHOME>\\\\user\\\\hermes_d2/verify_probe.js"
+ },
+ {
+  "script": "D3/verify_index.py",
+  "rc": 1,
+  "elapsed_s": 0.03,
+  "tail": "Traceback (most recent call last): |   File \"<HOME>/.hermes/cache/scratch/matrix/pkg/D3/verify_index.py\", line 3, in <module> |     doc=json.load(open(D+\"INDEX.json\")) | FileNotFoundError: [Errno 2] No such file or directory: 'D3/INDEX.json'"
+ },
+ {
+  "script": "E1/verify.py",
+  "rc": 1,
+  "elapsed_s": 0.76,
+  "tail": "File \"<HOME>/.hermes/cache/scratch/matrix/pkg/E1/verify.py\", line 64, in main |     pre = json.load(open(os.path.join(HERE, \"PREREGISTERED_E1.json\"), encoding=\"utf-8\")) | FileNotFoundError: [Errno 2] No such file or directory: '<HOME>/.hermes/cache/scratch/matrix/pkg/E1/PREREGISTERED_E1.js"
+ },
+ {
+  "script": "E2/verify.py",
+  "rc": 1,
+  "elapsed_s": 0.73,
+  "tail": "File \"<HOME>/.hermes/cache/scratch/matrix/pkg/E2/verify.py\", line 79, in main |     pre = json.load(open(os.path.join(HERE, \"PREREGISTERED_E2.json\"), encoding=\"utf-8\")) | FileNotFoundError: [Errno 2] No such file or directory: '<HOME>/.hermes/cache/scratch/matrix/pkg/E2/PREREGISTERED_E2.js"
+ },
+ {
+  "script": "F1/verify_f1.py",
+  "rc": 1,
+  "elapsed_s": 0.05,
+  "tail": "atrix/pkg/F1/verify_f1.py\", line 87, in main |     fs = lib_files() |   File \"<HOME>/.hermes/cache/scratch/matrix/pkg/F1/verify_f1.py\", line 61, in lib_files |     for p in sorted(os.listdir(d)): | FileNotFoundError: [Errno 2] No such file or directory: '<HOME>/work/jepa-swarm-20261217/lean/jepa-fv/"
+ },
+ {
+  "script": "G2/verify.py",
+  "rc": 1,
+  "elapsed_s": 0.72,
+  "tail": "main()) |   File \"<HOME>/.hermes/cache/scratch/matrix/pkg/G2/verify.py\", line 69, in main |     prereg = json.load(open(HERE / \"PREREGISTERED_G2.json\", encoding=\"utf-8\")) | FileNotFoundError: [Errno 2] No such file or directory: '<HOME>/.hermes/cache/scratch/matrix/pkg/G2/PREREGISTERED_G2."
+ },
+ {
+  "script": "M2/verify.py",
+  "rc": 1,
+  "elapsed_s": 0.73,
+  "tail": "alse) |   File \"<HOME>/.local/lib/python3.10/site-packages/numpy/lib/_npyio_impl.py\", line 451, in load |     fid = stack.enter_context(open(os.fspath(file), \"rb\")) | FileNotFoundError: [Errno 2] No such file or directory: '<HOME>/.hermes/cache/scratch/matrix/pkg/M2/raw/tworoom_seed0_hooks"
+ },
+ {
+  "script": "N1/verify_n1.py",
+  "rc": 1,
+  "elapsed_s": 0.04,
+  "tail": "admin/.hermes/cache/scratch/matrix/pkg/N1/verify_n1.py\", line 143, in main |     pol = json.load(open(os.path.join(L1, \"LANDSCAPE_PAPERS.json\"), encoding=\"utf-8\"))[\"papers\"] | FileNotFoundError: [Errno 2] No such file or directory: '<HOME>/.hermes/cache/scratch/matrix/pkg/L1/LANDSCAPE_PAPERS.js"
+ },
+ {
+  "script": "N3/verify_n3.py",
+  "rc": 1,
+  "elapsed_s": 0.03,
+  "tail": "MISSING input/facts"
+ },
+ {
+  "script": "N4/verify_asset_table.py",
+  "rc": 1,
+  "elapsed_s": 0.03,
+  "tail": "rix/pkg/N4/verify_asset_table.py\", line 58, in <module> |     sys.exit(main()) |   File \"<HOME>/.hermes/cache/scratch/matrix/pkg/N4/verify_asset_table.py\", line 21, in main |     text = open(TABLE, encoding=\"utf-8\").read() | FileNotFoundError: [Errno 2] No such file or directory: './N4/ASSET_TA"
+ },
+ {
+  "script": "ORG/recompute_orch_acceptance.py",
+  "rc": 1,
+  "elapsed_s": 0.04,
+  "tail": "ck (most recent call last): |   File \"<HOME>/.hermes/cache/scratch/matrix/pkg/ORG/recompute_orch_acceptance.py\", line 42, in <module> |     txt = open(SKILL, encoding=\"utf-8\").read() | FileNotFoundError: [Errno 2] No such file or directory: '<HOME>/.hermes/skills/governance/pulsed-orchestration/SKIL"
+ },
+ {
+  "script": "P10/verify.py.txt",
+  "rc": 1,
+  "elapsed_s": 3.58,
+  "tail": "() |   File \"<HOME>/.hermes/cache/scratch/matrix/pkg/P10/verify.py.txt\", line 309, in main |     pr = json.load(open(HERE / \"PREREGISTERED_P10.json\", encoding=\"utf-8\")) | FileNotFoundError: [Errno 2] No such file or directory: '<HOME>/.hermes/cache/scratch/matrix/pkg/P10/PREREGISTERED_P10."
+ },
+ {
+  "script": "P11/verify.py",
+  "rc": 1,
+  "elapsed_s": 0.15,
+  "tail": "n() |   File \"<HOME>/.hermes/cache/scratch/matrix/pkg/P11/verify.py\", line 50, in main |     prereg = json.load(open(HERE / \"PREREGISTERED_P11.json\", encoding=\"utf-8\")) | FileNotFoundError: [Errno 2] No such file or directory: '<HOME>/.hermes/cache/scratch/matrix/pkg/P11/PREREGISTERED_P11."
+ },
+ {
+  "script": "P5B/verify.py.txt",
+  "rc": 1,
+  "elapsed_s": 1.21,
+  "tail": ", encoding=encoding, errors=errors) as f: |   File \"/usr/lib/python3.10/pathlib.py\", line 1119, in open |     return self._accessor.open(self, mode, buffering, encoding, errors, | FileNotFoundError: [Errno 2] No such file or directory: '<HOME>/.hermes/cache/scratch/matrix/pkg/P5B/PREREGISTERED."
+ },
+ {
+  "script": "P5C/verify.py.txt",
+  "rc": 1,
+  "elapsed_s": 1.19,
+  "tail": ", encoding=encoding, errors=errors) as f: |   File \"/usr/lib/python3.10/pathlib.py\", line 1119, in open |     return self._accessor.open(self, mode, buffering, encoding, errors, | FileNotFoundError: [Errno 2] No such file or directory: '<HOME>/.hermes/cache/scratch/matrix/pkg/P5B/PREREGISTERED."
+ },
+ {
+  "script": "P6/verify.py",
+  "rc": 1,
+  "elapsed_s": 0.72,
+  "tail": "it(main()) |   File \"<HOME>/.hermes/cache/scratch/matrix/pkg/P6/verify.py\", line 57, in main |     prereg_sha = hashlib.sha256(open(prereg_path, \"rb\").read()).hexdigest() | FileNotFoundError: [Errno 2] No such file or directory: '<HOME>/.hermes/cache/scratch/matrix/pkg/P6/PREREGISTERED_P6."
+ },
+ {
+  "script": "P7/verify.py.txt",
+  "rc": 1,
+  "elapsed_s": 0.18,
+  "tail": "> |     sys.exit(main()) |   File \"<HOME>/.hermes/cache/scratch/matrix/pkg/P7/verify.py.txt\", line 97, in main |     prereg = json.load(open(prereg_path, encoding=\"utf-8\")) | FileNotFoundError: [Errno 2] No such file or directory: '<HOME>/.hermes/cache/scratch/matrix/pkg/P7/PREREGISTERED_P"
+ },
+ {
+  "script": "P8/verify.py",
+  "rc": 1,
+  "elapsed_s": 0.72,
+  "tail": "e \"<HOME>/.hermes/cache/scratch/matrix/pkg/P8/verify.py\", line 89, in main |     prereg = json.load(open(os.path.join(ROOT, \"PREREGISTERED_P8.json\"), encoding=\"utf-8\")) | FileNotFoundError: [Errno 2] No such file or directory: '<HOME>/.hermes/cache/scratch/matrix/pkg/P8/PREREGISTERED_P8.js"
+ },
+ {
+  "script": "P9/verify.py.txt",
+  "rc": 1,
+  "elapsed_s": 3.1,
+  "tail": "main() |   File \"<HOME>/.hermes/cache/scratch/matrix/pkg/P9/verify.py.txt\", line 293, in main |     pr = json.load(open(HERE / \"PREREGISTERED_P9.json\", encoding=\"utf-8\")) | FileNotFoundError: [Errno 2] No such file or directory: '<HOME>/.hermes/cache/scratch/matrix/pkg/P9/PREREGISTERED_P9."
+ },
+ {
+  "script": "PAPER/recompute_paper_20261228.py",
+  "rc": 1,
+  "elapsed_s": 0.03,
+  "tail": "/verification.json'\", |     \"STRUCT E2/verification.json: [Errno 2] No such file or directory: './E2/verification.json'\", |     \"STRUCT M2/verification.json: [Errno 2] No such file or directory: './M2/verification.json'\" |   ], |   \"rc\": 1 | } | COMPARE -16/12 src/arith ok; paper_tokens=0; fails=28 "
+ },
+ {
+  "script": "PAPER/verify_paper.py",
+  "rc": 1,
+  "elapsed_s": 0.03,
+  "tail": "Traceback (most recent call last): |   File \"<HOME>/.hermes/cache/scratch/matrix/pkg/PAPER/verify_paper.py\", line 117, in <module> |     with open(PAPER, \"r\", encoding=\"utf-8\") as f: | FileNotFoundError: [Errno 2] No such file or directory: './PAPER/PAPER_JEPA_ROUND9_20261227.md'"
+ },
+ {
+  "script": "PAPER/verify_paper_20261228.py",
+  "rc": 1,
+  "elapsed_s": 0.03,
+  "tail": "Traceback (most recent call last): |   File \"<HOME>/.hermes/cache/scratch/matrix/pkg/PAPER/verify_paper_20261228.py\", line 117, in <module> |     with open(PAPER, \"r\", encoding=\"utf-8\") as f: | FileNotFoundError: [Errno 2] No such file or directory: './PAPER/PAPER_JEPA_ROUND9_20261228.md'"
+ },
+ {
+  "script": "PAPER_20261230/recompute_paper_new_draft_derived.py",
+  "rc": 1,
+  "elapsed_s": 0.03,
+  "tail": "/verification.json'\", |     \"STRUCT E2/verification.json: [Errno 2] No such file or directory: './E2/verification.json'\", |     \"STRUCT M2/verification.json: [Errno 2] No such file or directory: './M2/verification.json'\" |   ], |   \"rc\": 1 | } | COMPARE -16/12 src/arith ok; paper_tokens=0; fails=28 "
+ },
+ {
+  "script": "PAPER_20261230/venue_panel/verify_panel.py",
+  "rc": 1,
+  "elapsed_s": 0.03,
+  "tail": "\"<HOME>/.hermes/cache/scratch/matrix/pkg/PAPER_20261230/venue_panel/verify_panel.py\", line 21, in <module> |     brief = open(BRIEF, encoding=\"utf-8\").read() | FileNotFoundError: [Errno 2] No such file or directory: '<HOME>/.hermes/cache/scratch/matrix/pkg/PAPER_20261230/venue_panel/BRIEF."
+ },
+ {
+  "script": "PAPER_20261230/verify_merge.py",
+  "rc": 1,
+  "elapsed_s": 0.03,
+  "tail": "Traceback (most recent call last): |   File \"<HOME>/.hermes/cache/scratch/matrix/pkg/PAPER_20261230/verify_merge.py\", line 13, in <module> |     old = open(OLD, \"rb\").read() | FileNotFoundError: [Errno 2] No such file or directory: './PAPER/PAPER_JEPA_ROUND9_20261228.md'"
+ },
+ {
+  "script": "PAPER_20261230/verify_paper_new_draft_derived.py",
+  "rc": 1,
+  "elapsed_s": 0.03,
+  "tail": "t recent call last): |   File \"<HOME>/.hermes/cache/scratch/matrix/pkg/PAPER_20261230/verify_paper_new_draft_derived.py\", line 117, in <module> |     with open(PAPER, \"r\", encoding=\"utf-8\") as f: | FileNotFoundError: [Errno 2] No such file or directory: 'PAPER_20261230/PAPER_JEPA_ROUND9_2026123"
+ },
+ {
+  "script": "PAPER_RULES/patches/verify_declarations.py",
+  "rc": 1,
+  "elapsed_s": 0.04,
+  "tail": "/pkg/PAPER_RULES/patches/verify_declarations.py\", line 89, in main |     repo = json.load(open(os.path.join(ROOT, \"S1_SEEDS\", \"evidence\", \"repo.json\"), encoding=\"utf-8\")) | FileNotFoundError: [Errno 2] No such file or directory: '<HOME>/.hermes/cache/scratch/matrix/pkg/S1_SEEDS/evidence/repo.js"
+ },
+ {
+  "script": "PAPER_RULES/patches/verify_p0_2.py",
+  "rc": 1,
+  "elapsed_s": 0.04,
+  "tail": "File \"<HOME>/.hermes/cache/scratch/matrix/pkg/PAPER_RULES/patches/verify_p0_2.py\", line 120, in main |     md = open(a.patch, encoding=\"utf-8\").read() | FileNotFoundError: [Errno 2] No such file or directory: '<HOME>/.hermes/cache/scratch/matrix/pkg/PAPER_RULES/patches/P0-2_related_work.md"
+ },
+ {
+  "script": "PAPER_RULES/patches/verify_p0_4.py",
+  "rc": 1,
+  "elapsed_s": 0.05,
+  "tail": "e 85, in main |     pm = load(ROOT9 / card / \"paired_metrics.json\") |   File \"<HOME>/.hermes/cache/scratch/matrix/pkg/PAPER_RULES/patches/verify_p0_4.py\", line 47, in load |     with open(p, \"r\", encoding=\"utf-8\") as f: | FileNotFoundError: [Errno 2] No such file or directory: 'R2/paired_metric"
+ },
+ {
+  "script": "PAPER_RULES/verify_corpus_structure.py",
+  "rc": 1,
+  "elapsed_s": 0.04,
+  "tail": "ile \"<HOME>/.hermes/cache/scratch/matrix/pkg/PAPER_RULES/verify_corpus_structure.py\", line 25, in <module> |     files = sorted(f[:-4] for f in os.listdir(FT) if f.endswith(\".txt\")) | FileNotFoundError: [Errno 2] No such file or directory: '<HOME>/.hermes/cache/scratch/matrix/pkg/N3/fullte"
+ },
+ {
+  "script": "PAPER_RULES/verify_rules.py",
+  "rc": 1,
+  "elapsed_s": 0.04,
+  "tail": "kg/PAPER_RULES/verify_rules.py\", line 154, in <module> |     main() |   File \"<HOME>/.hermes/cache/scratch/matrix/pkg/PAPER_RULES/verify_rules.py\", line 109, in main |     md = open(a.md, encoding=\"utf-8\").read() | FileNotFoundError: [Errno 2] No such file or directory: 'PAPER_RULES/RULES_EXTER"
+ },
+ {
+  "script": "R1/recompute.py",
+  "rc": 1,
+  "elapsed_s": 0.05,
+  "tail": "with self.open(mode='r', encoding=encoding, errors=errors) as f: |   File \"/usr/lib/python3.10/pathlib.py\", line 1119, in open |     return self._accessor.open(self, mode, buffering, encoding, errors, | FileNotFoundError: [Errno 2] No such file or directory: 'upstream/round2/A2/paired_records.jsonl'"
+ },
+ {
+  "script": "R2/verify.py",
+  "rc": 1,
+  "elapsed_s": 0.05,
+  "tail": "rs=errors) as f: |   File \"/usr/lib/python3.10/pathlib.py\", line 1119, in open |     return self._accessor.open(self, mode, buffering, encoding, errors, | FileNotFoundError: [Errno 2] No such file or directory: '<HOME>/.hermes/cache/scratch/matrix/pkg/R2/remote_results/paired_intact_n50/status."
+ },
+ {
+  "script": "R3/verify.py",
+  "rc": 1,
+  "elapsed_s": 0.05,
+  "tail": "', encoding=encoding, errors=errors) as f: |   File \"/usr/lib/python3.10/pathlib.py\", line 1119, in open |     return self._accessor.open(self, mode, buffering, encoding, errors, | FileNotFoundError: [Errno 2] No such file or directory: '<HOME>/.hermes/cache/scratch/matrix/pkg/R3/PREREGISTERED."
+ },
+ {
+  "script": "R4/verify.py",
+  "rc": 1,
+  "elapsed_s": 0.05,
+  "tail": "f: |   File \"/usr/lib/python3.10/pathlib.py\", line 1119, in open |     return self._accessor.open(self, mode, buffering, encoding, errors, | FileNotFoundError: [Errno 2] No such file or directory: '<HOME>/.hermes/cache/scratch/matrix/pkg/R4/remote_results/R4_runs/paired_seed1_intact_n50/status."
+ },
+ {
+  "script": "R5/verify.py",
+  "rc": 1,
+  "elapsed_s": 0.05,
+  "tail": "', encoding=encoding, errors=errors) as f: |   File \"/usr/lib/python3.10/pathlib.py\", line 1119, in open |     return self._accessor.open(self, mode, buffering, encoding, errors, | FileNotFoundError: [Errno 2] No such file or directory: '<HOME>/.hermes/cache/scratch/matrix/pkg/R5/PREREGISTERED."
+ },
+ {
+  "script": "R6/verify.py",
+  "rc": 1,
+  "elapsed_s": 0.05,
+  "tail": "', encoding=encoding, errors=errors) as f: |   File \"/usr/lib/python3.10/pathlib.py\", line 1119, in open |     return self._accessor.open(self, mode, buffering, encoding, errors, | FileNotFoundError: [Errno 2] No such file or directory: '<HOME>/.hermes/cache/scratch/matrix/pkg/R6/PREREGISTERED."
+ },
+ {
+  "script": "R7/verify.py",
+  "rc": 1,
+  "elapsed_s": 0.05,
+  "tail": "', encoding=encoding, errors=errors) as f: |   File \"/usr/lib/python3.10/pathlib.py\", line 1119, in open |     return self._accessor.open(self, mode, buffering, encoding, errors, | FileNotFoundError: [Errno 2] No such file or directory: '<HOME>/.hermes/cache/scratch/matrix/pkg/R7/PREREGISTERED."
+ },
+ {
+  "script": "R8/verify.py",
+  "rc": 1,
+  "elapsed_s": 0.05,
+  "tail": "', encoding=encoding, errors=errors) as f: |   File \"/usr/lib/python3.10/pathlib.py\", line 1119, in open |     return self._accessor.open(self, mode, buffering, encoding, errors, | FileNotFoundError: [Errno 2] No such file or directory: '<HOME>/.hermes/cache/scratch/matrix/pkg/R8/PREREGISTERED."
+ },
+ {
+  "script": "R9_2/verify.py",
+  "rc": 1,
+  "elapsed_s": 0.22,
+  "tail": "encoding=encoding, errors=errors) as f: |   File \"/usr/lib/python3.10/pathlib.py\", line 1119, in open |     return self._accessor.open(self, mode, buffering, encoding, errors, | FileNotFoundError: [Errno 2] No such file or directory: '<HOME>/.hermes/cache/scratch/matrix/pkg/R9_2/PREREGISTERED.j"
+ },
+ {
+  "script": "R9_3/verify.py",
+  "rc": 1,
+  "elapsed_s": 0.19,
+  "tail": "encoding=encoding, errors=errors) as f: |   File \"/usr/lib/python3.10/pathlib.py\", line 1119, in open |     return self._accessor.open(self, mode, buffering, encoding, errors, | FileNotFoundError: [Errno 2] No such file or directory: '<HOME>/.hermes/cache/scratch/matrix/pkg/R9_3/PREREGISTERED.j"
+ },
+ {
+  "script": "R9_4/verify.py",
+  "rc": 1,
+  "elapsed_s": 0.18,
+  "tail": "encoding=encoding, errors=errors) as f: |   File \"/usr/lib/python3.10/pathlib.py\", line 1119, in open |     return self._accessor.open(self, mode, buffering, encoding, errors, | FileNotFoundError: [Errno 2] No such file or directory: '<HOME>/.hermes/cache/scratch/matrix/pkg/R9_4/PREREGISTERED.j"
+ },
+ {
+  "script": "R9_5/verify.py",
+  "rc": 1,
+  "elapsed_s": 0.21,
+  "tail": "encoding=encoding, errors=errors) as f: |   File \"/usr/lib/python3.10/pathlib.py\", line 1119, in open |     return self._accessor.open(self, mode, buffering, encoding, errors, | FileNotFoundError: [Errno 2] No such file or directory: '<HOME>/.hermes/cache/scratch/matrix/pkg/R9_5/PREREGISTERED.j"
+ },
+ {
+  "script": "S1/verify_s1_numbers.py",
+  "rc": 1,
+  "elapsed_s": 0.03,
+  "tail": "-\") for k, v in SRC.items()} |   File \"<HOME>/.hermes/cache/scratch/matrix/pkg/S1/verify_s1_numbers.py\", line 17, in <dictcomp> |     texts = {k: io.open(v, encoding=\"utf-8\").read().replace(\"−\", \"-\") for k, v in SRC.items()} | FileNotFoundError: [Errno 2] No such file or directory: './P5B/REPOR"
+ },
+ {
+  "script": "S1_SEEDS/verify_pool.py",
+  "rc": 1,
+  "elapsed_s": 0.04,
+  "tail": "encoding=encoding, errors=errors) as f: |   File \"/usr/lib/python3.10/pathlib.py\", line 1119, in open |     return self._accessor.open(self, mode, buffering, encoding, errors, | FileNotFoundError: [Errno 2] No such file or directory: '<HOME>/.hermes/cache/scratch/matrix/pkg/S1_SEEDS/seed_pool.j"
+ },
+ {
+  "script": "T3/T3D/recompute/recompute_independent.py",
+  "rc": 3,
+  "elapsed_s": 0.7,
+  "tail": "usage: recompute_independent.py <evidence.json> <out.json>"
+ },
+ {
+  "script": "U1/recompute_u1.py.txt",
+  "rc": 1,
+  "elapsed_s": 2.4,
+  "tail": "Traceback (most recent call last): |   File \"<HOME>/.hermes/cache/scratch/matrix/pkg/U1/recompute_u1.py.txt\", line 20, in <module> |     import hdf5plugin  # noqa: F401  (registers H5 compression filters) | ModuleNotFoundError: No module named 'hdf5plugin'"
+ },
+ {
+  "script": "V1/verify.py.txt",
+  "rc": 1,
+  "elapsed_s": 0.09,
+  "tail": "ne 1134, in read_text |     with self.open(mode='r', encoding=encoding, errors=errors) as f: |   File \"/usr/lib/python3.10/pathlib.py\", line 1119, in open |     return self._accessor.open(self, mode, buffering, encoding, errors, | FileNotFoundError: [Errno 2] No such file or directory: 'PREREGISTERE"
+ },
+ {
+  "script": "V2/verify.py.txt",
+  "rc": 1,
+  "elapsed_s": 0.18,
+  "tail": "n(mode='r', encoding=encoding, errors=errors) as f: |   File \"/usr/lib/python3.10/pathlib.py\", line 1119, in open |     return self._accessor.open(self, mode, buffering, encoding, errors, | FileNotFoundError: [Errno 2] No such file or directory: '<HOME>/.hermes/cache/scratch/matrix/pkg/V2/data."
+ },
+ {
+  "script": "VIZ/verify.py",
+  "rc": 1,
+  "elapsed_s": 0.05,
+  "tail": "e existing path: z4_report | FAIL absolute existing path: z4_selfcheck | FAIL absolute existing path: z1_evidence | FAIL absolute existing path: z1_recall | FAIL absolute existing path: z2_evidence | FAIL absolute existing path: z5_evidence | FAIL absolute existing path: index | FAIL absolute existi"
+ },
+ {
+  "script": "WRITEUP_20261228/recompute_writeup.py",
+  "rc": 1,
+  "elapsed_s": 0.03,
+  "tail": "MISSING ./WRITEUP_20261228/WRITEUP.md"
+ },
+ {
+  "script": "recompute_assets_index.py",
+  "rc": 1,
+  "elapsed_s": 0.04,
+  "tail": "recompute_assets_index.py\", line 87, in main |     rows = parse_index(INDEX) |   File \"<HOME>/.hermes/cache/scratch/matrix/pkg/recompute_assets_index.py\", line 43, in parse_index |     with open(path, encoding=\"utf-8\") as f: | FileNotFoundError: [Errno 2] No such file or directory: './ASSETS_IN"
+ },
+ {
+  "script": "run_all.py",
+  "rc": 1,
+  "elapsed_s": 1.06,
+  "tail": "----------------------------------------------------- | S1 通过 0 / 不符 0 | S2 通过 11 / 不符 0 / 未随包提供 2 | S3 一致 88 / 不一致 0（重算局数 3128） | SKIP 明细: |   - S2: T3D 的 T3D/verification.json 未随包提供（见 FAILURES.md） |   - S2: V3 的 V3/verification.json 未随包提供（见 FAILURES.md） | FAIL 明细: |   - S1: manifest.json 缺失 | OVER"
+ },
+ {
+  "script": "verify_round9.py",
+  "rc": 1,
+  "elapsed_s": 0.05,
+  "tail": "new/changed/unchanged/disappeared sets recomputed; R1 raw-record recomputation; R2/R4/R5 paired-outcome, exact McNemar, L2 and first-divergence recomputation\", \"previous_task_id\": \"t_4a37bc9d\", \"rc\": 1, \"readings_total\": 9, \"schema\": \"round9-z8-independent-verification-v2\", \"task_id\": \"t_86c4809f\"}"
+ }
+]

@@ -1,0 +1,198 @@
+{
+ "generated_by": "evidence/make_taxonomy.py",
+ "source_matrix": "evidence/script_run_matrix_v4.json",
+ "note": "v4 实跑矩阵里每一个 rc≠0 的脚本逐个归入且仅归入六类之一，无「其他」；错误行取 v4 运行时 stdout/stderr 原文（截断 300 字）。",
+ "n_scripts": 16,
+ "n_v4_total": 53,
+ "v4_rc_distribution": {
+  "rc=0": 37,
+  "rc=1": 16
+ },
+ "class_distribution": {
+  "①缺输入": 8,
+  "②哈希不匹配": 1,
+  "③硬编码绝对路径": 1,
+  "④依赖版本": 1,
+  "⑤需 GPU/需外部大资产": 2,
+  "⑥脚本自身缺陷": 3
+ },
+ "n_fixable": 0,
+ "rows": [
+  {
+   "script": "F1/verify_f1.py",
+   "class": "3",
+   "class_name": "③硬编码绝对路径",
+   "v4_rc": 1,
+   "v3_rc": 1,
+   "v4_key_error_line": "FileNotFoundError: [Errno 2] No such file or directory: '<HOME>/work/jepa-swarm-20261217/lean/jepa-fv/JepaFv'",
+   "root_cause": "脚本 os.listdir 写死包外绝对路径 '<HOME>/work/jepa-swarm-20261217/lean/jepa-fv/JepaFv'；该 Lean 4 仓库 7.9 GiB 且需 lake，按政策不随包，路径改相对包根也无文件可指",
+   "fixable": false,
+   "fix_action": "不修（不得凭空造目录、不改判据）；记 FAILURES"
+  },
+  {
+   "script": "N1/verify_n1.py",
+   "class": "1",
+   "class_name": "①缺输入",
+   "v4_rc": 1,
+   "v3_rc": 1,
+   "v4_key_error_line": "FileNotFoundError: [Errno 2] No such file or directory: '<HOME>/.hermes/cache/scratch/arxiv_all.json'",
+   "root_cause": "需 '<HOME>/.hermes/cache/scratch/arxiv_all.json'，本机各处均不存在（非包内输入）",
+   "fixable": false,
+   "fix_action": "不修；记 FAILURES"
+  },
+  {
+   "script": "ORG/recompute_orch_acceptance.py",
+   "class": "1",
+   "class_name": "①缺输入",
+   "v4_rc": 1,
+   "v3_rc": 0,
+   "v4_key_error_line": "FileNotFoundError: [Errno 2] No such file or directory: '<HOME>/.hermes/skills/governance/pulsed-orchestration/SKILL.md'",
+   "root_cause": "需 <HOME>/.hermes 系统件（pulsed-orchestration/SKILL.md、gate、template、ledger），按政策不随包；v3 时代包内曾有字面 <HOME>/ 目录（本方系统件误入），已清零，故 rc 0→1",
+   "fixable": false,
+   "fix_action": "不修（政策不随包）；记 FAILURES 并说明 rc 变化根因"
+  },
+  {
+   "script": "PAPER/verify_paper.py",
+   "class": "1",
+   "class_name": "①缺输入",
+   "v4_rc": 1,
+   "v3_rc": 1,
+   "v4_key_error_line": "",
+   "root_cause": "断言 source_path_exists 指向 ./round9/… 与 <HOME>/llm-wiki-vault 认知节点，均不随包",
+   "fixable": false,
+   "fix_action": "不修；记 FAILURES"
+  },
+  {
+   "script": "PAPER/verify_paper_20261228.py",
+   "class": "1",
+   "class_name": "①缺输入",
+   "v4_rc": 1,
+   "v3_rc": 1,
+   "v4_key_error_line": "",
+   "root_cause": "断言 source_path_exists 指向 ./round9/… 与 <HOME>/llm-wiki-vault 节点，均不随包",
+   "fixable": false,
+   "fix_action": "不修；记 FAILURES"
+  },
+  {
+   "script": "PAPER_20261230/venue_panel/verify_panel.py",
+   "class": "6",
+   "class_name": "⑥脚本自身缺陷",
+   "v4_rc": 1,
+   "v3_rc": 1,
+   "v4_key_error_line": "CHECKS=17 FAILS=2",
+   "root_cause": "脚本 glob 把 GATE_CLASSIFICATION_20261230.md 当厂商答卷（题号行数 0、vendor=GATE），致 C1/C2 两项失败；输入齐、依赖齐，属脚本自身 glob 缺陷",
+   "fixable": false,
+   "fix_action": "不修（改脚本 glob 等于改判据）；记 FAILURES"
+  },
+  {
+   "script": "PAPER_20261230/verify_paper_new_draft_derived.py",
+   "class": "1",
+   "class_name": "①缺输入",
+   "v4_rc": 1,
+   "v3_rc": 1,
+   "v4_key_error_line": "",
+   "root_cause": "断言 source_path_exists 指向 ./round9/… 与 <HOME>/llm-wiki-vault 节点，均不随包",
+   "fixable": false,
+   "fix_action": "不修；记 FAILURES"
+  },
+  {
+   "script": "PAPER_RULES/patches/verify_declarations.py",
+   "class": "6",
+   "class_name": "⑥脚本自身缺陷",
+   "v4_rc": 1,
+   "v3_rc": 1,
+   "v4_key_error_line": "FAIL  reproduce_all.sh 确实不存在（声明写「未落盘」属实）  | True",
+   "root_cause": "声明断言「reproduce_all.sh 未落盘/未提供」，但包内确实随包了 reproduce_all.sh，存在性断言与现状矛盾（其余 97 项 PASS，含 2 处脚本 sha 已按包内实际值更新）",
+   "fixable": false,
+   "fix_action": "不修（要么改声明要么删脚本，二者都改判据）；记 FAILURES"
+  },
+  {
+   "script": "PAPER_RULES/patches/verify_p0_4.py",
+   "class": "1",
+   "class_name": "①缺输入",
+   "v4_rc": 1,
+   "v3_rc": 1,
+   "v4_key_error_line": "FAIL P10 Task D 15/16 probe_cannot_resolve | n=0/0",
+   "root_cause": "需 P0-4_repro.md / round9_code.tar.gz / round9_code.sha256 三件打包产物，在 round9 内亦不存在（已 find 确认）；另有 README 引用源路径前缀不在包内",
+   "fixable": false,
+   "fix_action": "不修；记 FAILURES"
+  },
+  {
+   "script": "R6/verify.py",
+   "class": "6",
+   "class_name": "⑥脚本自身缺陷",
+   "v4_rc": 1,
+   "v3_rc": 1,
+   "v4_key_error_line": "assert r5_summary[\"action_metric\"][\"l2_mean\"] == 5.576754154445569",
+   "root_cause": "断言 r5_summary['action_metric']['l2_mean'] == 5.576754154445569；R5/verify.py 先跑会覆写 R5/paired_metrics.json，statistics.mean 重算值与冻结值差 1 ULP，全等断言失败（单独跑 R6 则 rc=0）",
+   "fixable": false,
+   "fix_action": "不修（不得改读数数值、不得放宽断言）；记 FAILURES"
+  },
+  {
+   "script": "S1/verify_s1_numbers.py",
+   "class": "1",
+   "class_name": "①缺输入",
+   "v4_rc": 1,
+   "v3_rc": 1,
+   "v4_key_error_line": "FileNotFoundError: [Errno 2] No such file or directory: '<HOME>/llm-wiki-vault/wiki/cognition-20261226-jepa-round9-tworoom-predictor-consumption.md'",
+   "root_cause": "需 '<HOME>/llm-wiki-vault/wiki/cognition-20261226-jepa-round9-tworoom-predictor-consumption.md'，认知节点按政策不随包",
+   "fixable": false,
+   "fix_action": "不修；记 FAILURES"
+  },
+  {
+   "script": "U1/recompute_u1.py",
+   "class": "4",
+   "class_name": "④依赖版本",
+   "v4_rc": 1,
+   "v3_rc": 1,
+   "v4_key_error_line": "ModuleNotFoundError: No module named 'hdf5plugin'",
+   "root_cause": "import hdf5plugin 失败（本机未装）；且 H5 = <WINHOME>\\user\\SADL_repro\\hf\\datasets\\tworoom.h5 为 242 GiB 数据集、需 GPU，requirements.txt 未列 hdf5plugin",
+   "fixable": false,
+   "fix_action": "不修（补 hdf5plugin 仍缺 242 GiB H5 与 GPU，改不动）；记 FAILURES"
+  },
+  {
+   "script": "VIZ/verify.py",
+   "class": "1",
+   "class_name": "①缺输入",
+   "v4_rc": 1,
+   "v3_rc": 1,
+   "v4_key_error_line": "FAIL absolute existing path: r1_report",
+   "root_cause": "断言 absolute existing path: z1_evidence/z1_recall/z2_evidence/z5_evidence/index/data，这些是 upstream/round9 资产路径，不随包",
+   "fixable": false,
+   "fix_action": "不修；记 FAILURES"
+  },
+  {
+   "script": "WRITEUP_20261228/recompute_writeup.py",
+   "class": "2",
+   "class_name": "②哈希不匹配",
+   "v4_rc": 1,
+   "v3_rc": 1,
+   "v4_key_error_line": "[FAIL] PAPER-VERIFY 论文自检 403/0                                 src=PAPER/verify_paper.json                    val=369/20",
+   "root_cause": "PAPER-VERIFY 项期望 403/0，实读 PAPER/verify_paper.json 为 369/20；该 json 由上游 PAPER/verify_paper.py 产出，上游因缺 round9/vault 输入而未全过，级联到本脚本（其余 92/93 PASS，含 PAPER-SHA-MD/PDF 未变）",
+   "fixable": false,
+   "fix_action": "不修（上游缺输入，非本脚本哈希常量错）；记 FAILURES"
+  },
+  {
+   "script": "recompute_assets_index.py",
+   "class": "5",
+   "class_name": "⑤需 GPU/需外部大资产",
+   "v4_rc": 1,
+   "v3_rc": 1,
+   "v4_key_error_line": "",
+   "root_cause": "需 round9 全资产树（6.2 GiB）与 <HOME>/.hermes 系统件做覆盖对账，COVERAGE-MISSING 53+ 条",
+   "fixable": false,
+   "fix_action": "不修；记 FAILURES"
+  },
+  {
+   "script": "verify_round9.py",
+   "class": "5",
+   "class_name": "⑤需 GPU/需外部大资产",
+   "v4_rc": 1,
+   "v3_rc": 1,
+   "v4_key_error_line": "",
+   "root_cause": "需 round9 全资产树（6.2 GiB）、ASSETS_ROUND9 全量清单与 prev 快照，old path status mismatch 多条",
+   "fixable": false,
+   "fix_action": "不修；记 FAILURES"
+  }
+ ]
+}

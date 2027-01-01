@@ -1,0 +1,52 @@
+{
+  "figure": "figures/fig1_main_result.png",
+  "script": "verify/make_fig1.py",
+  "provenance": {
+    "source_paper": "round9/PAPER_20261230/PAPER_JEPA_ROUND9_20261230.md",
+    "source_sha256": "09c4183e030c60f68f7725ec896bd76cff7535db54888d58b8f578359d553eaa",
+    "rule": "本文件只登记旧稿已写出的读数（x/50），不重算、不新增；百分比仅为 x/50×100 的显示换算。",
+    "n_per_arm": 50,
+    "seed_basis": "§5.2 取 eval seed 0 的表格行（与该节内 seed 1/42 行不冲突，仅作展示口径统一）；§5.14 为 eval seed 0。"
+  },
+  "arms": [
+    {
+      "key": "intact",
+      "label": "intact（原样使用预测器）",
+      "source_section": "§5.2",
+      "source_lines": [247, 250, 252, 253]
+    },
+    {
+      "key": "bypass",
+      "label": "bypass（旁路：z_next* 改用 goal−current）",
+      "source_section": "§5.2",
+      "source_lines": [247, 250, 252, 253]
+    },
+    {
+      "key": "discard",
+      "label": "discard（丢弃：全程用 z_t，predictor 调用 0 次）",
+      "source_section": "§5.14（臂 B = armB_discard_predictor）",
+      "source_lines": [450, 451, 452, 453],
+      "label_basis": "「不调用 predictor、predictor 前向 0 次」出自 §5.14 第446行口径句与第455行 F2 计数。"
+    }
+  ],
+  "values": [
+    {"task": "TwoRoom", "arm": "intact",  "success": 50, "n": 50, "rate_pct": 100.0, "paper_line": 247, "paper_cell": "50/50"},
+    {"task": "TwoRoom", "arm": "bypass",  "success": 34, "n": 50, "rate_pct": 68.0,  "paper_line": 247, "paper_cell": "34/50"},
+    {"task": "TwoRoom", "arm": "discard", "success": 50, "n": 50, "rate_pct": 100.0, "paper_line": 450, "paper_cell": "50/50"},
+    {"task": "PushT",   "arm": "intact",  "success": 43, "n": 50, "rate_pct": 86.0,  "paper_line": 250, "paper_cell": "43/50"},
+    {"task": "PushT",   "arm": "bypass",  "success": 1,  "n": 50, "rate_pct": 2.0,   "paper_line": 250, "paper_cell": "1/50"},
+    {"task": "PushT",   "arm": "discard", "success": 9,  "n": 50, "rate_pct": 18.0,  "paper_line": 451, "paper_cell": "9/50"},
+    {"task": "Reacher", "arm": "intact",  "success": 43, "n": 50, "rate_pct": 86.0,  "paper_line": 252, "paper_cell": "43/50"},
+    {"task": "Reacher", "arm": "bypass",  "success": 27, "n": 50, "rate_pct": 54.0,  "paper_line": 252, "paper_cell": "27/50"},
+    {"task": "Reacher", "arm": "discard", "success": 40, "n": 50, "rate_pct": 80.0,  "paper_line": 452, "paper_cell": "40/50"},
+    {"task": "Cube",    "arm": "intact",  "success": 50, "n": 50, "rate_pct": 100.0, "paper_line": 253, "paper_cell": "50/50"},
+    {"task": "Cube",    "arm": "bypass",  "success": 33, "n": 50, "rate_pct": 66.0,  "paper_line": 253, "paper_cell": "33/50"},
+    {"task": "Cube",    "arm": "discard", "success": 34, "n": 50, "rate_pct": 68.0,  "paper_line": 453, "paper_cell": "34/50"}
+  ],
+  "value_count": 12,
+  "excluded_from_figure": [
+    {
+      "note": "§5.2 同节另有 TwoRoom seed 1/42 与 PushT seed 42 的行（第248/249/251行），以及 §5.14 臂 A（第450-453行）四格；臂 A 与 §5.2 intact 逐格相同，不重复入图。"
+    }
+  ]
+}

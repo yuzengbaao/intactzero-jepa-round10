@@ -1,0 +1,97 @@
+{
+  "pkg": "<WORK>/REWRITE_20261230/verify/pkg_pos",
+  "tar": "<WORK>/REWRITE_20261230/verify/pkg_pos.tar.gz",
+  "generated_at": "2026-12-30T23:47:31+08:00",
+  "interpreter": "/usr/bin/python3.10",
+  "python": "3.10.12",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "overall": "PASS",
+  "exit_code": 0,
+  "checks": {
+    "P1": {
+      "name": "完整性",
+      "status": "PASS",
+      "fails": [],
+      "manifest_files": 5,
+      "checked_files": 5,
+      "missing_files": [],
+      "unlisted_files": [],
+      "notes": []
+    },
+    "P2": {
+      "name": "可跑性",
+      "status": "PASS",
+      "fails": [],
+      "readme": "README.md",
+      "readme_declared_steps": [
+        "- CPU 即可，不依赖 GPU",
+        "## 不可跑步骤（需 GPU / 需外部资产，不计入可跑范围）",
+        "| `train_full.py`（未随包提供） | 需 GPU | 需 CUDA GPU，不在本包 P2 可跑范围 |",
+        "| `fetch_external.py`（未随包提供） | 需外部资产 | 需外部下载数据集，不在本包 P2 可跑范围 |"
+      ],
+      "entry": "run.py",
+      "entry_source": "manifest.entry",
+      "import_audit": {
+        "allowed_third_party": [
+          "numpy",
+          "scipy"
+        ],
+        "problems": [],
+        "scope": "single-entry"
+      },
+      "script_class_table": {
+        "required": 0,
+        "rows": 0,
+        "missing": [],
+        "extra": [],
+        "note": "包内无非入口 .py 脚本，分类表要求空集满足"
+      },
+      "run": {
+        "rc": 0,
+        "duration_s": 0.889,
+        "stdout_tail": "{\"n\": 12, \"mean\": 0.5133333333333333, \"sd\": 0.07499494932488736, \"t\": 0.6158817620514386, \"p\": 0.5505037156037178}\n",
+        "stderr_tail": "",
+        "error": null,
+        "cwd": null
+      }
+    },
+    "P3": {
+      "name": "匿名化",
+      "status": "PASS",
+      "fails": [],
+      "scanned_files": 5,
+      "skipped_binary": [
+        {
+          "file": "figures/fig1.png",
+          "reason": "非文本扩展名 .png"
+        }
+      ],
+      "hits_total": 0,
+      "hits": []
+    },
+    "P4": {
+      "name": "校验",
+      "status": "PASS",
+      "fails": [],
+      "manifest_tar_sha256": "d6a1037cb053b66cc3500aac56282cdd3e0f2c773e18f96076d4b0bbdcaef0e7",
+      "tar_sha256": "d6a1037cb053b66cc3500aac56282cdd3e0f2c773e18f96076d4b0bbdcaef0e7",
+      "tar_checked": true,
+      "tar_field": {
+        "source": "manifest.tar.sha256",
+        "path": "pkg_pos.tar.gz"
+      },
+      "tar_path": "verify/pkg_pos.tar.gz"
+    },
+    "P5": {
+      "name": "诚实",
+      "status": "PASS",
+      "fails": [],
+      "path": "FAILURES.md",
+      "bytes": 373,
+      "chars": 185,
+      "first_line": "# FAILURES.md —— 已知未通过 / 不可跑项"
+    }
+  },
+  "failures": []
+}

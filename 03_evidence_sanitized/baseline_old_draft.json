@@ -1,0 +1,883 @@
+{
+  "input": {
+    "md_path": "<HOME>/work/intactzero-full-20261225/round9/PAPER_20261230/PAPER_JEPA_ROUND9_20261230.md",
+    "md_bytes": 170864,
+    "md_lines": 1006,
+    "md_sha256": "09c4183e030c60f68f7725ec896bd76cff7535db54888d58b8f578359d553eaa"
+  },
+  "metrics": {
+    "h2_count": {
+      "value": 13,
+      "threshold": null,
+      "pass": null,
+      "note": "PREREG 未设阈值，仅记录"
+    },
+    "h3_count": {
+      "value": 57,
+      "threshold": null,
+      "pass": null,
+      "note": "PREREG 未设阈值，仅记录"
+    },
+    "results_subsections": {
+      "value": 21,
+      "threshold": {
+        "op": "<=",
+        "value": 8
+      },
+      "pass": false,
+      "note": "标题含「结果」的二级节下的三级子节数（节存在=True）"
+    },
+    "table_rows": {
+      "value": 222,
+      "threshold": {
+        "op": "<=",
+        "value": 120
+      },
+      "pass": false,
+      "note": "以 | 开头的行（全文）"
+    },
+    "body_cjk": {
+      "value": 19723,
+      "threshold": {
+        "op": "<=",
+        "value": 11833,
+        "formula": "floor(旧稿正文CJK × 0.60)",
+        "baseline_body_cjk": 19723,
+        "ratio": 0.6
+      },
+      "pass": false,
+      "note": "排除参考文献与附录两节"
+    },
+    "images": {
+      "value": 0,
+      "threshold": {
+        "op": ">=",
+        "value": 1
+      },
+      "pass": false,
+      "note": "Markdown ![alt](path) 形式"
+    },
+    "abstract_cjk": {
+      "value": 1672,
+      "threshold": {
+        "op": "<=",
+        "value": 300
+      },
+      "pass": false,
+      "note": "标题含「摘要」的二级节正文 CJK（节存在=True）"
+    },
+    "leak_hits": {
+      "value": 129,
+      "threshold": {
+        "op": "==",
+        "value": 0
+      },
+      "pass": false,
+      "note": "匹配 <OWNER> / <HOME>/ / <HOST> / <OWNER>"
+    }
+  },
+  "leaks": {
+    "hits": 129,
+    "hit_line_count": 107,
+    "hit_lines": [
+      3,
+      40,
+      44,
+      48,
+      54,
+      112,
+      118,
+      123,
+      132,
+      133,
+      134,
+      135,
+      136,
+      138,
+      149,
+      151,
+      202,
+      221,
+      236,
+      237,
+      238,
+      266,
+      291,
+      317,
+      340,
+      357,
+      375,
+      394,
+      408,
+      418,
+      427,
+      437,
+      446,
+      460,
+      469,
+      477,
+      479,
+      481,
+      483,
+      487,
+      495,
+      503,
+      509,
+      544,
+      584,
+      641,
+      687,
+      758,
+      759,
+      760,
+      772,
+      773,
+      774,
+      776,
+      777,
+      778,
+      779,
+      780,
+      781,
+      782,
+      783,
+      784,
+      785,
+      786,
+      787,
+      788,
+      789,
+      790,
+      792,
+      793,
+      794,
+      795,
+      796,
+      797,
+      803,
+      806,
+      807,
+      808,
+      809,
+      810,
+      811,
+      812,
+      813,
+      814,
+      817,
+      818,
+      819,
+      822,
+      825,
+      828,
+      829,
+      830,
+      831,
+      832,
+      833,
+      834,
+      835,
+      836,
+      837,
+      838,
+      843,
+      847,
+      856,
+      878,
+      886,
+      933,
+      934
+    ],
+    "details": [
+      {
+        "line": 3,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 40,
+        "pattern": "baozong",
+        "match": "<OWNER>"
+      },
+      {
+        "line": 40,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 44,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 44,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 48,
+        "pattern": "baozong",
+        "match": "<OWNER>"
+      },
+      {
+        "line": 48,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 54,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 112,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 118,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 118,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 123,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 132,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 132,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 132,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 133,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 133,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 134,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 135,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 136,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 136,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 138,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 149,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 151,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 202,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 202,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 221,
+        "pattern": "host_<HOST>",
+        "match": "<HOST>"
+      },
+      {
+        "line": 221,
+        "pattern": "host_<HOST>",
+        "match": "<HOST>"
+      },
+      {
+        "line": 236,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 237,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 238,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 266,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 291,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 317,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 340,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 357,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 375,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 375,
+        "pattern": "host_<HOST>",
+        "match": "<HOST>"
+      },
+      {
+        "line": 394,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 408,
+        "pattern": "host_<HOST>",
+        "match": "<HOST>"
+      },
+      {
+        "line": 418,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 427,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 427,
+        "pattern": "host_<HOST>",
+        "match": "<HOST>"
+      },
+      {
+        "line": 437,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 446,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 460,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 460,
+        "pattern": "host_<HOST>",
+        "match": "<HOST>"
+      },
+      {
+        "line": 469,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 477,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 479,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 481,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 481,
+        "pattern": "host_<HOST>",
+        "match": "<HOST>"
+      },
+      {
+        "line": 483,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 487,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 495,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 503,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 509,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 544,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 584,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 584,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 641,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 687,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 687,
+        "pattern": "host_<HOST>",
+        "match": "<HOST>"
+      },
+      {
+        "line": 687,
+        "pattern": "host_<HOST>",
+        "match": "<HOST>"
+      },
+      {
+        "line": 758,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 759,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 760,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 772,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 773,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 774,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 776,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 777,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 778,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 779,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 780,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 781,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 782,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 783,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 784,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 785,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 786,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 787,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 788,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 789,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 790,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 792,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 793,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 794,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 795,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 796,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 797,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 797,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 797,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 803,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 806,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 807,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 808,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 809,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 810,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 811,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 812,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 813,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 814,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 817,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 818,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 819,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 822,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 825,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 828,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 829,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 830,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 831,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 832,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 833,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 834,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 835,
+        "pattern": "host_<HOST>",
+        "match": "<HOST>"
+      },
+      {
+        "line": 836,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 837,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 838,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 843,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 847,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 847,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 856,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 878,
+        "pattern": "host_<HOST>",
+        "match": "<HOST>"
+      },
+      {
+        "line": 886,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 933,
+        "pattern": "abs_path_home",
+        "match": "<HOME>/"
+      },
+      {
+        "line": 934,
+        "pattern": "host_<HOST>",
+        "match": "<HOST>"
+      },
+      {
+        "line": 934,
+        "pattern": "host_<HOST>",
+        "match": "<HOST>"
+      },
+      {
+        "line": 934,
+        "pattern": "host_<HOST>",
+        "match": "<HOST>"
+      }
+    ],
+    "details_truncated": false
+  },
+  "checks": {
+    "h2_count": "INFO",
+    "h3_count": "INFO",
+    "results_subsections": "FAIL",
+    "table_rows": "FAIL",
+    "body_cjk": "FAIL",
+    "images": "FAIL",
+    "abstract_cjk": "FAIL",
+    "leak_hits": "FAIL"
+  },
+  "failed": [
+    "results_subsections",
+    "table_rows",
+    "body_cjk",
+    "images",
+    "abstract_cjk",
+    "leak_hits"
+  ],
+  "overall_pass": false,
+  "exit_code": 2,
+  "baseline": {
+    "md_path": "<HOME>/work/intactzero-full-20261225/round9/PAPER_20261230/PAPER_JEPA_ROUND9_20261230.md",
+    "body_cjk": 19723,
+    "body_cjk_60pct_floor": 11833
+  },
+  "prereg": {
+    "file": "<WORK>/REWRITE_20261230/PREREG_20261230.md",
+    "thresholds": {
+      "results_subsections": "<= 8",
+      "table_rows": "<= 120",
+      "body_cjk": "<= floor(旧稿正文CJK x 0.60)",
+      "images": ">= 1",
+      "abstract_cjk": "<= 300",
+      "leak_hits": "== 0",
+      "h2_count": "no threshold",
+      "h3_count": "no threshold"
+    }
+  },
+  "generated_at": "2026-12-30T22:36:10.113514+08:00",
+  "script": {
+    "path": "<WORK>/REWRITE_20261230/verify/recompute_structure.py",
+    "sha256": "fce3b88856a06c46ff09d0bac52abfe08d841bfc32dc72bdd9bd13325dec483e"
+  }
+}

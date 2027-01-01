@@ -1,0 +1,54 @@
+{
+ "file_bytes": 12582912,
+ "cap_s": 30.0,
+ "results": [
+  {
+   "path": "fast<HOST>",
+   "direction": "VPS-><HOST>",
+   "tool": "scp",
+   "bytes": 12582912,
+   "sec": 5.924,
+   "mbps": 2.026,
+   "timed_out": false,
+   "rc": 0,
+   "partial": false,
+   "note": "Warning: Permanently added '<JUMP_IP>' (ED25519) to the list of known hosts."
+  },
+  {
+   "path": "fast<HOST>",
+   "direction": "<HOST>->VPS",
+   "tool": "scp",
+   "bytes": 12582912,
+   "sec": 3.205,
+   "mbps": 3.744,
+   "timed_out": false,
+   "rc": 0,
+   "partial": false,
+   "note": "Warning: Permanently added '<JUMP_IP>' (ED25519) to the list of known hosts."
+  },
+  {
+   "path": "tailscale",
+   "direction": "VPS-><HOST>",
+   "tool": "scp",
+   "bytes": 4767744,
+   "sec": 41.518,
+   "mbps": 0.11,
+   "timed_out": true,
+   "rc": -9,
+   "partial": true,
+   "note": ""
+  },
+  {
+   "path": "tailscale",
+   "direction": "<HOST>->VPS",
+   "tool": "scp",
+   "bytes": 4669440,
+   "sec": 30.805,
+   "mbps": 0.145,
+   "timed_out": true,
+   "rc": -9,
+   "partial": true,
+   "note": ""
+  }
+ ]
+}

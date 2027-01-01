@@ -1,0 +1,39 @@
+{
+ "5 讨论": {
+  "cjk": 753,
+  "table_rows": 0
+ },
+ "6 局限": {
+  "cjk": 413,
+  "table_rows": 0
+ },
+ "7 结论": {
+  "cjk": 301,
+  "table_rows": 0
+ },
+ "8 声明与数据可得性": {
+  "cjk": 304,
+  "table_rows": 0
+ },
+ "附录 A 形式化与路线对照（F3/G1）": {
+  "cjk": 297,
+  "table_rows": 5
+ },
+ "附录 B 资产盘点与复现环境（S1_SEEDS/§4.8）": {
+  "cjk": 338,
+  "table_rows": 13
+ },
+ "附录 C 可视化复核与交付件（V1/V2/V3）": {
+  "cjk": 285,
+  "table_rows": 0
+ },
+ "参考文献": {
+  "cjk": 64,
+  "table_rows": 0
+ },
+ "_meta": {
+  "sha256": "ab92d643e564f4c1b31db2f574364b37f453504e746ab4a622f1690ec49ee0cc",
+  "lines": 183,
+  "bytes": 24096
+ }
+}

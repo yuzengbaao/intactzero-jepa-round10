@@ -1,0 +1,1312 @@
+{
+  "pkg": "<WORK>/REWRITE_20261230/REPRO_PKG",
+  "tar": "<WORK>/REWRITE_20261230/REPRO_PKG.tar.gz",
+  "generated_at": "2026-12-30T23:44:05+08:00",
+  "interpreter": "/usr/bin/python3.10",
+  "python": "3.10.12",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "overall": "FAIL",
+  "exit_code": 2,
+  "checks": {
+    "P1": {
+      "name": "完整性",
+      "status": "PASS",
+      "fails": [],
+      "manifest_files": 275,
+      "checked_files": 275,
+      "missing_files": [],
+      "unlisted_files": [],
+      "notes": []
+    },
+    "P2": {
+      "name": "可跑性",
+      "status": "PASS",
+      "fails": [],
+      "readme": "README.md",
+      "readme_declared_steps": [
+        "- 本包只做「读已落盘 JSON」的复算，**不需要 GPU**。",
+        "| GPU | 不需要（`CUDA_VISIBLE_DEVICES` 置空亦不影响） |",
+        "| 外部资产 | 不需要（全部输入都在包内，见下「排除」表） |",
+        "| # | 步骤 / 文件 | 需 GPU 或需外部资产 | 包内实测 |",
+        "| 1 | `U1/recompute_u1.py.txt`（U1_recompute） | **需 GPU**（24 GiB 显存，Windows 评测端的 `<WINHOME>\\user\\…` 路径、权重与 H5 数据）+ torch/torchvision/h5py/einops | 排除；rc≠0 |",
+        "| 2 | `posctl_recompute.py`（U1_posctl，原 round9 的 `gpu-required` 步骤） | **需 GPU** + Windows 端数据（该脚本未随本包提供，见 FAILURES.md） | 排除 |",
+        "| 3 | `P9/verify.py.txt`、`P10/verify.py.txt`、`U1/recompute_u1.py.txt` | **需外部资产**（`raw/*.npz`、`weights_epoch_1.pt`、H5）+ torch | 以 `.py.txt` 原文随包，排除 |",
+        "| 4 | `P5B/verify.py.txt`、`P5C/verify.py.txt`、`P7/verify.py.txt` | **需外部资产** + sklearn（Ridge / GroupKFold / Pipeline / StandardScaler） | 以 `.py.txt` 原文随包，排除 |",
+        "| 5 | `V1/verify.py.txt`、`V2/verify.py.txt` | **需外部资产**（mp4 / 帧 PNG、回放数据）+ PIL | 以 `.py.txt` 原文随包，排除 |",
+        "| 6 | 其余 45 个 verify*/recompute* 脚本 | **需外部资产**：`PREREGISTERED_*.json`、`raw/*.npz`、`paired_metrics.json`、`ASSETS_ROUND9.json`、论文 `.md` 等本轮未随包提供的输入 | 逐脚本实跑 rc≠0（53 个全部），见 `FAILURES.md` 与 `evidence/script_run_matrix.json` |"
+      ],
+      "entry": "run_all.py",
+      "entry_source": "manifest.entry",
+      "import_audit": {
+        "allowed_third_party": [
+          "numpy",
+          "scipy"
+        ],
+        "problems": []
+      },
+      "run": {
+        "rc": 0,
+        "duration_s": 1.3,
+        "stdout_tail": "========================================================================\nrun_all.py —— 复现包单入口（Python 3.10.12）\n  依赖探测: numpy=2.2.6, scipy=1.15.3; CUDA_VISIBLE_DEVICES=''\n  pkg root: <HOME>/.hermes/cache/scratch/verify_pkg_kkfhcmn9/pkg\n  说明: 本入口只做包级复算（S1-S3）；round9 各卡 verify 脚本需未随包提供的输入，不在可跑范围（见 README.md / FAILURES.md）\n------------------------------------------------------------------------\nS1 包完整性（manifest 逐项 字节数 + sha256 + 未登记文件）\n  manifest 登记 275 个文件：核对通过 275，不符 0，未登记 0\n------------------------------------------------------------------------\nS2 读数表对账（论文附录 B 列出的各卡 n_checks / n_failed）\n  [PASS] P9    n_checks=1140 n_failed=0\n  [PASS] P10   n_checks=1293 n_failed=0\n  [PASS] P6    n_checks=764 n_failed=0\n  [PASS] E1    n_checks=185 n_failed=0\n  [PASS] G2    n_checks=355 n_failed=0\n  [PASS] E2    n_checks=87 n_failed=0\n  [PASS] M2    n_checks=188 n_failed=0\n  [PASS] R9_2  n_checks=140 n_failed=0\n  [PASS] R9_3  n_checks=87 n_failed=0\n  [PASS] R9_4  n_checks=34 n_failed=0\n  [PASS] V1b   n_checks=47 n_failed=0\n  [SKIP] T3D   T3D/verification.json 未随包提供\n  [SKIP] V3    V3/verification.json 未随包提供\n------------------------------------------------------------------------\nS3 逐局 sidecar 复算（len(episodes)==num_eval 且 success_rate==100*成功局数/局数）\n  sidecar 文件 88：一致 88，不一致 0；重算局数合计 3128\n------------------------------------------------------------------------\nS1 通过 275 / 不符 0\nS2 通过 11 / 不符 0 / 未随包提供 2\nS3 一致 88 / 不一致 0（重算局数 3128）\nSKIP 明细:\n  - S2: T3D 的 T3D/verification.json 未随包提供（见 FAILURES.md）\n  - S2: V3 的 V3/verification.json 未随包提供（见 FAILURES.md）\nOVERALL: PASS（S1-S3 包级复算全过；全链复现不在本入口范围）\n",
+        "stderr_tail": "",
+        "error": null,
+        "cwd": null
+      }
+    },
+    "P3": {
+      "name": "匿名化",
+      "status": "FAIL",
+      "fails": [
+        "匿名化命中 2315 处: E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json:1486 命中「<HOST>」; E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json:1530 命中「<HOST>」; E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json:2695 命中「<HOST>」; E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json:4539 命中「<HOST>」; E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json:4583 命中「<HOST>」; E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json:6068 命中「<HOST>」; E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json:6112 命中「<HOST>」; E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json:22112 命中「<HOST>」; E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json:33439 命中「<HOST>」; E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json:35203 命中「<HOST>」; E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json:36144 命中「<HOST>」; E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json:36617 命中「<HOST>」; E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json:37355 命中「<HOST>」; E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json:38296 命中「<HOST>」; E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json:38769 命中「<HOST>」; E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json:317 命中「<HOST>」; E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json:1486 命中「<HOST>」; E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json:1530 命中「<HOST>」; E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json:2543 命中「<HOST>」; E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json:2695 命中「<HOST>」"
+      ],
+      "scanned_files": 222,
+      "skipped_binary": [
+        {
+          "file": "E1/remote_results/runs/cube_armA_use_predictor/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armB_discard_predictor/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armA_use_predictor/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armB_discard_predictor/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "E1/remote_results/runs/tworoom_armA_use_predictor/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "E1/remote_results/runs/tworoom_armB_discard_predictor/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "E2/remote_results/runs/armA_use_predictor/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "E2/remote_results/runs/armB_discard_predictor/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "E2/remote_results/runs/official_ref/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/cube_arm1_intact/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/cube_arm2_other_episode/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/cube_arm3_shuffled/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/cube_arm4_zeros/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/pusht_arm1_intact/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/pusht_arm2_other_episode/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/pusht_arm3_shuffled/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/pusht_arm4_zeros/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/reacher_arm1_intact/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/reacher_arm2_other_episode/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/reacher_arm3_shuffled/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/reacher_arm4_zeros/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/tworoom_arm1_intact/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/tworoom_arm2_other_episode/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/tworoom_arm3_shuffled/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/tworoom_arm4_zeros/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R2/remote_results/count_bypass_n2/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R2/remote_results/count_intact_n2_r2/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R2/remote_results/paired_bypass_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R2/remote_results/paired_intact_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R4/remote_results/R4_runs/paired_seed1_bypass_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R4/remote_results/R4_runs/paired_seed1_intact_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R4/remote_results/R4_runs/paired_seed42_bypass_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R4/remote_results/R4_runs/paired_seed42_intact_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R5/remote_results/R5_runs/paired_bypass_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R5/remote_results/R5_runs/paired_intact_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R5/remote_results/R5_runs/pilot3_bypass_n2/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R5/remote_results/R5_runs/pilot3_intact_n2/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R5/remote_results/R5_runs/pilot_intact_n2/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R6/remote_results/R6_runs/paired_seed42_bypass_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R6/remote_results/R6_runs/paired_seed42_intact_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R7/remote_results/R7_runs/paired_seed0_bypass_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R7/remote_results/R7_runs/paired_seed0_intact_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R8/partial_scp_aborted_intact/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R8/remote_results/R8_runs/paired_seed0_bypass_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R8/remote_results/R8_runs/paired_seed0_intact_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R9_2/remote_results/R9_2_runs/calib/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R9_2/remote_results/R9_2_runs/noise04/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R9_2/remote_results/R9_2_runs/noise08/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R9_2/remote_results/R9_2_runs/random/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R9_2/remote_results/R9_2_runs/swap/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R9_3/remote_results/R9_3_runs/surrogate/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R9_3/remote_results/R9_3_runs/surrogate_v2/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        }
+      ],
+      "hits_total": 2315,
+      "hits": [
+        {
+          "file": "E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 1486,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 1530,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 2695,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 4539,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 4583,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 6068,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 6112,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 22112,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 33439,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 35203,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 36144,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 36617,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 37355,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 38296,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 38769,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 317,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 1486,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 1530,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 2543,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 2695,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 4539,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 4583,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 6068,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 6112,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 12230,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 15614,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 41444,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 41709,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 42609,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 43509,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 44409,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 45309,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 46209,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 47109,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 48009,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 48909,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 49809,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 50709,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 51609,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 52493,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 53183,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 53239,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 55003,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 55944,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 56417,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 57155,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 58096,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 58569,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 475,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 1940,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 2290,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 5286,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 6636,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 6745,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 7986,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 9336,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 9393,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 10686,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 12036,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 13386,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 14736,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 15922,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 16086,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 17436,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 18786,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 19973,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 20679,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 22731,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 24915,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 26265,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 26722,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 27673,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 39655,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 41005,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 42355,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 43705,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 45055,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 46405,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 47755,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 49105,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 50183,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 50455,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 51805,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 53155,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 54505,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 55855,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 57205,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 58555,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 59905,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 61255,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 62605,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 63955,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 65305,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 66655,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 68005,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 69355,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 70705,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 2535,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 5039,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 5286,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 6636,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 6745,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 7986,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 9336,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 9393,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 10686,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 12036,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 13386,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 14736,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 16086,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 17436,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 18786,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 20136,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 21486,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 21968,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 22049,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 22589,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 22836,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 23078,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 23104,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 24078,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 24186,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 25536,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 26886,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 28236,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 29131,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 29586,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 30936,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 32286,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 33470,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 33636,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 34986,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 36336,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 37686,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 39036,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 40200,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 40386,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 41735,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 41736,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 43086,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 44436,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 45786,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 47136,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 48486,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 49836,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 51186,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 52536,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 53886,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 55072,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 55236,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 56586,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 57936,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 59286,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 59478,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 60636,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 61986,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 63336,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 64686,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 65384,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 66036,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 67253,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 67386,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 68736,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 69033,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 70086,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+          "line": 71436,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 289,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 296,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 986,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 993,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 2203,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 2350,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 2505,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 2652,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 3300,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 3850,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 4100,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 4900,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 5700,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 5899,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 6500,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 7300,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 8100,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 8900,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 9700,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 10500,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 11300,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 12100,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 12900,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 13700,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 14500,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 15300,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 15543,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 16100,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 16900,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 17700,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 18500,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 19300,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 20100,
+          "token": "<HOST>"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armA_use_predictor/result_seed0/evaluation.txt.json",
+          "line": 20900,
+          "token": "<HOST>"
+        }
+      ]
+    },
+    "P4": {
+      "name": "校验",
+      "status": "PASS",
+      "fails": [],
+      "manifest_tar_sha256": "34e192444cd057fe2823fcf2d2d1f09db77d8cc293e7f613fb1bb98c547f600e",
+      "tar_sha256": "34e192444cd057fe2823fcf2d2d1f09db77d8cc293e7f613fb1bb98c547f600e",
+      "tar_checked": true,
+      "tar_field": {
+        "source": "manifest.tar.sha256",
+        "path": "REPRO_PKG.tar.gz"
+      },
+      "tar_path": "REPRO_PKG.tar.gz"
+    },
+    "P5": {
+      "name": "诚实",
+      "status": "PASS",
+      "fails": [],
+      "path": "FAILURES.md",
+      "bytes": 7081,
+      "chars": 4720,
+      "first_line": "# FAILURES.md —— 已知未通过 / 不可跑 / 未随包提供项（如实列出，未隐藏、未删除）"
+    }
+  },
+  "failures": [
+    "P3: 匿名化命中 2315 处: E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json:1486 命中「<HOST>」; E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json:1530 命中「<HOST>」; E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json:2695 命中「<HOST>」; E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json:4539 命中「<HOST>」; E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json:4583 命中「<HOST>」; E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json:6068 命中「<HOST>」; E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json:6112 命中「<HOST>」; E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json:22112 命中「<HOST>」; E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json:33439 命中「<HOST>」; E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json:35203 命中「<HOST>」; E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json:36144 命中「<HOST>」; E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json:36617 命中「<HOST>」; E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json:37355 命中「<HOST>」; E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json:38296 命中「<HOST>」; E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json:38769 命中「<HOST>」; E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json:317 命中「<HOST>」; E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json:1486 命中「<HOST>」; E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json:1530 命中「<HOST>」; E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json:2543 命中「<HOST>」; E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json:2695 命中「<HOST>」"
+  ]
+}

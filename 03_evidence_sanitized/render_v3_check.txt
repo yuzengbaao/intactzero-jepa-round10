@@ -1,0 +1,277 @@
+=== render_v3 自检报告 ===
+PDF: <WORK>/REWRITE_20261230/PAPER_ROUND10_REWRITE_v3.pdf
+bytes=1641239  sha256=fd0accc0224404d86c242c83c6cbc21b6a09ad3280ddcc8f3f507014d01d14a9
+md_bytes=57018
+pages=18
+page_sizes_pt=[(595, 842)]  (A4=595x842)
+A4=PASS
+
+-- 每页解码 --
+p01 chars=1553  cjk=883  JEPA 的潜在空间预测是否参与决策：同种子配对消融下的通道承 重与归因边界 0 摘要 本文问的是 JEPA 的潜在空间
+p02 chars=1622  cjk=904  2 相关工作 本轮只走判据 J2，因此文献只用于界定读数能写到哪一层、哪些对照是必需的，不用作结果外推。检索与 筛选按 
+p03 chars=1684  cjk=510  3 判据、材料与方法 3.1 三条判据与本轮选择 预注册定义三条判据。J1：规划路径上真实打分调用计数 >0。J2：断开
+p04 chars=1685  cjk=578  3.3 测量仪器：仓外计数器 本轮不采信官方诊断字段作为测量：两臂官方 forward_calls 每 solve 均 
+p05 chars=1177  cjk=263  注：intact 与 bypass 两臂来自 §4.1 的同种子配对消融（bypass 以 z_next_star=in
+p06 chars=1998  cjk=431  锚点：官方线 3 seed × 3 seed 合计 739/900 = 82.11%（官方报 81.5556%）；本机 
+p07 chars=2049  cjk=610  calib 匹配前 13 主成分均值/协方差后 21/50 落回与 raw bypass 不可区分（p=0.2101），
+p08 chars=1669  cjk=429  检验 结果 关键读数 Task B 未 来信息 16/16 中位 d_future 0.47–2.10、d_curren
+p09 chars=2097  cjk=486  任务 训练种子 臂 A 臂 B b / c 双侧精确 p 冻结分支 TwoRoom 3072 50/50 50/50 0
+p10 chars=1793  cjk=558  错在哪，也不是 E4 已修好，E4 门仍 FAIL。 4.7 M2 同 solve 反事实替换：整体不可判定 口径（表8
+p11 chars=1967  cjk=601  5 讨论 5.1 结论能支持到哪一句 按证据强度分三层，层内只写被读数直接支撑的部分。 1. 通道承重：在 four_t
+p12 chars=1946  cjk=602  5.3 R9-1 与 R9-4 的张力 R9-1 回归侧 goal 单独 R² 偏高（逐样本中位 .9393/.9837
+p13 chars=1782  cjk=678  的未来信息（P10 Task B 16/16；seed3073 16/16），推理期使用预测器相对丢弃预测器在 push
+p14 chars=1674  cjk=428  检查项 读数 新增定理/ 引理与定义 12 条定理/引理（含 1 个 lemma）+ 3 个 def；lake buil
+p15 chars=2150  cjk=544  表11　两端复现环境（2026-12-28 实测记录） 端 环境 复算 端 Ubuntu 22.04.5 LTS，8 v
+p16 chars=2718  cjk=19   参考文献 按正文首次出现顺序编号 [1]–[37]；预印本标 arXiv (preprint) 。 [1] Sun, J
+p17 chars=2966  cjk=0    [15] Kappiyath, A.; Zhu, X.; Yin, L. Mitigating Feature Supp
+p18 chars=1738  cjk=49   [30] Çelik, R.K.; Göloğlu, C. Beyond Full Rank: Jacobian Vol
+
+empty_pages=none
+pages_with_U+FFFD=none
+total_cjk_chars_in_pdf=8573
+
+-- 字体 --
+  type=Type0 name=CAAAAA+DejaVuSansMono occurrences=15
+  type=Type0 name=DAAAAA+DejaVuSansMono-Bold occurrences=2
+  type=Type0 name=EAAAAA+DejaVuSans occurrences=1
+  type=Type3 name=F10 occurrences=9
+  type=Type3 name=F100 occurrences=14
+  type=Type3 name=F101 occurrences=14
+  type=Type3 name=F102 occurrences=16
+  type=Type3 name=F103 occurrences=11
+  type=Type3 name=F104 occurrences=1
+  type=Type3 name=F105 occurrences=6
+  type=Type3 name=F106 occurrences=13
+  type=Type3 name=F107 occurrences=10
+  type=Type3 name=F108 occurrences=12
+  type=Type3 name=F109 occurrences=12
+  type=Type3 name=F11 occurrences=10
+  type=Type3 name=F110 occurrences=13
+  type=Type3 name=F111 occurrences=13
+  type=Type3 name=F112 occurrences=7
+  type=Type3 name=F113 occurrences=13
+  type=Type3 name=F114 occurrences=15
+  type=Type3 name=F115 occurrences=17
+  type=Type3 name=F116 occurrences=10
+  type=Type3 name=F117 occurrences=14
+  type=Type3 name=F118 occurrences=4
+  type=Type3 name=F119 occurrences=7
+  type=Type3 name=F12 occurrences=9
+  type=Type3 name=F120 occurrences=4
+  type=Type3 name=F121 occurrences=13
+  type=Type3 name=F122 occurrences=11
+  type=Type3 name=F125 occurrences=6
+  type=Type3 name=F126 occurrences=4
+  type=Type3 name=F127 occurrences=11
+  type=Type3 name=F128 occurrences=10
+  type=Type3 name=F129 occurrences=3
+  type=Type3 name=F13 occurrences=14
+  type=Type3 name=F130 occurrences=2
+  type=Type3 name=F131 occurrences=4
+  type=Type3 name=F132 occurrences=13
+  type=Type3 name=F133 occurrences=1
+  type=Type3 name=F134 occurrences=11
+  type=Type3 name=F135 occurrences=8
+  type=Type3 name=F136 occurrences=8
+  type=Type3 name=F137 occurrences=4
+  type=Type3 name=F138 occurrences=2
+  type=Type3 name=F139 occurrences=11
+  type=Type3 name=F14 occurrences=15
+  type=Type3 name=F140 occurrences=7
+  type=Type3 name=F141 occurrences=2
+  type=Type3 name=F142 occurrences=6
+  type=Type3 name=F143 occurrences=13
+  type=Type3 name=F144 occurrences=1
+  type=Type3 name=F145 occurrences=4
+  type=Type3 name=F146 occurrences=13
+  type=Type3 name=F147 occurrences=5
+  type=Type3 name=F148 occurrences=13
+  type=Type3 name=F149 occurrences=9
+  type=Type3 name=F15 occurrences=10
+  type=Type3 name=F150 occurrences=2
+  type=Type3 name=F151 occurrences=5
+  type=Type3 name=F152 occurrences=12
+  type=Type3 name=F153 occurrences=11
+  type=Type3 name=F154 occurrences=4
+  type=Type3 name=F155 occurrences=8
+  type=Type3 name=F156 occurrences=11
+  type=Type3 name=F157 occurrences=11
+  type=Type3 name=F158 occurrences=5
+  type=Type3 name=F159 occurrences=2
+  type=Type3 name=F16 occurrences=6
+  type=Type3 name=F160 occurrences=4
+  type=Type3 name=F161 occurrences=5
+  type=Type3 name=F162 occurrences=14
+  type=Type3 name=F165 occurrences=7
+  type=Type3 name=F166 occurrences=4
+  type=Type3 name=F168 occurrences=5
+  type=Type3 name=F169 occurrences=10
+  type=Type3 name=F17 occurrences=10
+  type=Type3 name=F170 occurrences=8
+  type=Type3 name=F171 occurrences=5
+  type=Type3 name=F172 occurrences=1
+  type=Type3 name=F173 occurrences=4
+  type=Type3 name=F174 occurrences=4
+  type=Type3 name=F175 occurrences=12
+  type=Type3 name=F176 occurrences=4
+  type=Type3 name=F179 occurrences=3
+  type=Type3 name=F18 occurrences=7
+  type=Type3 name=F180 occurrences=5
+  type=Type3 name=F181 occurrences=5
+  type=Type3 name=F182 occurrences=5
+  type=Type3 name=F183 occurrences=8
+  type=Type3 name=F184 occurrences=3
+  type=Type3 name=F185 occurrences=3
+  type=Type3 name=F186 occurrences=1
+  type=Type3 name=F187 occurrences=3
+  type=Type3 name=F188 occurrences=2
+  type=Type3 name=F189 occurrences=6
+  type=Type3 name=F19 occurrences=13
+  type=Type3 name=F194 occurrences=2
+  type=Type3 name=F195 occurrences=2
+  type=Type3 name=F196 occurrences=4
+  type=Type3 name=F197 occurrences=2
+  type=Type3 name=F20 occurrences=4
+  type=Type3 name=F200 occurrences=4
+  type=Type3 name=F201 occurrences=6
+  type=Type3 name=F202 occurrences=2
+  type=Type3 name=F205 occurrences=4
+  type=Type3 name=F206 occurrences=5
+  type=Type3 name=F207 occurrences=6
+  type=Type3 name=F208 occurrences=5
+  type=Type3 name=F21 occurrences=9
+  type=Type3 name=F210 occurrences=3
+  type=Type3 name=F211 occurrences=4
+  type=Type3 name=F212 occurrences=3
+  type=Type3 name=F213 occurrences=4
+  type=Type3 name=F214 occurrences=5
+  type=Type3 name=F217 occurrences=1
+  type=Type3 name=F218 occurrences=5
+  type=Type3 name=F219 occurrences=1
+  type=Type3 name=F22 occurrences=3
+  type=Type3 name=F222 occurrences=3
+  type=Type3 name=F223 occurrences=1
+  type=Type3 name=F224 occurrences=1
+  type=Type3 name=F227 occurrences=1
+  type=Type3 name=F228 occurrences=2
+  type=Type3 name=F229 occurrences=1
+  type=Type3 name=F23 occurrences=2
+  type=Type3 name=F230 occurrences=2
+  type=Type3 name=F231 occurrences=6
+  type=Type3 name=F232 occurrences=4
+  type=Type3 name=F233 occurrences=1
+  type=Type3 name=F236 occurrences=2
+  type=Type3 name=F237 occurrences=1
+  type=Type3 name=F238 occurrences=3
+  type=Type3 name=F24 occurrences=8
+  type=Type3 name=F241 occurrences=1
+  type=Type3 name=F242 occurrences=1
+  type=Type3 name=F243 occurrences=1
+  type=Type3 name=F244 occurrences=1
+  type=Type3 name=F249 occurrences=2
+  type=Type3 name=F25 occurrences=5
+  type=Type3 name=F250 occurrences=1
+  type=Type3 name=F251 occurrences=2
+  type=Type3 name=F254 occurrences=1
+  type=Type3 name=F255 occurrences=1
+  type=Type3 name=F256 occurrences=1
+  type=Type3 name=F26 occurrences=10
+  type=Type3 name=F27 occurrences=8
+  type=Type3 name=F28 occurrences=9
+  type=Type3 name=F29 occurrences=1
+  type=Type3 name=F30 occurrences=4
+  type=Type3 name=F31 occurrences=17
+  type=Type3 name=F32 occurrences=17
+  type=Type3 name=F33 occurrences=15
+  type=Type3 name=F34 occurrences=16
+  type=Type3 name=F35 occurrences=16
+  type=Type3 name=F36 occurrences=18
+  type=Type3 name=F37 occurrences=9
+  type=Type3 name=F38 occurrences=15
+  type=Type3 name=F39 occurrences=11
+  type=Type3 name=F4 occurrences=15
+  type=Type3 name=F40 occurrences=17
+  type=Type3 name=F41 occurrences=15
+  type=Type3 name=F42 occurrences=17
+  type=Type3 name=F43 occurrences=13
+  type=Type3 name=F44 occurrences=16
+  type=Type3 name=F45 occurrences=17
+  type=Type3 name=F46 occurrences=15
+  type=Type3 name=F47 occurrences=16
+  type=Type3 name=F48 occurrences=15
+  type=Type3 name=F49 occurrences=14
+  type=Type3 name=F5 occurrences=10
+  type=Type3 name=F50 occurrences=16
+  type=Type3 name=F51 occurrences=15
+  type=Type3 name=F52 occurrences=8
+  type=Type3 name=F53 occurrences=16
+  type=Type3 name=F54 occurrences=16
+  type=Type3 name=F55 occurrences=15
+  type=Type3 name=F56 occurrences=16
+  type=Type3 name=F57 occurrences=14
+  type=Type3 name=F58 occurrences=16
+  type=Type3 name=F59 occurrences=17
+  type=Type3 name=F6 occurrences=3
+  type=Type3 name=F60 occurrences=16
+  type=Type3 name=F61 occurrences=14
+  type=Type3 name=F62 occurrences=17
+  type=Type3 name=F63 occurrences=9
+  type=Type3 name=F64 occurrences=16
+  type=Type3 name=F65 occurrences=15
+  type=Type3 name=F66 occurrences=13
+  type=Type3 name=F67 occurrences=15
+  type=Type3 name=F68 occurrences=15
+  type=Type3 name=F69 occurrences=9
+  type=Type3 name=F7 occurrences=10
+  type=Type3 name=F70 occurrences=15
+  type=Type3 name=F71 occurrences=12
+  type=Type3 name=F72 occurrences=17
+  type=Type3 name=F73 occurrences=12
+  type=Type3 name=F74 occurrences=9
+  type=Type3 name=F75 occurrences=14
+  type=Type3 name=F76 occurrences=11
+  type=Type3 name=F77 occurrences=15
+  type=Type3 name=F78 occurrences=16
+  type=Type3 name=F79 occurrences=14
+  type=Type3 name=F8 occurrences=5
+  type=Type3 name=F80 occurrences=14
+  type=Type3 name=F81 occurrences=15
+  type=Type3 name=F82 occurrences=15
+  type=Type3 name=F83 occurrences=15
+  type=Type3 name=F84 occurrences=15
+  type=Type3 name=F85 occurrences=15
+  type=Type3 name=F86 occurrences=9
+  type=Type3 name=F87 occurrences=15
+  type=Type3 name=F88 occurrences=14
+  type=Type3 name=F89 occurrences=8
+  type=Type3 name=F9 occurrences=13
+  type=Type3 name=F90 occurrences=16
+  type=Type3 name=F91 occurrences=15
+  type=Type3 name=F92 occurrences=12
+  type=Type3 name=F93 occurrences=12
+  type=Type3 name=F94 occurrences=17
+  type=Type3 name=F95 occurrences=12
+  type=Type3 name=F96 occurrences=15
+  type=Type3 name=F97 occurrences=9
+  type=Type3 name=F98 occurrences=12
+  type=Type3 name=F99 occurrences=16
+cjk_font_type=['Type0', 'Type3']  (Type3=Chrome/Skia 子集, round9 同)
+cjk_font_present=True
+md_cjk_unique=687  missing_in_pdf=0
+missing_sample=none
+
+-- 图片 --
+  p05 xref=192 1848x1078 smask=0 rects=[(51.0, 51.0, 543.8, 338.3)]
+image_objects=1  drawn_on_page=1
+figure_page=5
+
+-- 末页参考文献 --
+last_page_ref_nums=[24, 25, 26, 30, 31, 32, 33, 34, 35, 36, 37]
+has_[1]=False has_[37]=True
+last_line_of_last_page=份依据均来自快照/arXiv 元数据，不是记忆。
+refs_in_md_headings=37
+refs_present_anywhere_in_pdf=37/37
+md_last_30_chars='）。三者的年份依据均来自快照/arXiv 元数据，不是记忆。'
+last_page_has_md_tail=True
+
+VERDICT=PASS

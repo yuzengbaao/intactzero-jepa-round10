@@ -1,0 +1,1872 @@
+{
+ "generated_at": "2026-12-30",
+ "root_readonly": "<HOME>/work/intactzero-full-20261225/round9",
+ "note": "sidecar 改写前后『除标识字段外逐字段相等』校验；数值/布尔/None/结构/数组长度必须完全一致",
+ "files": [
+  {
+   "path": "E1/remote_results/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json",
+   "n_diffs": 82,
+   "sha256_before": "92bf49fdf0082cb7bc442fe5a1473da4e24d94fb592d54fe1a8a41fd2f71a189",
+   "sha256_after": "78349733dcece414a1cf733c95fb68c2cb7145e028721ad7e0b515cec05c4abe",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\E1_work\\runs\\cube_armA_use_predictor\\result_seed0\\cache\\datasets\\ogbench\\cube_single_expert.h5",
+     "<WINHOME>\\user\\E1_work\\runs\\cube_armA_use_predictor\\result_seed0\\cache\\datasets\\ogbench\\cube_single_expert.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "E1/remote_results/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json",
+   "n_diffs": 82,
+   "sha256_before": "4fac3d5ab0d94bb3199a91d6b256b66f73cc61648aba7792bf8f8b18ac0fabda",
+   "sha256_after": "f58dd0c37ed4b91a820ee651f794ae6fc825686d883fe1e0b4750a176b086df6",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\E1_work\\runs\\cube_armB_discard_predictor\\result_seed0\\cache\\datasets\\ogbench\\cube_single_expert.h5",
+     "<WINHOME>\\user\\E1_work\\runs\\cube_armB_discard_predictor\\result_seed0\\cache\\datasets\\ogbench\\cube_single_expert.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "E1/remote_results/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+   "n_diffs": 82,
+   "sha256_before": "7eb6eeb22711fbc6d1a75b420c8fff18571b7b27cc5e4df3d53fb1669ccf3be0",
+   "sha256_after": "954fb6ed3df0420670edf79a208b4bba42813a4c6ad5ace6f36ae775a764382b",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\E1_work\\runs\\pusht_armA_use_predictor\\result_seed0\\cache\\datasets\\pusht_expert_train.h5",
+     "<WINHOME>\\user\\E1_work\\runs\\pusht_armA_use_predictor\\result_seed0\\cache\\datasets\\pusht_expert_train.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "E1/remote_results/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+   "n_diffs": 82,
+   "sha256_before": "98760d540350ed2c3ca2299c2dba750f2a5a204f176c3723edb279587e5442ab",
+   "sha256_after": "e06a7a8352d3c22bab6d35c2ec769e6c75224b3a6b81c532f31e97730f50ec15",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\E1_work\\runs\\pusht_armB_discard_predictor\\result_seed0\\cache\\datasets\\pusht_expert_train.h5",
+     "<WINHOME>\\user\\E1_work\\runs\\pusht_armB_discard_predictor\\result_seed0\\cache\\datasets\\pusht_expert_train.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "E1/remote_results/runs/reacher_armA_use_predictor/result_seed0/evaluation.txt.json",
+   "n_diffs": 81,
+   "sha256_before": "79684d714b3bbfc419d68ebd88afef86a592b333eede4884978316641ef6545d",
+   "sha256_after": "6368d9ceac028c34e360a615affee4d6cf2c6b641591a25490da21c38314c6a9",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\E1_work\\runs\\reacher_armA_use_predictor\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5",
+     "<WINHOME>\\user\\E1_work\\runs\\reacher_armA_use_predictor\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "E1/remote_results/runs/reacher_armB_discard_predictor/result_seed0/evaluation.txt.json",
+   "n_diffs": 81,
+   "sha256_before": "422ea5d247e79bae1fb3316db4fceeef5c14cceae0153e53813acb3d85e0dfcb",
+   "sha256_after": "f00ae4fc5bdd2dfcd56672680e7c68e56268ce9e08893ab071f8d33d116ea05d",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\E1_work\\runs\\reacher_armB_discard_predictor\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5",
+     "<WINHOME>\\user\\E1_work\\runs\\reacher_armB_discard_predictor\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "E1/remote_results/runs/tworoom_armA_use_predictor/result_seed0/evaluation.txt.json",
+   "n_diffs": 79,
+   "sha256_before": "8dc73bb9010ea369b0873bce7af0670e6ffba714ba285d8737641ee35dd05c45",
+   "sha256_after": "4eb4f460ee1c1b02200976eea31f5bb554bcdc57321c310c7b0a793a1a44e45a",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\E1_work\\runs\\tworoom_armA_use_predictor\\result_seed0\\cache\\datasets\\tworoom.h5",
+     "<WINHOME>\\user\\E1_work\\runs\\tworoom_armA_use_predictor\\result_seed0\\cache\\datasets\\tworoom.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "E1/remote_results/runs/tworoom_armB_discard_predictor/result_seed0/evaluation.txt.json",
+   "n_diffs": 79,
+   "sha256_before": "9430914642d8c3cc39df306bf20f10c15dc9ea02a7758b1d6297237066e02390",
+   "sha256_after": "4a8a29c1aa187526b45b467d6e4378740b895fc1a481ec68068d5a0db8a076f2",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\E1_work\\runs\\tworoom_armB_discard_predictor\\result_seed0\\cache\\datasets\\tworoom.h5",
+     "<WINHOME>\\user\\E1_work\\runs\\tworoom_armB_discard_predictor\\result_seed0\\cache\\datasets\\tworoom.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "E2/remote_results/runs/armA_use_predictor/result_seed0/evaluation.txt.json",
+   "n_diffs": 81,
+   "sha256_before": "8ea89545781dc1c0dd126721a4bf1f47e9e7beded3d38417496ae408fe169f7d",
+   "sha256_after": "f209f1d7e38786a36446077597916f779fdb5cbc537bfc1d2ada1071522c60d3",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\E2_work\\runs\\armA_use_predictor\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5",
+     "<WINHOME>\\user\\E2_work\\runs\\armA_use_predictor\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "E2/remote_results/runs/armB_discard_predictor/result_seed0/evaluation.txt.json",
+   "n_diffs": 81,
+   "sha256_before": "13484731edd66ee2d7b1e6dc49688efc2efb5222d6fd62bdcc16f3cbf94d1966",
+   "sha256_after": "ccb18d111602005a4e08e145b939e99250dd681cafa5ffdad50330766db9067a",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\E2_work\\runs\\armB_discard_predictor\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5",
+     "<WINHOME>\\user\\E2_work\\runs\\armB_discard_predictor\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "E2/remote_results/runs/official_ref/result_seed0/evaluation.txt.json",
+   "n_diffs": 78,
+   "sha256_before": "f47e9618ace0737c58f6e0167d36bb82dbea664b50a97630d8c3e792f9045ba3",
+   "sha256_after": "a739c88ff697ec6b634f2f03c0b8d359c29a79a1c2a04966fa1f15577525ca5b",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\E2_work\\runs\\official_ref\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5",
+     "<WINHOME>\\user\\E2_work\\runs\\official_ref\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "G2/remote_results/e1/runs/cube_armA_use_predictor/result_seed0/evaluation.txt.json",
+   "n_diffs": 82,
+   "sha256_before": "fc0e80598cef54fd813752e2c1acf38c8a79cc46bff15e821304420a1098ef19",
+   "sha256_after": "7aca23ea74bcc9f724d193a59192f6b7cd0dc94430c41eade5ffa887261a7d67",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\G2_e1_work\\runs\\cube_armA_use_predictor\\result_seed0\\cache\\datasets\\ogbench\\cube_single_expert.h5",
+     "<WINHOME>\\user\\G2_e1_work\\runs\\cube_armA_use_predictor\\result_seed0\\cache\\datasets\\ogbench\\cube_single_expert.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "G2/remote_results/e1/runs/cube_armB_discard_predictor/result_seed0/evaluation.txt.json",
+   "n_diffs": 82,
+   "sha256_before": "868af24ba29fd45c6f4e901bb9286bf8a54be20ecc32551f6c3b3d393c2f8369",
+   "sha256_after": "7b2ed52f1a6328e3584a56e6b46130e7371094922513633480fff6e27776a35e",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\G2_e1_work\\runs\\cube_armB_discard_predictor\\result_seed0\\cache\\datasets\\ogbench\\cube_single_expert.h5",
+     "<WINHOME>\\user\\G2_e1_work\\runs\\cube_armB_discard_predictor\\result_seed0\\cache\\datasets\\ogbench\\cube_single_expert.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "G2/remote_results/e1/runs/pusht_armA_use_predictor/result_seed0/evaluation.txt.json",
+   "n_diffs": 82,
+   "sha256_before": "9af4fdb2ded82e8f91a436d0b093deb25a79d1624a7a5f517f115ce17538a779",
+   "sha256_after": "bd36b79fb3c8e28b1574ab72743c1bbe1a9ce669be456cc1dd37f3a42bf51b15",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\G2_e1_work\\runs\\pusht_armA_use_predictor\\result_seed0\\cache\\datasets\\pusht_expert_train.h5",
+     "<WINHOME>\\user\\G2_e1_work\\runs\\pusht_armA_use_predictor\\result_seed0\\cache\\datasets\\pusht_expert_train.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "G2/remote_results/e1/runs/pusht_armB_discard_predictor/result_seed0/evaluation.txt.json",
+   "n_diffs": 82,
+   "sha256_before": "ab36c43d9338e65503f4fe15aa3ff2b34816a12d89e4afc13ad7edc6424ce5ef",
+   "sha256_after": "725f16163daaec400bad1d5228eeac731335ae5817381b10f2cdcfe92df80967",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\G2_e1_work\\runs\\pusht_armB_discard_predictor\\result_seed0\\cache\\datasets\\pusht_expert_train.h5",
+     "<WINHOME>\\user\\G2_e1_work\\runs\\pusht_armB_discard_predictor\\result_seed0\\cache\\datasets\\pusht_expert_train.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "G2/remote_results/e1/runs/reacher_armA_use_predictor/result_seed0/evaluation.txt.json",
+   "n_diffs": 81,
+   "sha256_before": "38846f8356193de338bc61934f668ecbff68db44ee6249d1d3031daf1d6e215d",
+   "sha256_after": "eed69943ec338944b0ac71fd7154c249f047d823596169b7804bd8476c706d3c",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\G2_e1_work\\runs\\reacher_armA_use_predictor\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5",
+     "<WINHOME>\\user\\G2_e1_work\\runs\\reacher_armA_use_predictor\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "G2/remote_results/e1/runs/reacher_armB_discard_predictor/result_seed0/evaluation.txt.json",
+   "n_diffs": 81,
+   "sha256_before": "cfc116d5980db07d2532d3a786ba98c8dd74af9205be6a3c8549b3ae7129f336",
+   "sha256_after": "9e20b3da6d58453759080b501fc1802fa46d4bc41d09a00951f601a9d1038c55",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\G2_e1_work\\runs\\reacher_armB_discard_predictor\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5",
+     "<WINHOME>\\user\\G2_e1_work\\runs\\reacher_armB_discard_predictor\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "G2/remote_results/e1/runs/tworoom_armA_use_predictor/result_seed0/evaluation.txt.json",
+   "n_diffs": 79,
+   "sha256_before": "83ae4fda6667a49d19a9785822ff20e3f69746be23523fde70ae7f4e157164b2",
+   "sha256_after": "dd0f711b2ae7ec49e0a2f11bf85f5ac89c145107b0c61d74ebf57ecef6836953",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\G2_e1_work\\runs\\tworoom_armA_use_predictor\\result_seed0\\cache\\datasets\\tworoom.h5",
+     "<WINHOME>\\user\\G2_e1_work\\runs\\tworoom_armA_use_predictor\\result_seed0\\cache\\datasets\\tworoom.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "G2/remote_results/e1/runs/tworoom_armB_discard_predictor/result_seed0/evaluation.txt.json",
+   "n_diffs": 79,
+   "sha256_before": "10e9e058eb372bb54a6c51a0b03919a3e12f5a63a8a1eb8827248c995ab605e1",
+   "sha256_after": "4cbb8cbfafbfab51843fd951fe1fad97c3751af84785d61126e525d2b721621b",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\G2_e1_work\\runs\\tworoom_armB_discard_predictor\\result_seed0\\cache\\datasets\\tworoom.h5",
+     "<WINHOME>\\user\\G2_e1_work\\runs\\tworoom_armB_discard_predictor\\result_seed0\\cache\\datasets\\tworoom.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "P11/raw/cube/evaluation.txt.json",
+   "n_diffs": 80,
+   "sha256_before": "2073ca9e4ddeba3a8bf9efa91a8e2cde6601755608594d44b391c4b3826d95b9",
+   "sha256_after": "f3df8c4d9d04596bc2e50099bd58e676e60ff7bce02ae281432236a108cfd20d",
+   "sample_diffs": [
+    [
+     "E:\\jepa-work\\P11_runs_v2\\cube\\result_seed0\\cache\\datasets\\ogbench\\cube_single_expert.h5",
+     "D:\\jepa-work\\P11_runs_v2\\cube\\result_seed0\\cache\\datasets\\ogbench\\cube_single_expert.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "P11/raw/pusht/evaluation.txt.json",
+   "n_diffs": 80,
+   "sha256_before": "4754a6c3ef10d70d6599277861fcd185732fd425cd2739af4e8af58c18ad09b9",
+   "sha256_after": "78777f0cf8f12d83f4f6aecb26472a6cd9764d53156e6766d22c2fa50261e8b2",
+   "sample_diffs": [
+    [
+     "E:\\jepa-work\\P11_runs_v2\\pusht\\result_seed0\\cache\\datasets\\pusht_expert_train.h5",
+     "D:\\jepa-work\\P11_runs_v2\\pusht\\result_seed0\\cache\\datasets\\pusht_expert_train.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "P11/raw/reacher/evaluation.txt.json",
+   "n_diffs": 79,
+   "sha256_before": "ff9e8afe180f432db40d844f469ce6a3ba867c2bac504ed0acf434f773a712c6",
+   "sha256_after": "6f10a68af8590f3781b24d54a8def0b8fe61ca5ab6de42132db3784190a389c1",
+   "sample_diffs": [
+    [
+     "E:\\jepa-work\\P11_runs_v2\\reacher\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5",
+     "D:\\jepa-work\\P11_runs_v2\\reacher\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "P11/raw/remote/cube/evaluation.txt.json",
+   "n_diffs": 80,
+   "sha256_before": "feed8b57b78236cbcb668870d1b704d0927bdc9407f07f9fcb7887d679128e3f",
+   "sha256_after": "19c92f3ceb958ec10e3eea24ab61d4eb4116ff79b1c2199da478fbc5698a22e0",
+   "sample_diffs": [
+    [
+     "E:\\jepa-work\\P11_runs\\cube\\result_seed0\\cache\\datasets\\ogbench\\cube_single_expert.h5",
+     "D:\\jepa-work\\P11_runs\\cube\\result_seed0\\cache\\datasets\\ogbench\\cube_single_expert.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "P11/raw/remote/pusht/evaluation.txt.json",
+   "n_diffs": 80,
+   "sha256_before": "24303a5f312876a049a17f403f2f05b16d1ad0491ee5ff5e621058d3235c45e3",
+   "sha256_after": "7602092832726fe2019b65eae48e35241c0a59a97977b16d4306543d5e183620",
+   "sample_diffs": [
+    [
+     "E:\\jepa-work\\P11_runs\\pusht\\result_seed0\\cache\\datasets\\pusht_expert_train.h5",
+     "D:\\jepa-work\\P11_runs\\pusht\\result_seed0\\cache\\datasets\\pusht_expert_train.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "P11/raw/remote/reacher/evaluation.txt.json",
+   "n_diffs": 79,
+   "sha256_before": "749eee7d7ca31b014ec2f1eea2a44d25b3ba3d75e9dbf7e550b7e0ffb6aef52c",
+   "sha256_after": "a30f8169f458cfff64dcb5aacf267165074b249c4163109f55357ec465fe9ca1",
+   "sample_diffs": [
+    [
+     "E:\\jepa-work\\P11_runs\\reacher\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5",
+     "D:\\jepa-work\\P11_runs\\reacher\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "P11/raw/remote/tworoom/evaluation.txt.json",
+   "n_diffs": 77,
+   "sha256_before": "261836e081448cd050cd81aabaa81a0755bc43238c0236b3b37514f91e60083c",
+   "sha256_after": "5fed4949bb52c084f54b069dfc60adc36a48b4c5e742f2cb475c754d3fcd0ba4",
+   "sample_diffs": [
+    [
+     "E:\\jepa-work\\P11_runs\\tworoom\\result_seed0\\cache\\datasets\\tworoom.h5",
+     "D:\\jepa-work\\P11_runs\\tworoom\\result_seed0\\cache\\datasets\\tworoom.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "P11/raw/remote_v2/cube/evaluation.txt.json",
+   "n_diffs": 80,
+   "sha256_before": "2073ca9e4ddeba3a8bf9efa91a8e2cde6601755608594d44b391c4b3826d95b9",
+   "sha256_after": "f3df8c4d9d04596bc2e50099bd58e676e60ff7bce02ae281432236a108cfd20d",
+   "sample_diffs": [
+    [
+     "E:\\jepa-work\\P11_runs_v2\\cube\\result_seed0\\cache\\datasets\\ogbench\\cube_single_expert.h5",
+     "D:\\jepa-work\\P11_runs_v2\\cube\\result_seed0\\cache\\datasets\\ogbench\\cube_single_expert.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "P11/raw/remote_v2/pusht/evaluation.txt.json",
+   "n_diffs": 80,
+   "sha256_before": "4754a6c3ef10d70d6599277861fcd185732fd425cd2739af4e8af58c18ad09b9",
+   "sha256_after": "78777f0cf8f12d83f4f6aecb26472a6cd9764d53156e6766d22c2fa50261e8b2",
+   "sample_diffs": [
+    [
+     "E:\\jepa-work\\P11_runs_v2\\pusht\\result_seed0\\cache\\datasets\\pusht_expert_train.h5",
+     "D:\\jepa-work\\P11_runs_v2\\pusht\\result_seed0\\cache\\datasets\\pusht_expert_train.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "P11/raw/remote_v2/reacher/evaluation.txt.json",
+   "n_diffs": 79,
+   "sha256_before": "ff9e8afe180f432db40d844f469ce6a3ba867c2bac504ed0acf434f773a712c6",
+   "sha256_after": "6f10a68af8590f3781b24d54a8def0b8fe61ca5ab6de42132db3784190a389c1",
+   "sample_diffs": [
+    [
+     "E:\\jepa-work\\P11_runs_v2\\reacher\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5",
+     "D:\\jepa-work\\P11_runs_v2\\reacher\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "P11/raw/remote_v2/tworoom/evaluation.txt.json",
+   "n_diffs": 77,
+   "sha256_before": "6afeef3717ea18ef8711e36608867b440fadbb9b798c1ef72842f04df8961579",
+   "sha256_after": "6c9f6ef348b2d2676cf0973550c41a674cd4bb6511ff65e7c152b4c211640df3",
+   "sample_diffs": [
+    [
+     "E:\\jepa-work\\P11_runs_v2\\tworoom\\result_seed0\\cache\\datasets\\tworoom.h5",
+     "D:\\jepa-work\\P11_runs_v2\\tworoom\\result_seed0\\cache\\datasets\\tworoom.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "P11/raw/tworoom/evaluation.txt.json",
+   "n_diffs": 77,
+   "sha256_before": "6afeef3717ea18ef8711e36608867b440fadbb9b798c1ef72842f04df8961579",
+   "sha256_after": "6c9f6ef348b2d2676cf0973550c41a674cd4bb6511ff65e7c152b4c211640df3",
+   "sample_diffs": [
+    [
+     "E:\\jepa-work\\P11_runs_v2\\tworoom\\result_seed0\\cache\\datasets\\tworoom.h5",
+     "D:\\jepa-work\\P11_runs_v2\\tworoom\\result_seed0\\cache\\datasets\\tworoom.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "P5B/remote_results/cube_evaluation.txt.json",
+   "n_diffs": 82,
+   "sha256_before": "a22a416aa182c57973affef677c3a56c5046a1f8d4bf6d29af45422124f10635",
+   "sha256_after": "6c3ce4b53686e9b4197dcdac40c18d821c7c958305cbd9677549d3c2dc596d12",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\P5B_work\\runs\\cube_intact_n50_s0\\result_seed0\\cache\\datasets\\ogbench\\cube_single_expert.h5",
+     "<WINHOME>\\user\\P5B_work\\runs\\cube_intact_n50_s0\\result_seed0\\cache\\datasets\\ogbench\\cube_single_expert.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "P5B/remote_results/pusht_evaluation.txt.json",
+   "n_diffs": 82,
+   "sha256_before": "fbc173de835f5c8e53c6edd7f77aaa5c84a53c07b0e2b2afd0497408ac002ca9",
+   "sha256_after": "98841dbd330d3b3baf4be2b73148bef48c2fb7614ece742b90380018ed86dc73",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\P5B_work\\runs\\pusht_intact_n50_s0\\result_seed0\\cache\\datasets\\pusht_expert_train.h5",
+     "<WINHOME>\\user\\P5B_work\\runs\\pusht_intact_n50_s0\\result_seed0\\cache\\datasets\\pusht_expert_train.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "P5B/remote_results/reacher_evaluation.txt.json",
+   "n_diffs": 81,
+   "sha256_before": "449fc3e0e7504ef5fc4cf8facd0c42398025ab8135aaaae1fb2e191a51e89c17",
+   "sha256_after": "763e22550b229ddf1c622e9db50f199441cd1a88b6a9beae19e102d93a0b3222",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\P5B_work\\runs\\reacher_intact_n50_s0\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5",
+     "<WINHOME>\\user\\P5B_work\\runs\\reacher_intact_n50_s0\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "P5B/remote_results/tworoom_evaluation.txt.json",
+   "n_diffs": 79,
+   "sha256_before": "d6621eacacedf5418da70749b75046f9f7428303e73b4460435ff13fdda38569",
+   "sha256_after": "8b1ca4b0e633c24c5781e995693989cc181f834ace6eb7765502a8126f5818e1",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\P5B_work\\runs\\tworoom_intact_n50_s0\\result_seed0\\cache\\datasets\\tworoom.h5",
+     "<WINHOME>\\user\\P5B_work\\runs\\tworoom_intact_n50_s0\\result_seed0\\cache\\datasets\\tworoom.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "P8/remote_results/runs/cube_arm1_intact/result_seed0/evaluation.txt.json",
+   "n_diffs": 82,
+   "sha256_before": "8b61d3691cf7d4419ab73af76bcb8d6a3ddd5acce63079a54224bc204482f7d5",
+   "sha256_after": "34e0b58bb86d34262b41101f209339bb9b4dc7a035f83074777ac6928364f3ac",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\P8_work\\runs\\cube_arm1_intact\\result_seed0\\cache\\datasets\\ogbench\\cube_single_expert.h5",
+     "<WINHOME>\\user\\P8_work\\runs\\cube_arm1_intact\\result_seed0\\cache\\datasets\\ogbench\\cube_single_expert.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "P8/remote_results/runs/cube_arm2_other_episode/result_seed0/evaluation.txt.json",
+   "n_diffs": 82,
+   "sha256_before": "b7fc4801cfd7a2086c99071b96a87d7cf023fe2157236949ea35038ae4f1bee0",
+   "sha256_after": "d9324942891022fdc594e81ab93a5b0bda3b762d429963dbfc3b46e608d518a2",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\P8_work\\runs\\cube_arm2_other_episode\\result_seed0\\cache\\datasets\\ogbench\\cube_single_expert.h5",
+     "<WINHOME>\\user\\P8_work\\runs\\cube_arm2_other_episode\\result_seed0\\cache\\datasets\\ogbench\\cube_single_expert.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "P8/remote_results/runs/cube_arm3_shuffled/result_seed0/evaluation.txt.json",
+   "n_diffs": 82,
+   "sha256_before": "ff350e30a677e9dace01e9c2d34f2df0859d0d10727126e9415aecb0b806fe69",
+   "sha256_after": "522d88742c2e2f12b47b00b46bd069103108b9200fbc43b3bf6d5ae52859b78e",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\P8_work\\runs\\cube_arm3_shuffled\\result_seed0\\cache\\datasets\\ogbench\\cube_single_expert.h5",
+     "<WINHOME>\\user\\P8_work\\runs\\cube_arm3_shuffled\\result_seed0\\cache\\datasets\\ogbench\\cube_single_expert.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "P8/remote_results/runs/cube_arm4_zeros/result_seed0/evaluation.txt.json",
+   "n_diffs": 82,
+   "sha256_before": "a2f7c0c52f73f1af8a107489210a22e1f7365cf043420b4446a9e4f7fc12a3dd",
+   "sha256_after": "4ead1b45a19b2e54e8a4dc16314085b43f6f62c1d349591ad34e4db3664389d0",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\P8_work\\runs\\cube_arm4_zeros\\result_seed0\\cache\\datasets\\ogbench\\cube_single_expert.h5",
+     "<WINHOME>\\user\\P8_work\\runs\\cube_arm4_zeros\\result_seed0\\cache\\datasets\\ogbench\\cube_single_expert.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "P8/remote_results/runs/pusht_arm1_intact/result_seed0/evaluation.txt.json",
+   "n_diffs": 82,
+   "sha256_before": "51b7a93d3cd8405f606c770dbf45345df61d7b76c65e5d23d8d02fbe5eebfe11",
+   "sha256_after": "daeb94417394c393ec68a5c433832f79c8e7d185bfc6c0fa6e53f9c042f8798a",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\P8_work\\runs\\pusht_arm1_intact\\result_seed0\\cache\\datasets\\pusht_expert_train.h5",
+     "<WINHOME>\\user\\P8_work\\runs\\pusht_arm1_intact\\result_seed0\\cache\\datasets\\pusht_expert_train.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "P8/remote_results/runs/pusht_arm2_other_episode/result_seed0/evaluation.txt.json",
+   "n_diffs": 82,
+   "sha256_before": "ad8859468a761a4caa87c3ed455e58e4fdc3cd48a4e48bdf42782e7c58af2405",
+   "sha256_after": "1e433a129b8e00fb8fd821508cd539ffb2489470932ae7163a10f97c6b9e678d",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\P8_work\\runs\\pusht_arm2_other_episode\\result_seed0\\cache\\datasets\\pusht_expert_train.h5",
+     "<WINHOME>\\user\\P8_work\\runs\\pusht_arm2_other_episode\\result_seed0\\cache\\datasets\\pusht_expert_train.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "P8/remote_results/runs/pusht_arm3_shuffled/result_seed0/evaluation.txt.json",
+   "n_diffs": 82,
+   "sha256_before": "a0c8ade45475aeda5f3fff99b6aeef0fb2f0890f3bb510f335da27f537e14dce",
+   "sha256_after": "311efa23a0568a26bc2f469c5ad87fb91d670631c275058d5ff08f9862e9f3fa",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\P8_work\\runs\\pusht_arm3_shuffled\\result_seed0\\cache\\datasets\\pusht_expert_train.h5",
+     "<WINHOME>\\user\\P8_work\\runs\\pusht_arm3_shuffled\\result_seed0\\cache\\datasets\\pusht_expert_train.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "P8/remote_results/runs/pusht_arm4_zeros/result_seed0/evaluation.txt.json",
+   "n_diffs": 82,
+   "sha256_before": "980ed403c7ac7d11b08dcaab6f875f4e8b38593291cf30ffe354b46b24d12fb1",
+   "sha256_after": "b7922c55c42114acc08a60f745695e32a5bf2f86d6ec34be686d4efc81b7b5b4",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\P8_work\\runs\\pusht_arm4_zeros\\result_seed0\\cache\\datasets\\pusht_expert_train.h5",
+     "<WINHOME>\\user\\P8_work\\runs\\pusht_arm4_zeros\\result_seed0\\cache\\datasets\\pusht_expert_train.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "P8/remote_results/runs/reacher_arm1_intact/result_seed0/evaluation.txt.json",
+   "n_diffs": 81,
+   "sha256_before": "16675afe26fa78ad337b68bd362bd19b4222c5cc8bccf1663a8d9a7071bab015",
+   "sha256_after": "da71c8d47f35b2adb8c2c122994d087c98a45647f76a114d09e209044012f2d4",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\P8_work\\runs\\reacher_arm1_intact\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5",
+     "<WINHOME>\\user\\P8_work\\runs\\reacher_arm1_intact\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "P8/remote_results/runs/reacher_arm2_other_episode/result_seed0/evaluation.txt.json",
+   "n_diffs": 81,
+   "sha256_before": "965464fa578a4535828e04492e6f86edf81cb8a14fb0d4cd268c75412b20601a",
+   "sha256_after": "d58a7d9133fe0cb0d4c24ad7eb08d648ebffb42bde01821aa79391db53837b55",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\P8_work\\runs\\reacher_arm2_other_episode\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5",
+     "<WINHOME>\\user\\P8_work\\runs\\reacher_arm2_other_episode\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "P8/remote_results/runs/reacher_arm3_shuffled/result_seed0/evaluation.txt.json",
+   "n_diffs": 81,
+   "sha256_before": "bc8f5b22e6223a8fd83c808118d26504c07ddc4407075cd9bfb775f471775770",
+   "sha256_after": "3d0ca7abcd60940234586d4f013a45bc29ed21b6351cfe5822a5d3a5801893c3",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\P8_work\\runs\\reacher_arm3_shuffled\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5",
+     "<WINHOME>\\user\\P8_work\\runs\\reacher_arm3_shuffled\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "P8/remote_results/runs/reacher_arm4_zeros/result_seed0/evaluation.txt.json",
+   "n_diffs": 81,
+   "sha256_before": "1e7b4096a704fd97bd9f974468a998c58db9c09d769d7746ee09599aed911021",
+   "sha256_after": "c2cefcdf9369d424ed115677643e4eff7ddf0f7606d789cec22387d0457207d9",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\P8_work\\runs\\reacher_arm4_zeros\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5",
+     "<WINHOME>\\user\\P8_work\\runs\\reacher_arm4_zeros\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "P8/remote_results/runs/tworoom_arm1_intact/evaluation.txt.json",
+   "n_diffs": 79,
+   "sha256_before": "007f1a82a52dcdc6f8ee3f6c10269539cf45183cd411996806dea5fda58e9400",
+   "sha256_after": "fb741bc1fdca127baa30ead0d3c344d9f4c16441064940ca54624e22d3314cbe",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\P8_work\\runs\\tworoom_arm1_intact\\result_seed0\\cache\\datasets\\tworoom.h5",
+     "<WINHOME>\\user\\P8_work\\runs\\tworoom_arm1_intact\\result_seed0\\cache\\datasets\\tworoom.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "P8/remote_results/runs/tworoom_arm1_intact/result_seed0/evaluation.txt.json",
+   "n_diffs": 79,
+   "sha256_before": "007f1a82a52dcdc6f8ee3f6c10269539cf45183cd411996806dea5fda58e9400",
+   "sha256_after": "fb741bc1fdca127baa30ead0d3c344d9f4c16441064940ca54624e22d3314cbe",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\P8_work\\runs\\tworoom_arm1_intact\\result_seed0\\cache\\datasets\\tworoom.h5",
+     "<WINHOME>\\user\\P8_work\\runs\\tworoom_arm1_intact\\result_seed0\\cache\\datasets\\tworoom.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "P8/remote_results/runs/tworoom_arm2_other_episode/result_seed0/evaluation.txt.json",
+   "n_diffs": 79,
+   "sha256_before": "f34da242fb8e0c5d9a5fc1f5a1b13f4d7bbb680c2b29d4b7f47821fb9dfb63ba",
+   "sha256_after": "8ad89bf2dad600bb7a3f6949415e11e6d9e68d1c80941d02b5e9a09ad62bce8b",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\P8_work\\runs\\tworoom_arm2_other_episode\\result_seed0\\cache\\datasets\\tworoom.h5",
+     "<WINHOME>\\user\\P8_work\\runs\\tworoom_arm2_other_episode\\result_seed0\\cache\\datasets\\tworoom.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "P8/remote_results/runs/tworoom_arm3_shuffled/result_seed0/evaluation.txt.json",
+   "n_diffs": 79,
+   "sha256_before": "6388461cd1e724555faa384c6dd915e02a8baa214ef7151505fb09bdecf88a67",
+   "sha256_after": "3090008e56c2c474ff98a99aa437e2272587700abd11496be3e88599e3fcaaf5",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\P8_work\\runs\\tworoom_arm3_shuffled\\result_seed0\\cache\\datasets\\tworoom.h5",
+     "<WINHOME>\\user\\P8_work\\runs\\tworoom_arm3_shuffled\\result_seed0\\cache\\datasets\\tworoom.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "P8/remote_results/runs/tworoom_arm4_zeros/result_seed0/evaluation.txt.json",
+   "n_diffs": 79,
+   "sha256_before": "5a2c828f4b383c0ee64b2035726f50ac4cd0eddea1d489675cc7a80b5f6046d0",
+   "sha256_after": "bb542c06f4d724a31c53e169f6c79176c00a8581768d782338faf7ff5ed66201",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\P8_work\\runs\\tworoom_arm4_zeros\\result_seed0\\cache\\datasets\\tworoom.h5",
+     "<WINHOME>\\user\\P8_work\\runs\\tworoom_arm4_zeros\\result_seed0\\cache\\datasets\\tworoom.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "R2/remote_results/count_bypass_n2/result_seed0/evaluation.txt.json",
+   "n_diffs": 79,
+   "sha256_before": "42258883af6b16e251e36c2b1f434622a498980e355407b02846491d2630a4a7",
+   "sha256_after": "47a16870141c707896b8aa143589d7faf13b7de481b84a5bded01a8f337c6933",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\SADL_goal_intervention\\R2_runs\\count_bypass_n2\\result_seed0\\cache\\datasets\\tworoom.h5",
+     "<WINHOME>\\user\\SADL_goal_intervention\\R2_runs\\count_bypass_n2\\result_seed0\\cache\\datasets\\tworoom.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "R2/remote_results/count_intact_n2_r2/result_seed0/evaluation.txt.json",
+   "n_diffs": 79,
+   "sha256_before": "49f95798760e5f8c537fc2c8ad8513daad69e15e90b889ddc3b902e1c3d9bb06",
+   "sha256_after": "4075b82ff570b05c8cc9cdf9bd3627d1238ccce08a2b6c53e5aad56c2a012502",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\SADL_goal_intervention\\R2_runs\\count_intact_n2_r2\\result_seed0\\cache\\datasets\\tworoom.h5",
+     "<WINHOME>\\user\\SADL_goal_intervention\\R2_runs\\count_intact_n2_r2\\result_seed0\\cache\\datasets\\tworoom.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "R2/remote_results/paired_bypass_n50/result_seed0/evaluation.txt.json",
+   "n_diffs": 79,
+   "sha256_before": "eb6c16416dc278ef411216d29e0996b859816cfdb7143f10d935311247637373",
+   "sha256_after": "ce53a6a68c8018e5fcdf83f8733ede3c120313c47fcc189204912bc1d7a0f954",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\SADL_goal_intervention\\R2_runs\\paired_bypass_n50\\result_seed0\\cache\\datasets\\tworoom.h5",
+     "<WINHOME>\\user\\SADL_goal_intervention\\R2_runs\\paired_bypass_n50\\result_seed0\\cache\\datasets\\tworoom.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "R2/remote_results/paired_intact_n50/result_seed0/evaluation.txt.json",
+   "n_diffs": 79,
+   "sha256_before": "97549f8b8ea1228f5f39cc4424ff3cf9058bffd4322fe8931c62228c5f0aaaea",
+   "sha256_after": "7631cdc946c4cae31b242eea9f59e2f6766950aed086cabbc26134f4940d0211",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\SADL_goal_intervention\\R2_runs\\paired_intact_n50\\result_seed0\\cache\\datasets\\tworoom.h5",
+     "<WINHOME>\\user\\SADL_goal_intervention\\R2_runs\\paired_intact_n50\\result_seed0\\cache\\datasets\\tworoom.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "R4/remote_results/R4_runs/paired_seed1_bypass_n50/result_seed1/evaluation.txt.json",
+   "n_diffs": 79,
+   "sha256_before": "40df8dbe8b00ed4699bbaf15864845e35f3fb5f5bc0639ee7bc7affd0bc86f7a",
+   "sha256_after": "19f650ab44d1dbb1581c5bf7347ee2be2dc49852d69021cbfc20dc42f1b6c00f",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\SADL_goal_intervention\\R4_runs\\paired_seed1_bypass_n50\\result_seed1\\cache\\datasets\\tworoom.h5",
+     "<WINHOME>\\user\\SADL_goal_intervention\\R4_runs\\paired_seed1_bypass_n50\\result_seed1\\cache\\datasets\\tworoom.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "R4/remote_results/R4_runs/paired_seed1_intact_n50/result_seed1/evaluation.txt.json",
+   "n_diffs": 79,
+   "sha256_before": "569afd7dc13fa5491da2d73dac37c1a00fcb040ece562f2b52b7111b3b86736d",
+   "sha256_after": "e00941ffdda916ac1b2dd2d358e81b1149865a2e7a7305c898a2e4ba36cae0bc",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\SADL_goal_intervention\\R4_runs\\paired_seed1_intact_n50\\result_seed1\\cache\\datasets\\tworoom.h5",
+     "<WINHOME>\\user\\SADL_goal_intervention\\R4_runs\\paired_seed1_intact_n50\\result_seed1\\cache\\datasets\\tworoom.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "R4/remote_results/R4_runs/paired_seed42_bypass_n50/result_seed42/evaluation.txt.json",
+   "n_diffs": 79,
+   "sha256_before": "3e6f05273e21bda14a40b9ff7c3aa20968fe57c6a95feec34a13ffc9be981d8a",
+   "sha256_after": "2e297244696231a5cc11912866634c0c6dec32b8fa1fb53ca57381f58acb6101",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\SADL_goal_intervention\\R4_runs\\paired_seed42_bypass_n50\\result_seed42\\cache\\datasets\\tworoom.h5",
+     "<WINHOME>\\user\\SADL_goal_intervention\\R4_runs\\paired_seed42_bypass_n50\\result_seed42\\cache\\datasets\\tworoom.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "R4/remote_results/R4_runs/paired_seed42_intact_n50/result_seed42/evaluation.txt.json",
+   "n_diffs": 79,
+   "sha256_before": "ea185f7d92f87334e6b4d81b15e948584d4797a1cff6936658e0de85f8be7bc5",
+   "sha256_after": "29b0b0b3ba79c75449c30319fefd187c6548dc6bacafc4a57b705b50876ce28c",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\SADL_goal_intervention\\R4_runs\\paired_seed42_intact_n50\\result_seed42\\cache\\datasets\\tworoom.h5",
+     "<WINHOME>\\user\\SADL_goal_intervention\\R4_runs\\paired_seed42_intact_n50\\result_seed42\\cache\\datasets\\tworoom.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "R5/remote_results/R5_runs/paired_bypass_n50/result_seed0/evaluation.txt.json",
+   "n_diffs": 82,
+   "sha256_before": "6371928c9f9668090f10437782af5768ef91ba8232517dbe5508dfe14977c8dd",
+   "sha256_after": "085e52e02b5e8953f0c8cf6e8fd0a43083119c40cc4ad6afef11256f73be374e",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\SADL_goal_intervention\\R5_runs\\paired_bypass_n50\\result_seed0\\cache\\datasets\\pusht_expert_train.h5",
+     "<WINHOME>\\user\\SADL_goal_intervention\\R5_runs\\paired_bypass_n50\\result_seed0\\cache\\datasets\\pusht_expert_train.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "R5/remote_results/R5_runs/paired_intact_n50/result_seed0/evaluation.txt.json",
+   "n_diffs": 82,
+   "sha256_before": "cb02333b0d98f41d1ce4cdba6c3b6a70c79d60b3b85f9c66f708b3a390139f3f",
+   "sha256_after": "b56619e3058c01a385f13a00a8b4d6a091783823ab970c5d9d0710e2716a1cc6",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\SADL_goal_intervention\\R5_runs\\paired_intact_n50\\result_seed0\\cache\\datasets\\pusht_expert_train.h5",
+     "<WINHOME>\\user\\SADL_goal_intervention\\R5_runs\\paired_intact_n50\\result_seed0\\cache\\datasets\\pusht_expert_train.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "R5/remote_results/R5_runs/pilot3_bypass_n2/result_seed0/evaluation.txt.json",
+   "n_diffs": 82,
+   "sha256_before": "935f352d701142a81c1ff9dd871d593a514cd54aede5e7fef792b7f7148c1cf0",
+   "sha256_after": "0802df87202ee9269cede2f4881b584e0b5e86b2646af9b9400dd7ed989390e7",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\SADL_goal_intervention\\R5_runs\\pilot3_bypass_n2\\result_seed0\\cache\\datasets\\pusht_expert_train.h5",
+     "<WINHOME>\\user\\SADL_goal_intervention\\R5_runs\\pilot3_bypass_n2\\result_seed0\\cache\\datasets\\pusht_expert_train.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "R5/remote_results/R5_runs/pilot3_intact_n2/result_seed0/evaluation.txt.json",
+   "n_diffs": 82,
+   "sha256_before": "a5189aea0a068f684b8620fcad091b4df8fc73f31b2911eb70549716837c1ffa",
+   "sha256_after": "606aa514567f1059e5bdaea5fbb7e378ba9c6c0b3c9d95c6ff0ff984671c895d",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\SADL_goal_intervention\\R5_runs\\pilot3_intact_n2\\result_seed0\\cache\\datasets\\pusht_expert_train.h5",
+     "<WINHOME>\\user\\SADL_goal_intervention\\R5_runs\\pilot3_intact_n2\\result_seed0\\cache\\datasets\\pusht_expert_train.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "R5/remote_results/R5_runs/pilot_intact_n2/result_seed0/evaluation.txt.json",
+   "n_diffs": 82,
+   "sha256_before": "ce39b399906c4d8e9e0442507206008efc08256053ae30af3127719b7e82b14f",
+   "sha256_after": "df036f0b617e6755c4e9ae759b734832f752967cf1b29f9231f1d4a8187e244b",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\SADL_goal_intervention\\R5_runs\\pilot_intact_n2\\result_seed0\\cache\\datasets\\pusht_expert_train.h5",
+     "<WINHOME>\\user\\SADL_goal_intervention\\R5_runs\\pilot_intact_n2\\result_seed0\\cache\\datasets\\pusht_expert_train.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "R6/remote_results/R6_runs/paired_seed42_bypass_n50/result_seed42/evaluation.txt.json",
+   "n_diffs": 82,
+   "sha256_before": "f4783abc9ac0af28c92920a8eee7c61ec2ab548724c4844d5fbac9b54d40fe91",
+   "sha256_after": "b56e7847132f6274c00dd56e6d6710d1832527092758bbb9daed3821bb94c6b0",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\SADL_goal_intervention\\R6_runs\\paired_seed42_bypass_n50\\result_seed42\\cache\\datasets\\pusht_expert_train.h5",
+     "<WINHOME>\\user\\SADL_goal_intervention\\R6_runs\\paired_seed42_bypass_n50\\result_seed42\\cache\\datasets\\pusht_expert_train.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "R6/remote_results/R6_runs/paired_seed42_intact_n50/result_seed42/evaluation.txt.json",
+   "n_diffs": 82,
+   "sha256_before": "4b4c06c14b2f44d44f68b5ee271b31080dd92de9ee07bebadc8ecfdcb34c6b2f",
+   "sha256_after": "4a50e1df3a29c7d67724ab322d4ed56022f440bd12ef44f9ec50926b3b35e16f",
+   "sample_diffs": [
+    [
+     "<WINHOME>\\SADL_goal_intervention\\R6_runs\\paired_seed42_intact_n50\\result_seed42\\cache\\datasets\\pusht_expert_train.h5",
+     "<WINHOME>\\user\\SADL_goal_intervention\\R6_runs\\paired_seed42_intact_n50\\result_seed42\\cache\\datasets\\pusht_expert_train.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "R7/remote_results/R7_runs/paired_seed0_bypass_n50/result_seed0/evaluation.txt.json",
+   "n_diffs": 81,
+   "sha256_before": "da9d3b2c4e9f50a8e6e09983687ebf553d0f35c0a1d38b9ee9e7b477b80f18d7",
+   "sha256_after": "d0f0487274c430af600b70aaaaba68a1ec11840565229201f300b54d2f3e1484",
+   "sample_diffs": [
+    [
+     "E:\\jepa-work\\R7_runs\\paired_seed0_bypass_n50\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5",
+     "D:\\jepa-work\\R7_runs\\paired_seed0_bypass_n50\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "R7/remote_results/R7_runs/paired_seed0_intact_n50/result_seed0/evaluation.txt.json",
+   "n_diffs": 81,
+   "sha256_before": "65e3e1fa7786b9605500906b87fed398de60e82d7c742762cd73b4fbc3248548",
+   "sha256_after": "9b4f0f92a9818e791099f79cdbd6dcbdefcfc2f6dfe4224e17e16f3aca750dc9",
+   "sample_diffs": [
+    [
+     "E:\\jepa-work\\R7_runs\\paired_seed0_intact_n50\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5",
+     "D:\\jepa-work\\R7_runs\\paired_seed0_intact_n50\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "R8/remote_results/R8_runs/paired_seed0_bypass_n50/result_seed0/evaluation.txt.json",
+   "n_diffs": 82,
+   "sha256_before": "30c65007be21d358a1fddff4e55d0d0237c2e90d6ef9df1aa2766cdb0b1f4dac",
+   "sha256_after": "c8ab3ad6aff47d11b983522d173d4f8365836a08b137027c889d9c054e5653ef",
+   "sample_diffs": [
+    [
+     "E:\\jepa-work\\R8_runs\\paired_seed0_bypass_n50\\result_seed0\\cache\\datasets\\ogbench\\cube_single_expert.h5",
+     "D:\\jepa-work\\R8_runs\\paired_seed0_bypass_n50\\result_seed0\\cache\\datasets\\ogbench\\cube_single_expert.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "R8/remote_results/R8_runs/paired_seed0_intact_n50/result_seed0/evaluation.txt.json",
+   "n_diffs": 82,
+   "sha256_before": "36fa41c34491ce7be015cdee741b10e32a96efdff4be48d3428363916ec7a09e",
+   "sha256_after": "217a4849ee119e81bb2478c79d570035109a6e1b214abea7567d42e2d15f2343",
+   "sample_diffs": [
+    [
+     "E:\\jepa-work\\R8_runs\\paired_seed0_intact_n50\\result_seed0\\cache\\datasets\\ogbench\\cube_single_expert.h5",
+     "D:\\jepa-work\\R8_runs\\paired_seed0_intact_n50\\result_seed0\\cache\\datasets\\ogbench\\cube_single_expert.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "R9_2/remote_results/R9_2_runs/calib/evaluation.txt.json",
+   "n_diffs": 82,
+   "sha256_before": "39f8b5db0e4a9dac3a566952782fe93c2fa8e8b32cd1784c038fb1521fa4b98c",
+   "sha256_after": "10f6979ab891de4be397f39b63af90e5f9d64f3f53e68e6f490314054739abaf",
+   "sample_diffs": [
+    [
+     "E:\\jepa-work\\R9_2_runs\\r9_2_calib_n50\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5",
+     "D:\\jepa-work\\R9_2_runs\\r9_2_calib_n50\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\R92_control\\calib_transform.pt",
+     "<WINHOME>\\user\\SADL_goal_intervention\\R92_control\\calib_transform.pt"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "R9_2/remote_results/R9_2_runs/noise04/evaluation.txt.json",
+   "n_diffs": 82,
+   "sha256_before": "37b02147405071c192f85f60463565e195fc5492dcb9cb1f6ab89dca92c61bb4",
+   "sha256_after": "0f2e4a7657b4423e7d1900130097aeb2a20ffc5c78447a750e552ab8a47a85cc",
+   "sample_diffs": [
+    [
+     "E:\\jepa-work\\R9_2_runs\\r9_2_noise04_n50\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5",
+     "D:\\jepa-work\\R9_2_runs\\r9_2_noise04_n50\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\R92_control\\calib_transform.pt",
+     "<WINHOME>\\user\\SADL_goal_intervention\\R92_control\\calib_transform.pt"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "R9_2/remote_results/R9_2_runs/noise08/evaluation.txt.json",
+   "n_diffs": 82,
+   "sha256_before": "0b6daa0597326e8e01000d4cf5507e9e592f8eae18934100a4710ec3f812674b",
+   "sha256_after": "b050ca2cf0ff3e7123a78a12dca0bd98e33d8d5cb2df63bdf76a89629f4b66d8",
+   "sample_diffs": [
+    [
+     "E:\\jepa-work\\R9_2_runs\\r9_2_noise08_n50\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5",
+     "D:\\jepa-work\\R9_2_runs\\r9_2_noise08_n50\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\R92_control\\calib_transform.pt",
+     "<WINHOME>\\user\\SADL_goal_intervention\\R92_control\\calib_transform.pt"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "R9_2/remote_results/R9_2_runs/random/evaluation.txt.json",
+   "n_diffs": 82,
+   "sha256_before": "5ef097a8038b5447d2db15dca062c3f49d9f8b38c8ea71009501d87d73077c84",
+   "sha256_after": "e75a866649c38311b4636366a67b6ccf4f298d6a82ec37d9cd407671812ee301",
+   "sample_diffs": [
+    [
+     "E:\\jepa-work\\R9_2_runs\\r9_2_random_n50\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5",
+     "D:\\jepa-work\\R9_2_runs\\r9_2_random_n50\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\R92_control\\calib_transform.pt",
+     "<WINHOME>\\user\\SADL_goal_intervention\\R92_control\\calib_transform.pt"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "R9_2/remote_results/R9_2_runs/swap/evaluation.txt.json",
+   "n_diffs": 82,
+   "sha256_before": "aa4d8574bce5e6ab4e1c23d27945a4ef5215c81d4daa805f1281b8fd0b6c235a",
+   "sha256_after": "e64270f436ae8e4864abd3cb76c61b479d9bf6162bff38303ac6f864a15cea48",
+   "sample_diffs": [
+    [
+     "E:\\jepa-work\\R9_2_runs\\r9_2_swap_n50\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5",
+     "D:\\jepa-work\\R9_2_runs\\r9_2_swap_n50\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\R92_control\\calib_transform.pt",
+     "<WINHOME>\\user\\SADL_goal_intervention\\R92_control\\calib_transform.pt"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "R9_3/remote_results/R9_3_runs/surrogate/evaluation.txt.json",
+   "n_diffs": 83,
+   "sha256_before": "39ed993f7646e7e2b3e1d64d2aa9823cb754564d152f5a21896c7385f62bbbe3",
+   "sha256_after": "c560e9e40dc79b3e7c93f4dd9e68fac95d4854a7ed982853d397d8798db23824",
+   "sample_diffs": [
+    [
+     "E:\\jepa-work\\R9_3_runs\\r9_3_surrogate_n50\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5",
+     "D:\\jepa-work\\R9_3_runs\\r9_3_surrogate_n50\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5"
+    ],
+    [
+     "E:\\jepa-work\\R9_3_runs\\r9_3_surrogate_n50\\surrogate_log.jsonl",
+     "D:\\jepa-work\\R9_3_runs\\r9_3_surrogate_n50\\surrogate_log.jsonl"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\R93_control\\surrogate_models.pt",
+     "<WINHOME>\\user\\SADL_goal_intervention\\R93_control\\surrogate_models.pt"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "R9_3/remote_results/R9_3_runs/surrogate_v2/evaluation.txt.json",
+   "n_diffs": 83,
+   "sha256_before": "2be7d1f82097a4e1dc731178f486b804d40ebe1188818f8c575f03b18e470fea",
+   "sha256_after": "5bed326c6089b6b169e4c7ffd02d7adaa3f59006f1e3231e8b256878df2c4f97",
+   "sample_diffs": [
+    [
+     "E:\\jepa-work\\R9_3_runs\\r9_3_surrogate_n50_v2\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5",
+     "D:\\jepa-work\\R9_3_runs\\r9_3_surrogate_n50_v2\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5"
+    ],
+    [
+     "E:\\jepa-work\\R9_3_runs\\r9_3_surrogate_n50_v2\\surrogate_log.jsonl",
+     "D:\\jepa-work\\R9_3_runs\\r9_3_surrogate_n50_v2\\surrogate_log.jsonl"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\R93_control_v2\\surrogate_models.pt",
+     "<WINHOME>\\user\\SADL_goal_intervention\\R93_control_v2\\surrogate_models.pt"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "V1/records/cube_bypass/evaluation.txt.json",
+   "n_diffs": 80,
+   "sha256_before": "1f446f66c11f8701bc3f32cc494578d80ab55f2016b6a6d27514365dd752eee4",
+   "sha256_after": "18f3eb829d2f946b14cdde25390ed65284e0a8ddf716f8b4c860de048abd6f38",
+   "sample_diffs": [
+    [
+     "E:\\jepa-work\\V1_runs\\cube_bypass\\result_seed0\\cache\\datasets\\ogbench\\cube_single_expert.h5",
+     "D:\\jepa-work\\V1_runs\\cube_bypass\\result_seed0\\cache\\datasets\\ogbench\\cube_single_expert.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "V1/records/cube_intact/evaluation.txt.json",
+   "n_diffs": 80,
+   "sha256_before": "3bf5939c4bf51d2f8b6bc258ea104177c310c11a98398831feace95c762aaedc",
+   "sha256_after": "93c19305e401a01c801e16cdc9412de08eefa022f81a4b1238f161c49c6b436b",
+   "sample_diffs": [
+    [
+     "E:\\jepa-work\\V1_runs\\cube_intact\\result_seed0\\cache\\datasets\\ogbench\\cube_single_expert.h5",
+     "D:\\jepa-work\\V1_runs\\cube_intact\\result_seed0\\cache\\datasets\\ogbench\\cube_single_expert.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "V1/records/pusht_bypass/evaluation.txt.json",
+   "n_diffs": 80,
+   "sha256_before": "ab072202361212dbe058893d39716a1d07019985254038a3a89eda8d8b9abe36",
+   "sha256_after": "14192c85c9ae8a864e5d06eb71a26513868a0cbbba1c84184000d2b8c3d46402",
+   "sample_diffs": [
+    [
+     "E:\\jepa-work\\V1_runs\\pusht_bypass\\result_seed0\\cache\\datasets\\pusht_expert_train.h5",
+     "D:\\jepa-work\\V1_runs\\pusht_bypass\\result_seed0\\cache\\datasets\\pusht_expert_train.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "V1/records/pusht_intact/evaluation.txt.json",
+   "n_diffs": 80,
+   "sha256_before": "db6d0ba6b2dd8cac7c73eb3519fb2e320844c6850c26cf9d09a7e51733c08f73",
+   "sha256_after": "f907a0a68f681e028333bdf3ce3246cce088c32b0b2ab507a0b9c634b6852c33",
+   "sample_diffs": [
+    [
+     "E:\\jepa-work\\V1_runs\\pusht_intact\\result_seed0\\cache\\datasets\\pusht_expert_train.h5",
+     "D:\\jepa-work\\V1_runs\\pusht_intact\\result_seed0\\cache\\datasets\\pusht_expert_train.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "V1/records/reacher_bypass/evaluation.txt.json",
+   "n_diffs": 79,
+   "sha256_before": "caa978933e37e38650c01715804a5f078c2b6a6cfe87c98364b3c505a9d0654a",
+   "sha256_after": "5e66e51c49da4808204f68bf9ff449ed9d9d7c325d0c297fc1bc60dbd7c7ec3c",
+   "sample_diffs": [
+    [
+     "E:\\jepa-work\\V1_runs\\reacher_bypass\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5",
+     "D:\\jepa-work\\V1_runs\\reacher_bypass\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "V1/records/reacher_intact/evaluation.txt.json",
+   "n_diffs": 79,
+   "sha256_before": "430065cd848d586b8dd17f24951f88ea9fc4030e9142434ee7afddc200a31ee0",
+   "sha256_after": "5aeca291d7a41a3ff80f2f2bb5aab3e3a97e8bf1ee2ca58852caf05ec4ed0abb",
+   "sample_diffs": [
+    [
+     "E:\\jepa-work\\V1_runs\\reacher_intact\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5",
+     "D:\\jepa-work\\V1_runs\\reacher_intact\\result_seed0\\cache\\datasets\\dmc\\reacher_random.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "V1/records/tworoom_bypass/evaluation.txt.json",
+   "n_diffs": 77,
+   "sha256_before": "3aa828f2f413e275167159fa94c17218c55c4f727b432cc17089bdcf3f654ee8",
+   "sha256_after": "abf777c34581976bb702076b9b48d6d31848f923112eb2f317c49e6dcc816ae0",
+   "sample_diffs": [
+    [
+     "E:\\jepa-work\\V1_runs\\tworoom_bypass\\result_seed0\\cache\\datasets\\tworoom.h5",
+     "D:\\jepa-work\\V1_runs\\tworoom_bypass\\result_seed0\\cache\\datasets\\tworoom.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "V1/records/tworoom_intact/evaluation.txt.json",
+   "n_diffs": 77,
+   "sha256_before": "7d8818781ae301e05b948ce79338772ff68261e3c11e33941c222477c7971c13",
+   "sha256_after": "a6ea008f3a945aaada311edf24e9c4830c8de1dd965658c1d732eeb1362debaa",
+   "sample_diffs": [
+    [
+     "E:\\jepa-work\\V1_runs\\tworoom_intact\\result_seed0\\cache\\datasets\\tworoom.h5",
+     "D:\\jepa-work\\V1_runs\\tworoom_intact\\result_seed0\\cache\\datasets\\tworoom.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "V1/records_alt/cube_bypass_alt/result_seed0/evaluation.txt.json",
+   "n_diffs": 80,
+   "sha256_before": "77ec4c74c61ec1fd5b490bac94a6483b7d98e4a57abe7c192d926175ab6a1271",
+   "sha256_after": "30a432b031437e0596754391c89fb592c102c0f9c262331ce5a84c72a45b1259",
+   "sample_diffs": [
+    [
+     "E:\\jepa-work\\V1_runs_alt\\cube_bypass_alt\\result_seed0\\cache\\datasets\\ogbench\\cube_single_expert.h5",
+     "D:\\jepa-work\\V1_runs_alt\\cube_bypass_alt\\result_seed0\\cache\\datasets\\ogbench\\cube_single_expert.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "path": "V1/records_alt/cube_intact_alt/result_seed0/evaluation.txt.json",
+   "n_diffs": 80,
+   "sha256_before": "bc76655f972623be05351c6920e851fcadf784e10517b01bd16835a6ba48c165",
+   "sha256_after": "a9cd535006633850c59501aa35cb2b4d85078eb17e986da12c95c79e74ee644b",
+   "sample_diffs": [
+    [
+     "E:\\jepa-work\\V1_runs_alt\\cube_intact_alt\\result_seed0\\cache\\datasets\\ogbench\\cube_single_expert.h5",
+     "D:\\jepa-work\\V1_runs_alt\\cube_intact_alt\\result_seed0\\cache\\datasets\\ogbench\\cube_single_expert.h5"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\src\\model",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\src\\model"
+    ],
+    [
+     "<WINHOME>\\SADL_goal_intervention\\SADL\\_runtime",
+     "<WINHOME>\\user\\SADL_goal_intervention\\SADL\\_runtime"
+    ]
+   ],
+   "ok": true
+  }
+ ],
+ "n_files": 88,
+ "n_pass": 88,
+ "n_fail": 0,
+ "total_diffs": 7083,
+ "diff_kinds": {},
+ "non_identifier_diffs": [],
+ "excluded_scripts": [
+  "P10/verify.py",
+  "P5B/verify.py",
+  "P5C/verify.py",
+  "P7/verify.py",
+  "P9/verify.py",
+  "U1/recompute_u1.py",
+  "V1/verify.py",
+  "V2/verify.py"
+ ],
+ "missing_in_pkg": []
+}

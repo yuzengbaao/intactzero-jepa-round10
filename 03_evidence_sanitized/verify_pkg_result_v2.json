@@ -1,0 +1,315 @@
+{
+  "pkg": "<WORK>/REWRITE_20261230/REPRO_PKG",
+  "tar": "<WORK>/REWRITE_20261230/REPRO_PKG.tar.gz",
+  "generated_at": "2026-12-30T23:48:24+08:00",
+  "interpreter": "/usr/bin/python3.10",
+  "python": "3.10.12",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "overall": "PASS",
+  "exit_code": 0,
+  "checks": {
+    "P1": {
+      "name": "完整性",
+      "status": "PASS",
+      "fails": [],
+      "manifest_files": 275,
+      "checked_files": 275,
+      "missing_files": [],
+      "unlisted_files": [],
+      "notes": []
+    },
+    "P2": {
+      "name": "可跑性",
+      "status": "PASS",
+      "fails": [],
+      "readme": "README.md",
+      "readme_declared_steps": [
+        "- 本包只做「读已落盘 JSON」的复算，**不需要 GPU**。",
+        "| GPU | 不需要（`CUDA_VISIBLE_DEVICES` 置空亦不影响） |",
+        "| 外部资产 | 不需要（全部输入都在包内，见下「排除」表） |",
+        "| # | 步骤 / 文件 | 需 GPU 或需外部资产 | 包内实测 |",
+        "| 1 | `U1/recompute_u1.py`（U1_recompute） | **需 GPU**（24 GiB 显存，Windows 评测端的 `<WINHOME>\\user\\…` 路径、权重与 H5 数据）+ torch/torchvision/h5py/einops | 排除；rc≠0 |",
+        "| 2 | `posctl_recompute.py`（U1_posctl，原 round9 的 `gpu-required` 步骤） | **需 GPU** + Windows 端数据（该脚本未随本包提供，见 FAILURES.md） | 排除 |",
+        "| 3 | `P9/verify.py`、`P10/verify.py`、`U1/recompute_u1.py` | **需外部资产**（`raw/*.npz`、`weights_epoch_1.pt`、H5）+ torch | 保持 `.py` 原名随包，排除 |",
+        "| 4 | `P5B/verify.py`、`P5C/verify.py`、`P7/verify.py` | **需外部资产** + sklearn（Ridge / GroupKFold / Pipeline / StandardScaler） | 保持 `.py` 原名随包，排除 |",
+        "| 5 | `V1/verify.py`、`V2/verify.py` | **需外部资产**（mp4 / 帧 PNG、回放数据）+ PIL | 保持 `.py` 原名随包，排除 |",
+        "| 6 | 其余 45 个 verify*/recompute* 脚本 | **需外部资产**：`PREREGISTERED_*.json`、`raw/*.npz`、`paired_metrics.json`、`ASSETS_ROUND9.json`、论文 `.md` 等本轮未随包提供的输入 | 逐脚本实跑 rc≠0（53 个全部），见 `FAILURES.md` 与 `evidence/script_run_matrix.json` |"
+      ],
+      "entry": "run_all.py",
+      "entry_source": "manifest.entry",
+      "import_audit": {
+        "allowed_third_party": [
+          "numpy",
+          "scipy"
+        ],
+        "problems": [],
+        "scope": "single-entry"
+      },
+      "script_class_table": {
+        "required": 53,
+        "rows": 53,
+        "missing": [],
+        "extra": [],
+        "duplicates": []
+      },
+      "run": {
+        "rc": 0,
+        "duration_s": 1.42,
+        "stdout_tail": "========================================================================\nrun_all.py —— 复现包单入口（Python 3.10.12）\n  依赖探测: numpy=2.2.6, scipy=1.15.3; CUDA_VISIBLE_DEVICES=''\n  pkg root: <HOME>/.hermes/cache/scratch/verify_pkg_3qd0433a/pkg\n  说明: 本入口只做包级复算（S1-S3）；round9 各卡 verify 脚本需未随包提供的输入，不在可跑范围（见 README.md / FAILURES.md）\n------------------------------------------------------------------------\nS1 包完整性（manifest 逐项 字节数 + sha256 + 未登记文件）\n  manifest 登记 275 个文件：核对通过 275，不符 0，未登记 0\n------------------------------------------------------------------------\nS2 读数表对账（论文附录 B 列出的各卡 n_checks / n_failed）\n  [PASS] P9    n_checks=1140 n_failed=0\n  [PASS] P10   n_checks=1293 n_failed=0\n  [PASS] P6    n_checks=764 n_failed=0\n  [PASS] E1    n_checks=185 n_failed=0\n  [PASS] G2    n_checks=355 n_failed=0\n  [PASS] E2    n_checks=87 n_failed=0\n  [PASS] M2    n_checks=188 n_failed=0\n  [PASS] R9_2  n_checks=140 n_failed=0\n  [PASS] R9_3  n_checks=87 n_failed=0\n  [PASS] R9_4  n_checks=34 n_failed=0\n  [PASS] V1b   n_checks=47 n_failed=0\n  [SKIP] T3D   T3D/verification.json 未随包提供\n  [SKIP] V3    V3/verification.json 未随包提供\n------------------------------------------------------------------------\nS3 逐局 sidecar 复算（len(episodes)==num_eval 且 success_rate==100*成功局数/局数）\n  sidecar 文件 88：一致 88，不一致 0；重算局数合计 3128\n------------------------------------------------------------------------\nS1 通过 275 / 不符 0\nS2 通过 11 / 不符 0 / 未随包提供 2\nS3 一致 88 / 不一致 0（重算局数 3128）\nSKIP 明细:\n  - S2: T3D 的 T3D/verification.json 未随包提供（见 FAILURES.md）\n  - S2: V3 的 V3/verification.json 未随包提供（见 FAILURES.md）\nOVERALL: PASS（S1-S3 包级复算全过；全链复现不在本入口范围）\n",
+        "stderr_tail": "",
+        "error": null,
+        "cwd": null
+      }
+    },
+    "P3": {
+      "name": "匿名化",
+      "status": "PASS",
+      "fails": [],
+      "scanned_files": 222,
+      "skipped_binary": [
+        {
+          "file": "E1/remote_results/runs/cube_armA_use_predictor/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "E1/remote_results/runs/cube_armB_discard_predictor/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armA_use_predictor/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "E1/remote_results/runs/pusht_armB_discard_predictor/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armA_use_predictor/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "E1/remote_results/runs/reacher_armB_discard_predictor/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "E1/remote_results/runs/tworoom_armA_use_predictor/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "E1/remote_results/runs/tworoom_armB_discard_predictor/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "E2/remote_results/runs/armA_use_predictor/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "E2/remote_results/runs/armB_discard_predictor/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "E2/remote_results/runs/official_ref/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/cube_arm1_intact/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/cube_arm2_other_episode/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/cube_arm3_shuffled/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/cube_arm4_zeros/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/pusht_arm1_intact/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/pusht_arm2_other_episode/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/pusht_arm3_shuffled/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/pusht_arm4_zeros/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/reacher_arm1_intact/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/reacher_arm2_other_episode/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/reacher_arm3_shuffled/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/reacher_arm4_zeros/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/tworoom_arm1_intact/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/tworoom_arm2_other_episode/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/tworoom_arm3_shuffled/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "P8/remote_results/runs/tworoom_arm4_zeros/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R2/remote_results/count_bypass_n2/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R2/remote_results/count_intact_n2_r2/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R2/remote_results/paired_bypass_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R2/remote_results/paired_intact_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R4/remote_results/R4_runs/paired_seed1_bypass_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R4/remote_results/R4_runs/paired_seed1_intact_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R4/remote_results/R4_runs/paired_seed42_bypass_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R4/remote_results/R4_runs/paired_seed42_intact_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R5/remote_results/R5_runs/paired_bypass_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R5/remote_results/R5_runs/paired_intact_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R5/remote_results/R5_runs/pilot3_bypass_n2/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R5/remote_results/R5_runs/pilot3_intact_n2/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R5/remote_results/R5_runs/pilot_intact_n2/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R6/remote_results/R6_runs/paired_seed42_bypass_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R6/remote_results/R6_runs/paired_seed42_intact_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R7/remote_results/R7_runs/paired_seed0_bypass_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R7/remote_results/R7_runs/paired_seed0_intact_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R8/partial_scp_aborted_intact/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R8/remote_results/R8_runs/paired_seed0_bypass_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R8/remote_results/R8_runs/paired_seed0_intact_n50/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R9_2/remote_results/R9_2_runs/calib/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R9_2/remote_results/R9_2_runs/noise04/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R9_2/remote_results/R9_2_runs/noise08/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R9_2/remote_results/R9_2_runs/random/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R9_2/remote_results/R9_2_runs/swap/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R9_3/remote_results/R9_3_runs/surrogate/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        },
+        {
+          "file": "R9_3/remote_results/R9_3_runs/surrogate_v2/evaluate.rc",
+          "reason": "非文本扩展名 .rc"
+        }
+      ],
+      "hits_total": 0,
+      "hits": []
+    },
+    "P4": {
+      "name": "校验",
+      "status": "PASS",
+      "fails": [],
+      "manifest_tar_sha256": "abf0ef3ca369bc90d5b25275376c262b4da5f412668582dc05f8066659a6774d",
+      "tar_sha256": "abf0ef3ca369bc90d5b25275376c262b4da5f412668582dc05f8066659a6774d",
+      "tar_checked": true,
+      "tar_field": {
+        "source": "manifest.tar.sha256",
+        "path": "REPRO_PKG.tar.gz"
+      },
+      "tar_path": "REPRO_PKG.tar.gz"
+    },
+    "P5": {
+      "name": "诚实",
+      "status": "PASS",
+      "fails": [],
+      "path": "FAILURES.md",
+      "bytes": 7977,
+      "chars": 5136,
+      "first_line": "# FAILURES.md —— 已知未通过 / 不可跑 / 未随包提供项（如实列出，未隐藏、未删除）"
+    }
+  },
+  "failures": []
+}

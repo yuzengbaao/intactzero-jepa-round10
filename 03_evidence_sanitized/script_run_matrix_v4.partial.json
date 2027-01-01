@@ -1,0 +1,590 @@
+{
+ "n_done": 53,
+ "rows": [
+  {
+   "script": "D2/raw/verify_probe.py",
+   "cmd": [
+    "D2/raw/verify_probe.py"
+   ],
+   "rc": 0,
+   "duration_s": 0.071,
+   "stdout_tail": "VERIFY_DONE elapsed=0.0\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "D3/verify_index.py",
+   "cmd": [
+    "D3/verify_index.py"
+   ],
+   "rc": 0,
+   "duration_s": 14.021,
+   "stdout_tail": "n_engines_precompiled.so.9'\"}\nBDIFF {'path': '<HOME>/.openclaw/workspace/state/silent_daemon.log.archive-20261214-230004.corrupt', 'error': \"[Errno 2] No such file or directory: '<HOME>/.openclaw/workspace/state/silent_daemon.log.archive-20261214-230004.corrupt'\"}\nBDIFF {'path': '<HOME>/.local/lib/python3.10/site-packages/nvidia/cu13/lib/libcublasLt.so.13', 'error': \"[Errno 2] No such file or directory: '<HOME>/.local/lib/python3.10/site-packages/nvidia/cu13/lib/libcublasLt.so.13'\"}\nBDIFF {'path': '<HOME>/.hermes/hermes-agent/.git/objects/pack/pack-6f25a77e649abcde922e3a6cd293e1bde8d6f6c2.pack', 'error': \"[Errno 2] No such file or directory: '<HOME>/.hermes/hermes-agent/.git/objects/pack/pack-6f25a77e649abcde922e3a6cd293e1bde8d6f6c2.pack'\"}\nBDIFF {'path': '<HOME>/work/myvu/full/MYVU.apk', 'error': \"[Errno 2] No such file or directory: '<HOME>/work/myvu/full/MYVU.apk'\"}\nBDIFF {'path': '<HOME>/work/formal-math/eth/.lake/packages/mathlib/.git/objects/pack/pack-000fb96ef0cf44b312b72e2d70f4534a8083f065.pack', 'error': \"[Errno 2] No such file or directory: '<HOME>/work/formal-math/eth/.lake/packages/mathlib/.git/objects/pack/pack-000fb96ef0cf44b312b72e2d70f4534a8083f065.pack'\"}\nBDIFF {'path': '<HOME>/Downloads/网盘还原/文档加工/2025年副高级工程师职称评审/3.项目/Ⅲ.课题项目/4.5-1河南省鹤壁市浚县地质灾害综合治理工程项目设计书-第五名2024.04未归档/备份/河南省鹤壁市浚县地质灾害综合治理工程项目勘查设计书/浚县附图/DOM_Resample1.msi', 'error': \"[Errno 2] No such file or directory: '<HOME>/Downloads/网盘还原/文档加工/2025年副高级工程师职称评审/3.项目/Ⅲ.课题项目/4.5-1河南省鹤壁市浚县地质灾害综合治理工程项目设计书-第五名2024.04未归档/备份/河南省鹤壁市浚县地质灾害综合治理工程项目勘查设计书/浚县附图/DOM_Resample1.msi'\"}\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "E1/verify.py",
+   "cmd": [
+    "E1/verify.py"
+   ],
+   "rc": 0,
+   "duration_s": 3.063,
+   "stdout_tail": "{\"n_checks\": 185, \"n_failed\": 0, \"passed\": true}\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "E2/verify.py",
+   "cmd": [
+    "E2/verify.py"
+   ],
+   "rc": 0,
+   "duration_s": 1.326,
+   "stdout_tail": "VERIFY n_checks=87 n_failed=0 all_pass=True\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "F1/verify_f1.py",
+   "cmd": [
+    "F1/verify_f1.py"
+   ],
+   "rc": 1,
+   "duration_s": 0.056,
+   "stdout_tail": "",
+   "stderr_tail": "Traceback (most recent call last):\n  File \"<HOME>/.hermes/cache/scratch/run_v4/pkg/F1/verify_f1.py\", line 264, in <module>\n    sys.exit(main())\n  File \"<HOME>/.hermes/cache/scratch/run_v4/pkg/F1/verify_f1.py\", line 87, in main\n    fs = lib_files()\n  File \"<HOME>/.hermes/cache/scratch/run_v4/pkg/F1/verify_f1.py\", line 61, in lib_files\n    for p in sorted(os.listdir(d)):\nFileNotFoundError: [Errno 2] No such file or directory: '<HOME>/work/jepa-swarm-20261217/lean/jepa-fv/JepaFv'\n",
+   "error": null
+  },
+  {
+   "script": "G2/verify.py",
+   "cmd": [
+    "G2/verify.py"
+   ],
+   "rc": 0,
+   "duration_s": 4.672,
+   "stdout_tail": "{\"n_checks\": 355, \"n_failed\": 0, \"failed\": [], \"rc\": 0}\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "M2/verify.py",
+   "cmd": [
+    "M2/verify.py"
+   ],
+   "rc": 0,
+   "duration_s": 3.807,
+   "stdout_tail": "M2_VERIFY n_checks=188 n_failed=0 all_pass=True\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "N1/verify_n1.py",
+   "cmd": [
+    "N1/verify_n1.py"
+   ],
+   "rc": 1,
+   "duration_s": 0.092,
+   "stdout_tail": "",
+   "stderr_tail": "Traceback (most recent call last):\n  File \"<HOME>/.hermes/cache/scratch/run_v4/pkg/N1/verify_n1.py\", line 297, in <module>\n    main()\n  File \"<HOME>/.hermes/cache/scratch/run_v4/pkg/N1/verify_n1.py\", line 144, in main\n    allp_raw = json.load(open(os.path.join(SCRATCH, \"arxiv_all.json\"), encoding=\"utf-8\"))\nFileNotFoundError: [Errno 2] No such file or directory: '<HOME>/.hermes/cache/scratch/arxiv_all.json'\n",
+   "error": null
+  },
+  {
+   "script": "N3/verify_n3.py",
+   "cmd": [
+    "N3/verify_n3.py"
+   ],
+   "rc": 0,
+   "duration_s": 3.731,
+   "stdout_tail": "V1 n1=788 E=56 B=220 D=38\nV2 engineering entries=25 unique=25 bad=0 (all E/B, all fulltext, meta+txt ok)\nV3 formal detailed entries=18 unique=18 bad=0 (all D, all fulltext)\nV4 d_all=38 equals_N1_D=True all_fulltext=True\nV5 quotes_checked=79 not_found=0\nV6 asset_urls_checked=28 not_in_fulltext=0\nV7 md_eng_fulltext_marks=25 md_formal_fulltext_marks=18 quotes_missing_in_md=0\nV8 env={'real-data': 2, 'real': 14, 'sim': 9} code_available=18/25 stats_in_md=True\nV9 fulltext_level_distinct_ids=63 (target >=15) = eng25 + D38\nV10 lean4_papers=2 coq_isabelle_agda=0 conclusion_layering_present=True\n\n=== N3 VERIFY PASS (rc=0) ===\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "N4/verify_asset_table.py",
+   "cmd": [
+    "N4/verify_asset_table.py"
+   ],
+   "rc": 0,
+   "duration_s": 0.09,
+   "stdout_tail": "{\n  \"rows\": 10,\n  \"checked\": 10,\n  \"ids\": [\n    \"2612.22322\",\n    \"2610.05550\",\n    \"2612.35131\",\n    \"2612.35193\",\n    \"2612.32781\",\n    \"2610.10515\",\n    \"2612.39173\",\n    \"2612.27334\",\n    \"2610.19375\",\n    \"2612.41268\"\n  ],\n  \"errors\": [],\n  \"rc\": 0\n}\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "ORG/recompute_orch_acceptance.py",
+   "cmd": [
+    "ORG/recompute_orch_acceptance.py"
+   ],
+   "rc": 1,
+   "duration_s": 0.073,
+   "stdout_tail": "FAIL artifact <HOME>/.hermes/scripts/orchestration_gate.py bytes=-1 sha256=-\nFAIL artifact <HOME>/.hermes/skills/governance/pulsed-orchestration/SKILL.md bytes=-1 sha256=-\nFAIL artifact <HOME>/.hermes/templates/HANDOFF_TEMPLATE.md bytes=-1 sha256=-\n",
+   "stderr_tail": "Traceback (most recent call last):\n  File \"<HOME>/.hermes/cache/scratch/run_v4/pkg/ORG/recompute_orch_acceptance.py\", line 42, in <module>\n    txt = open(SKILL, encoding=\"utf-8\").read()\nFileNotFoundError: [Errno 2] No such file or directory: '<HOME>/.hermes/skills/governance/pulsed-orchestration/SKILL.md'\n",
+   "error": null
+  },
+  {
+   "script": "P10/verify.py",
+   "cmd": [
+    "P10/verify.py"
+   ],
+   "rc": 0,
+   "duration_s": 555.949,
+   "stdout_tail": "{\"n_checks\": 1293, \"n_failed\": 0, \"passed\": true, \"rc\": 0, \"elapsed_s\": 547.6}\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "P11/verify.py",
+   "cmd": [
+    "P11/verify.py"
+   ],
+   "rc": 0,
+   "duration_s": 13.904,
+   "stdout_tail": "TASK pusht G2 True G3 True G4 True G5 0.0 G6 1.9073486328125e-06 0.9999999999999526 G7 True 4.999961852880652e-07 G8 True\nTASK tworoom G2 True G3 True G4 True G5 0.0 G6 7.152557373046875e-07 0.9999999999999653 G7 True 4.99974727632968e-07 G8 True\nTASK reacher G2 True G3 True G4 True G5 0.0 G6 1.1920928955078125e-06 0.9999999999999637 G7 True 4.999847411646385e-07 G8 True\nTASK cube G2 True G3 True G4 True G5 0.0 G6 1.9073486328125e-06 0.9999999999999141 G7 True 4.999828338569934e-07 G8 True\nVERIFY_ALL_PASS= True FAILURES= 0\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "P5B/verify.py",
+   "cmd": [
+    "P5B/verify.py"
+   ],
+   "rc": 0,
+   "duration_s": 33.122,
+   "stdout_tail": "VERIFY_CHECKS=4295 FAILED=0 VERIFY_RC=0\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "P5C/verify.py",
+   "cmd": [
+    "P5C/verify.py"
+   ],
+   "rc": 0,
+   "duration_s": 52.437,
+   "stdout_tail": "VERIFY_CHECKS=8630 FAILED=0 VERIFY_RC=0\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "P6/verify.py",
+   "cmd": [
+    "P6/verify.py"
+   ],
+   "rc": 0,
+   "duration_s": 2.343,
+   "stdout_tail": "VERIFY_CHECKS=764 FAILED=0 VERIFY_RC=0\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "P7/verify.py",
+   "cmd": [
+    "P7/verify.py"
+   ],
+   "rc": 0,
+   "duration_s": 792.04,
+   "stdout_tail": "93\nPASS cube_taskD_secondary_P4_target_a4_delta_consistent\nPASS cube_taskD_secondary_P5_with_goal_target_a4_linear_z_r2_match | 0.24459\nPASS cube_taskD_secondary_P5_with_goal_target_a4_linear_P_r2_match | 0.16577\nPASS cube_taskD_secondary_P5_with_goal_target_a4_linear_joint_r2_match | 0.37149\nPASS cube_taskD_secondary_P5_with_goal_target_a4_rbf_z_r2_match | 0.31918\nPASS cube_taskD_secondary_P5_with_goal_target_a4_rbf_P_r2_match | 0.09351\nPASS cube_taskD_secondary_P5_with_goal_target_a4_rbf_joint_r2_match | 0.40341\nPASS cube_taskD_secondary_P5_with_goal_target_a4_delta_consistent\nPASS cube_taskD_secondary_P5_target_plan0_linear_z_r2_match | 0.05330\nPASS cube_taskD_secondary_P5_target_plan0_linear_P_r2_match | 0.16070\nPASS cube_taskD_secondary_P5_target_plan0_linear_joint_r2_match | 0.29438\nPASS cube_taskD_secondary_P5_target_plan0_rbf_z_r2_match | 0.06051\nPASS cube_taskD_secondary_P5_target_plan0_rbf_P_r2_match | 0.05887\nPASS cube_taskD_secondary_P5_target_plan0_rbf_joint_r2_match | 0.29944\nPASS cube_taskD_secondary_P5_target_plan0_delta_consistent\nPASS cube_taskD_branch_rule | action_head_consumes_P_beyond_z d_rbf=0.359 ci_low=0.304 d_lin=0.334\nPASS taskC_status_not_run\nPASS taskC_all_branches_direction_not_trustworthy\nPASS taskC_no_remote_run_artifacts | []\nPASS gate_failed_all_tasks_consistent_with_r2 | {'tworoom': 0.1108, 'pusht': 0.1298, 'reacher': 0.2497, 'cube': 0.46}\nPASS taskA_k5_secondary_not_used_for_branch\nVERIFY_DONE n_checks=190 n_pass=190 n_fail=0 all_pass=True\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "P8/verify.py",
+   "cmd": [
+    "P8/verify.py"
+   ],
+   "rc": 0,
+   "duration_s": 2.336,
+   "stdout_tail": "VERIFY_CHECKS=630 FAILED=0 VERIFY_RC=0\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "P9/verify.py",
+   "cmd": [
+    "P9/verify.py"
+   ],
+   "rc": 0,
+   "duration_s": 296.407,
+   "stdout_tail": "{\"n_checks\": 1140, \"n_failed\": 0, \"passed\": true, \"rc\": 0, \"elapsed_s\": 291.0}\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "PAPER/recompute_paper_20261228.py",
+   "cmd": [
+    "PAPER/recompute_paper_20261228.py"
+   ],
+   "rc": 0,
+   "duration_s": 0.042,
+   "stdout_tail": "{\n  \"checked\": 181,\n  \"paper_tokens\": 31,\n  \"new_paper_exists\": true,\n  \"failed\": [],\n  \"rc\": 0\n}\nCOMPARE 181/181 src/arith ok; paper_tokens=31; fails=0\nDECISION 通过\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "PAPER/verify_paper.py",
+   "cmd": [
+    "PAPER/verify_paper.py"
+   ],
+   "rc": 1,
+   "duration_s": 0.065,
+   "stdout_tail": "und9/R9_3/REPORT.md', 'detail': './round9/R9_3/REPORT.md | round9/R9_3/REPORT.md'}, {'check': 'source_path_exists:.../round9/R9_4/REPORT.md', 'detail': './round9/R9_4/REPORT.md | round9/R9_4/REPORT.md'}, {'check': 'source_path_exists:.../round9/READINGS_ROUND9.json', 'detail': './round9/READINGS_ROUND9.json | round9/READINGS_ROUND9.json'}, {'check': 'source_path_exists:.../round9/V1/V1a_REPORT.md', 'detail': './round9/V1/V1a_REPORT.md | round9/V1/V1a_REPORT.md'}, {'check': 'source_path_exists:<HOME>/llm-wiki-vault/wiki/cognition-20261222-jepa-route-landscape-and-dead-end-criteria.md', 'detail': '<HOME>/llm-wiki-vault/wiki/cognition-20261222-jepa-route-landscape-and-dead-end-criteria.md'}, {'check': 'source_path_exists:<HOME>/llm-wiki-vault/wiki/cognition-20261222-jepa-route-vs-theorem-boundary.md', 'detail': '<HOME>/llm-wiki-vault/wiki/cognition-20261222-jepa-route-vs-theorem-boundary.md'}, {'check': 'source_path_exists:<HOME>/llm-wiki-vault/wiki/cognition-20261222-jepa-vs-transformer-positioning.md', 'detail': '<HOME>/llm-wiki-vault/wiki/cognition-20261222-jepa-vs-transformer-positioning.md'}, {'check': 'source_path_exists:<HOME>/llm-wiki-vault/wiki/cognition-20261224-jepa-not-in-loop-task-definition.md', 'detail': '<HOME>/llm-wiki-vault/wiki/cognition-20261224-jepa-not-in-loop-task-definition.md'}, {'check': 'source_path_exists:<HOME>/llm-wiki-vault/wiki/cognition-20261226-jepa-round9-tworoom-predictor-consumption.md', 'detail': '<HOME>/llm-wiki-vault/wiki/cognition-20261226-jepa-round9-tworoom-predictor-consumption.md'}]\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "PAPER/verify_paper_20261228.py",
+   "cmd": [
+    "PAPER/verify_paper_20261228.py"
+   ],
+   "rc": 1,
+   "duration_s": 0.056,
+   "stdout_tail": "und9/R9_3/REPORT.md', 'detail': './round9/R9_3/REPORT.md | round9/R9_3/REPORT.md'}, {'check': 'source_path_exists:.../round9/R9_4/REPORT.md', 'detail': './round9/R9_4/REPORT.md | round9/R9_4/REPORT.md'}, {'check': 'source_path_exists:.../round9/READINGS_ROUND9.json', 'detail': './round9/READINGS_ROUND9.json | round9/READINGS_ROUND9.json'}, {'check': 'source_path_exists:.../round9/V1/V1a_REPORT.md', 'detail': './round9/V1/V1a_REPORT.md | round9/V1/V1a_REPORT.md'}, {'check': 'source_path_exists:<HOME>/llm-wiki-vault/wiki/cognition-20261222-jepa-route-landscape-and-dead-end-criteria.md', 'detail': '<HOME>/llm-wiki-vault/wiki/cognition-20261222-jepa-route-landscape-and-dead-end-criteria.md'}, {'check': 'source_path_exists:<HOME>/llm-wiki-vault/wiki/cognition-20261222-jepa-route-vs-theorem-boundary.md', 'detail': '<HOME>/llm-wiki-vault/wiki/cognition-20261222-jepa-route-vs-theorem-boundary.md'}, {'check': 'source_path_exists:<HOME>/llm-wiki-vault/wiki/cognition-20261222-jepa-vs-transformer-positioning.md', 'detail': '<HOME>/llm-wiki-vault/wiki/cognition-20261222-jepa-vs-transformer-positioning.md'}, {'check': 'source_path_exists:<HOME>/llm-wiki-vault/wiki/cognition-20261224-jepa-not-in-loop-task-definition.md', 'detail': '<HOME>/llm-wiki-vault/wiki/cognition-20261224-jepa-not-in-loop-task-definition.md'}, {'check': 'source_path_exists:<HOME>/llm-wiki-vault/wiki/cognition-20261226-jepa-round9-tworoom-predictor-consumption.md', 'detail': '<HOME>/llm-wiki-vault/wiki/cognition-20261226-jepa-round9-tworoom-predictor-consumption.md'}]\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "PAPER_20261230/recompute_paper_new_draft_derived.py",
+   "cmd": [
+    "PAPER_20261230/recompute_paper_new_draft_derived.py"
+   ],
+   "rc": 0,
+   "duration_s": 0.053,
+   "stdout_tail": "{\n  \"checked\": 181,\n  \"paper_tokens\": 31,\n  \"new_paper_exists\": true,\n  \"failed\": [],\n  \"rc\": 0\n}\nCOMPARE 181/181 src/arith ok; paper_tokens=31; fails=0\nDECISION 通过\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "PAPER_20261230/venue_panel/verify_panel.py",
+   "cmd": [
+    "PAPER_20261230/venue_panel/verify_panel.py"
+   ],
+   "rc": 1,
+   "duration_s": 0.065,
+   "stdout_tail": "CHECKS=17 FAILS=2\nFAIL C1 GATE_CLASSIFICATION_20261230.md 题号行数==10 | got=0\nFAIL C2 SYNTHESIS 家数 == summary ok 家数（厂商去重） | syn=5 summary=5 md=6\nVENDORS_OK=['deepseek', 'minimax', 'moonshot', 'qwen', 'zhipu']\nVENDORS_MD=['GATE', 'deepseek', 'minimax', 'moonshot', 'qwen', 'zhipu']\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "PAPER_20261230/verify_merge.py",
+   "cmd": [
+    "PAPER_20261230/verify_merge.py"
+   ],
+   "rc": 0,
+   "duration_s": 0.036,
+   "stdout_tail": "PASS old_sha_unchanged | 2affa81dfd0e55c10df405429541b4b96dc70f0df1d91a4395f6c3fb83512d80\nPASS new_written | bytes=165848 lines=1007 sha256=057dd8d79cb82500620e1d7ecb8b935ebf59ca6f0f0beb9d67265e1bdd36c4a0\nH2: ## 0 摘要 / ## 1 引言与问题 / ## 2 相关工作 / ## 3 判据：J1 / J2 / J3（本轮走 J2） / ## 4 材料与方法 / ## 5 结果 / ## 6 讨论 / ## 7 局限 / ## 8 距离「JEPA 理论指导工程化应用」的差距清单 / ## 9 结论 / ## 10 声明 / ## 11 附录\nPASS h2_count_12 | 12\nPASS C8_all_10_cited_exist | cited=['3', '4.5', '5.10', '5.11', '5.12', '5.19', '7', '8', '11.1', '11.5'] bad=[]\nPASS refs_37_continuous | n=37\nPASS refs_no_local_path\nPASS refs_first_occurrence_1_37 | first=[1, 2, 3, 4, 5]...[35, 36, 37]\nPASS decl:### 10.1 Competing interests\nPASS decl:### 10.2 Funding\nPASS decl:### 10.3 Data availability\nPASS decl:### 10.4 Code availability\nPASS decl:### 10.6 AI/LLM 使用披露\nPASS data_avail_hf_repo\nPASS data_avail_rev\nPASS code_avail_reproduce_all\nPASS code_avail_limits\nPASS smoke_limit_2_steps\nPASS p04_env_block\nPASS p04_readme_block\nPASS p04_single_entry\nPASS p04_evidence_table\nPASS claim_guard:泛化成立 | affirmative_hits=0\nPASS claim_guard:复现 INTACT-Zero | affirmative_hits=0\nPASS reproduce_all_sha\n\nTOTAL_FAILS=0\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "PAPER_20261230/verify_paper_new_draft_derived.py",
+   "cmd": [
+    "PAPER_20261230/verify_paper_new_draft_derived.py"
+   ],
+   "rc": 1,
+   "duration_s": 0.058,
+   "stdout_tail": "und9/R9_3/REPORT.md', 'detail': './round9/R9_3/REPORT.md | round9/R9_3/REPORT.md'}, {'check': 'source_path_exists:.../round9/R9_4/REPORT.md', 'detail': './round9/R9_4/REPORT.md | round9/R9_4/REPORT.md'}, {'check': 'source_path_exists:.../round9/READINGS_ROUND9.json', 'detail': './round9/READINGS_ROUND9.json | round9/READINGS_ROUND9.json'}, {'check': 'source_path_exists:.../round9/V1/V1a_REPORT.md', 'detail': './round9/V1/V1a_REPORT.md | round9/V1/V1a_REPORT.md'}, {'check': 'source_path_exists:<HOME>/llm-wiki-vault/wiki/cognition-20261222-jepa-route-landscape-and-dead-end-criteria.md', 'detail': '<HOME>/llm-wiki-vault/wiki/cognition-20261222-jepa-route-landscape-and-dead-end-criteria.md'}, {'check': 'source_path_exists:<HOME>/llm-wiki-vault/wiki/cognition-20261222-jepa-route-vs-theorem-boundary.md', 'detail': '<HOME>/llm-wiki-vault/wiki/cognition-20261222-jepa-route-vs-theorem-boundary.md'}, {'check': 'source_path_exists:<HOME>/llm-wiki-vault/wiki/cognition-20261222-jepa-vs-transformer-positioning.md', 'detail': '<HOME>/llm-wiki-vault/wiki/cognition-20261222-jepa-vs-transformer-positioning.md'}, {'check': 'source_path_exists:<HOME>/llm-wiki-vault/wiki/cognition-20261224-jepa-not-in-loop-task-definition.md', 'detail': '<HOME>/llm-wiki-vault/wiki/cognition-20261224-jepa-not-in-loop-task-definition.md'}, {'check': 'source_path_exists:<HOME>/llm-wiki-vault/wiki/cognition-20261226-jepa-round9-tworoom-predictor-consumption.md', 'detail': '<HOME>/llm-wiki-vault/wiki/cognition-20261226-jepa-round9-tworoom-predictor-consumption.md'}]\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "PAPER_RULES/patches/verify_declarations.py",
+   "cmd": [
+    "PAPER_RULES/patches/verify_declarations.py"
+   ],
+   "rc": 1,
+   "duration_s": 0.221,
+   "stdout_tail": "SADL bibtex 作者串与 arxiv 作者一致\nPASS  SADL 10 位作者\nPASS  JEPA 论文 id = 2610.07540v1\nPASS  JEPA 论文题名正确（非「JEPA / 控制理论论文」）\nPASS  JEPA 论文 4 位作者 Toso/LeCun/Anderson/Bounou\nPASS  论文源件引用 arXiv:2611.21596\nPASS  论文源件引用 arXiv:2610.07540\nPASS  声明含小节 `Competing interests`\nPASS  声明含小节 `Funding`\nPASS  声明含小节 `Data availability`\nPASS  声明含小节 `Code availability`\nPASS  声明含小节 `AI/LLM 使用披露`\nPASS  声明含完整 HF revision\nPASS  声明含权重 sha（intact/four_task/seed3072）\nPASS  声明含权重 sha（intact/four_task/seed3073）\nPASS  声明含权重 sha（intact/single_task/seed3072/reacher）\nPASS  声明含权重 sha（lewm/four_task/seed3072）\nPASS  声明含权重 sha（JEPA-Training/J）\nPASS  声明含 H5 总计与 GiB\nPASS  声明含面板模型名 zai-glm-5.4\nPASS  声明含面板模型名 qwen4-max\nPASS  声明含面板模型名 deepseek-v4-flash\nPASS  声明含面板模型名 kimi-k3.1-pro\nPASS  声明写明 4 家 / 厂商\nPASS  声明写明载荷文件与 sha\nPASS  声明写明三轮原样重送\nPASS  声明含许可名 MIT\nPASS  声明含 SADL arXiv 链接\nPASS  声明含 JEPA 论文链接\nPASS  声明含 HF 链接与 revision\nPASS  声明含 GitHub commit 193a506\nPASS  声明含 NeuralPS/NeurIPS checklist 第 16 项句式\nPASS  声明如实披露 LLM 使用（禁语检查：无「未使用 AI」）\nPASS  声明写明人类裁决（采纳/不采纳）\nPASS  声明写明 reproduce_all.sh 尚未落盘/未提供\nPASS  声明写明匿名包 tar sha 未提供\nPASS  声明写明绝对路径与 GPU 限制\nPASS  声明写明 sidecar 数 = 88\nPASS  声明提及各卡 verify*.py（不写会漂移的总数）\nPASS  论文脚本 sha 一致且已写入声明: verify_paper_20261228.py\nPASS  论文脚本 sha 一致且已写入声明: recompute_paper_20261228.py\nPASS  实算 sidecar(*.txt.json) 数 = 88\nPASS  PAPER/ 下 verify/recompute 脚本实存（声明所列存在）\nFAIL  reproduce_all.sh 确实不存在（声明写「未落盘」属实）  | True\nPASS  round9 匿名包 tar 确实不存在（声明写「未提供」属实）\nPASS  论文主稿 sha256 未变（本卡不改主稿）\n\nSUMMARY checks=98 failed=1 rc=1\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "PAPER_RULES/patches/verify_p0_2.py",
+   "cmd": [
+    "PAPER_RULES/patches/verify_p0_2.py"
+   ],
+   "rc": 0,
+   "duration_s": 0.171,
+   "stdout_tail": "ct（arXiv 摘要（p0_2_meta_snapshot.json））\n  - C5 [15] 命中 arxiv_abstract（arXiv 摘要（p0_2_meta_snapshot.json））\n  - C5 [16] 命中 arxiv_abstract（arXiv 摘要（p0_2_meta_snapshot.json））\n  - C5 [17] 命中 arxiv_abstract（arXiv 摘要（p0_2_meta_snapshot.json））\n  - C5 [18] 命中 arxiv_abstract（arXiv 摘要（p0_2_meta_snapshot.json））\n  - C5 [19] 命中 arxiv_abstract（arXiv 摘要（p0_2_meta_snapshot.json））\n  - C5 [20] 命中 arxiv_abstract（arXiv 摘要（p0_2_meta_snapshot.json））\n  - C5 [21] 命中 arxiv_abstract（arXiv 摘要（p0_2_meta_snapshot.json））\n  - C5 [22] 命中 arxiv_abstract（arXiv 摘要（p0_2_meta_snapshot.json））\n  - C5 [23] 命中 fulltext（N3/fulltext/2612.41268.txt 行 71）\n  - C5 [24] 命中 fulltext（N3/fulltext/2612.26987.txt 行 27）\n  - C5 [25] 命中 fulltext（N3/fulltext/2610.39302.txt 行 38）\n  - C5 [26] 命中 fulltext（N3/fulltext/2611.16182.txt 行 160）\n  - C5 [27] 命中 fulltext（N3/fulltext/2609.31161.txt 行 35）\n  - C5 [28] 命中 arxiv_abstract（arXiv 摘要（p0_2_meta_snapshot.json））\n  - C5 [29] 命中 fulltext（N3/fulltext/2610.18570.txt 行 30）\n  - C5 [30] 命中 fulltext（N3/fulltext/2611.29609.txt 行 48）\n  - C5 [31] 命中 arxiv_abstract（arXiv 摘要（p0_2_meta_snapshot.json））\n  - C5 [32] 命中 arxiv_abstract（arXiv 摘要（p0_2_meta_snapshot.json））\n  - C5 [33] 命中 arxiv_abstract（arXiv 摘要（p0_2_meta_snapshot.json））\n  - C5 [34] 命中 abstract_pubmed（PubMed 摘要）\n  - C5 [35] 命中 abstract_openalex（OpenAlex 摘要）\n  - C5 [36] 命中 abstract_openalex（OpenAlex 摘要）\n  - C5 [37] 命中 arxiv_abstract（arXiv 摘要（p0_2_meta_snapshot.json））\n  - C5 摘句 37/37 逐字命中；未核实 0 条\n  - C7 声明未核实=0 与实算一致\n  - C8 §2 交叉引用 10 个节号全部存在（改后节号表）\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "PAPER_RULES/patches/verify_p0_4.py",
+   "cmd": [
+    "PAPER_RULES/patches/verify_p0_4.py"
+   ],
+   "rc": 1,
+   "duration_s": 0.074,
+   "stdout_tail": "FAIL P10 Task D 15/16 probe_cannot_resolve | n=0/0\nFAIL artifact exists: patch P0-4_repro.md | PAPER_RULES/patches/P0-4_repro.md\nFAIL artifact exists: round9_code.tar.gz | round9_code.tar.gz\nFAIL artifact exists: round9_code.sha256 | round9_code.sha256\nFAIL README referenced source paths exist | missing=['E3/bundle_inventory.json', 'P5B/P5C/P7/P8/P11', 'P6/P9/P10/E1/G2/E2/M2', 'P9/P10', 'R1_recompute/recompute.json', 'R2/R4/R5/R6/R7/R8', 'R9_2/3/4', 'V1/V1']\n\nP0_4_VERIFY_CHECKS=50 FAILED=5\nP0_4_VERIFY_RC=1\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "PAPER_RULES/verify_corpus_structure.py",
+   "cmd": [
+    "PAPER_RULES/verify_corpus_structure.py"
+   ],
+   "rc": 0,
+   "duration_s": 2.606,
+   "stdout_tail": "PASS 样本数=70 且 txt/meta 一一对应 :: (70, 70)\nPASS facts 覆盖全部 70 篇且无重复\nPASS analyze_structure.py 可重跑 (rc=0)\nPASS 重跑结果与 structure_facts.json 完全一致\nPASS 粗复算: 有 Abstract 行的篇数 == facts 有摘要的篇数 :: (68, 68)\nPASS 粗复算: 有 Appendix 行篇数 >= facts 有附录篇数 :: (52, 48)\nPASS 编号体计数: ar/ro/none = 56/11/2 且 MD 含该串\nPASS MD 含 70 行逐篇表 A 与 70 行逐篇表 B :: 140\nPASS MD 的相关工作篇数 = 54\nPASS MD 的局限单列数 = 6\nPASS MD 的假设/预注册单列 = 0\nPASS MD 节数中位 = 6\nPASS 覆盖率 70/788 = 8.9%\nPASS 抽查 2609.05834 骨架首节含有 Introduction、末节标题出现在原文 :: Conclusion\nPASS 抽查 2609.23881 骨架首节含有 Introduction、末节标题出现在原文 :: Conclusion\nPASS 抽查 2610.06250 骨架首节含有 Introduction、末节标题出现在原文 :: Methods\n\n16 checks, 0 failed\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "PAPER_RULES/verify_rules.py",
+   "cmd": [
+    "PAPER_RULES/verify_rules.py"
+   ],
+   "rc": 0,
+   "duration_s": 64.389,
+   "stdout_tail": "r.cc/Conferences/2026/AuthorGuide\": \"200\",\n    \"https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005619\": \"200\",\n    \"https://neurips.cc/Conferences/2026/MainTrackHandbook\": \"200\",\n    \"https://neurips.cc/public/EthicsGuidelines\": \"200\",\n    \"https://neurips.cc/public/guides/PaperChecklist\": \"200\",\n    \"https://pmc.ncbi.nlm.nih.gov/articles/PMC11092361/\": \"200\",\n    \"https://pmc.ncbi.nlm.nih.gov/articles/PMC442179/\": \"200\",\n    \"https://pmc.ncbi.nlm.nih.gov/articles/PMC8005924/\": \"200\",\n    \"https://www.amstat.org/asa/files/pdfs/p-valuestatement.pdf\": \"200\",\n    \"https://www.go-fair.org/fair-principles/\": \"200\",\n    \"https://www.icmje.org/icmje-recommendations.pdf\": \"200\",\n    \"https://www.icmje.org/recommendations/browse/manuscript-preparation/preparing-for-submission.html\": \"200\",\n    \"https://www.icmje.org/recommendations/browse/publishing-and-editorial-issues/overlapping-publications.html\": \"200\",\n    \"https://www.icmje.org/recommendations/browse/roles-and-responsibilities/author-responsibilities--conflicts-of-interest.html\": \"200\",\n    \"https://www.icmje.org/recommendations/browse/roles-and-responsibilities/protection-of-research-participants.html\": \"200\",\n    \"https://www.nature.com/nature/for-authors/final-submission\": \"200\",\n    \"https://www.nature.com/nature/for-authors/formatting-guide\": \"200\",\n    \"https://www.nature.com/nature/for-authors/initial-submission\": \"200\",\n    \"https://www.w3.org/TR/WCAG22/\": \"200\"\n  },\n  \"unverified_entries\": 6\n}\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "R1/recompute.py",
+   "cmd": [
+    "R1/recompute.py"
+   ],
+   "rc": 0,
+   "duration_s": 0.054,
+   "stdout_tail": "denominator\": 300,\n      \"percent\": 43.666666666666664\n    },\n    \"success_radius\": {\n      \"official_radius\": 16.0,\n      \"comparison\": \"strict <\",\n      \"reverse_engineered_max_success_distance\": 15.981467596257747,\n      \"min_failure_distance\": 16.536736220124546,\n      \"max_success_strictly_below_min_failure\": true,\n      \"b_success_predicate_matches\": 300,\n      \"a_success_predicate_matches\": 300,\n      \"proxy_radius_leq_matches\": 300\n    },\n    \"wrong_goal_attainment\": {\n      \"count\": 158,\n      \"denominator\": 300,\n      \"percent\": 52.666666666666664,\n      \"definition\": \"B final proprio to B injected planner goal, distance < 16.0\"\n    },\n    \"orig_goal_attainment_under_swap\": {\n      \"count\": 131,\n      \"denominator\": 300,\n      \"percent\": 43.666666666666664,\n      \"definition\": \"B final proprio to the episode original goal, distance < 16.0\"\n    },\n    \"replay_floor\": {\n      \"count\": 23,\n      \"denominator\": 300,\n      \"percent\": 7.666666666666667,\n      \"definition\": \"A final proprio to the paired row's injected B planner goal, distance < 16.0\"\n    },\n    \"quadrants\": {\n      \"inj_only\": 147,\n      \"orig_only\": 120,\n      \"both\": 11,\n      \"neither\": 22\n    },\n    \"mcnemar_swap_vs_replay_floor\": {\n      \"b_swap_only\": 135,\n      \"c_replay_only\": 0,\n      \"both\": 23,\n      \"neither\": 142,\n      \"discordant\": 135,\n      \"p_two_sided_exact\": 4.591774807899561e-41,\n      \"method\": \"2 * lower exact binomial tail, capped at 1; conditional on discordant pairs\"\n    }\n  }\n}\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "R2/verify.py",
+   "cmd": [
+    "R2/verify.py"
+   ],
+   "rc": 0,
+   "duration_s": 0.064,
+   "stdout_tail": "es\": 162974,\n        \"sha256\": \"abde277368923edbbe1c9f040ee40119d1cddff1e0cc78755569e66e05eb9c1e\"\n      },\n      \"<HOME>/.hermes/cache/scratch/run_v4/pkg/R2/remote_results/paired_bypass_n50/result.json\": {\n        \"bytes\": 551,\n        \"sha256\": \"5f3d0713c3c74948b63517c7298e55d03e0da67f4b1253f4238d2c2dd2e392b7\"\n      },\n      \"<HOME>/.hermes/cache/scratch/run_v4/pkg/R2/remote_results/paired_bypass_n50/evaluate.rc\": {\n        \"bytes\": 3,\n        \"sha256\": \"13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354\"\n      },\n      \"<HOME>/.hermes/cache/scratch/run_v4/pkg/R2/remote_results/paired_bypass_n50/evaluate.log\": {\n        \"bytes\": 230,\n        \"sha256\": \"068e742c67f8119a30840232890eade4f698225c647a632603e1e361dc0f2838\"\n      },\n      \"<HOME>/.hermes/cache/scratch/run_v4/pkg/R2/remote_results/paired_bypass_n50/result_seed0/evaluation.txt.json\": {\n        \"bytes\": 84803,\n        \"sha256\": \"ce53a6a68c8018e5fcdf83f8733ede3c120313c47fcc189204912bc1d7a0f954\"\n      },\n      \"<HOME>/.hermes/cache/scratch/run_v4/pkg/R2/remote_results/paired_bypass_n50/result_seed0/evaluation.log\": {\n        \"bytes\": 9311,\n        \"sha256\": \"734c66d7961f849e562fb8aac7343570e9cbb977f953f0236cf9bd7e238d207e\"\n      },\n      \"<HOME>/.hermes/cache/scratch/run_v4/pkg/R2/remote_results/paired_bypass_n50/result_seed0/spec.json\": {\n        \"bytes\": 380,\n        \"sha256\": \"08910851cc9b0f5de86ea7d535c29e52320871f3e41bf05ad4381a5a360e31d8\"\n      }\n    }\n  }\n}\nVERIFY_RC=0\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "R3/verify.py",
+   "cmd": [
+    "R3/verify.py"
+   ],
+   "rc": 0,
+   "duration_s": 0.047,
+   "stdout_tail": "{\n  \"rc\": 0,\n  \"verdict\": \"R3_UNVERIFIED_ASSET_BLOCKED\",\n  \"ablation_performed\": false,\n  \"reason\": \"未验证：三个候选的官方 checkpoint/数据均缺失；Pusht 数据集 46.3 GB，HF 镜像出现 egress-limits 且实测 234034 B/s、直连 0 B/s；按配额限流纪律停止，未启动 n=2 或 n=50 评测\"\n}\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "R4/verify.py",
+   "cmd": [
+    "R4/verify.py"
+   ],
+   "rc": 0,
+   "duration_s": 0.091,
+   "stdout_tail": "iv_primitive_step_all\": 5,\n      \"j2_supported\": true\n    },\n    {\n      \"eval_seed\": 1,\n      \"n\": 50,\n      \"intact_success\": 50,\n      \"bypass_success\": 36,\n      \"mcnemar\": {\n        \"b\": 14,\n        \"c\": 0,\n        \"p\": 0.0001220703125,\n        \"p_exact\": \"1/8192\"\n      },\n      \"real_predictor_calls_total\": {\n        \"intact\": 10,\n        \"bypass\": 0\n      },\n      \"per_solve_real_predictor_calls\": {\n        \"intact\": [\n          5,\n          5\n        ],\n        \"bypass\": [\n          0,\n          0\n        ]\n      },\n      \"paired_action_blocks\": 52,\n      \"action_block_l2_mean\": 3.157537281022502,\n      \"action_block_l2_median\": 3.0809386808741994,\n      \"first_div_step_all\": 1,\n      \"first_div_primitive_step_all\": 5,\n      \"j2_supported\": true\n    },\n    {\n      \"eval_seed\": 42,\n      \"n\": 50,\n      \"intact_success\": 50,\n      \"bypass_success\": 34,\n      \"mcnemar\": {\n        \"b\": 16,\n        \"c\": 0,\n        \"p\": 3.0517578125e-05,\n        \"p_exact\": \"1/32768\"\n      },\n      \"real_predictor_calls_total\": {\n        \"intact\": 10,\n        \"bypass\": 0\n      },\n      \"per_solve_real_predictor_calls\": {\n        \"intact\": [\n          5,\n          5\n        ],\n        \"bypass\": [\n          0,\n          0\n        ]\n      },\n      \"paired_action_blocks\": 53,\n      \"action_block_l2_mean\": 3.048503019366794,\n      \"action_block_l2_median\": 2.865863439534482,\n      \"first_div_step_all\": 1,\n      \"first_div_primitive_step_all\": 5,\n      \"j2_supported\": true\n    }\n  ]\n}\nVERIFY_RC=0\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "R5/verify.py",
+   "cmd": [
+    "R5/verify.py"
+   ],
+   "rc": 0,
+   "duration_s": 0.184,
+   "stdout_tail": "VALID_J2_SUPPORTED_ON_PUSHT\",\n  \"n\": 50,\n  \"intact_success\": 43,\n  \"bypass_success\": 1,\n  \"mcnemar\": {\n    \"b\": 42,\n    \"c\": 0,\n    \"p\": 4.547473508864641e-13,\n    \"p_exact\": \"1/2199023255552\"\n  },\n  \"real_predictor_calls_total\": {\n    \"intact\": 10,\n    \"bypass\": 0\n  },\n  \"per_solve_real\": {\n    \"intact\": [\n      5,\n      5\n    ],\n    \"bypass\": [\n      0,\n      0\n    ]\n  },\n  \"official_forward_calls_diagnostic_only\": {\n    \"intact\": 10.0,\n    \"bypass\": 10.0\n  },\n  \"paired_action_blocks\": 65,\n  \"action_block_l2_mean\": 5.5767541544455685,\n  \"action_block_l2_median\": 5.048445386213259,\n  \"first_div_step_all\": 1,\n  \"first_div_step_counts\": {\n    \"1\": 50\n  },\n  \"criterion_audit\": {\n    \"intact\": {\n      \"raw_rows\": 2500,\n      \"active_rows\": 1287,\n      \"active_flag_mismatch_count\": 0,\n      \"criterion_recompute_mismatch_count\": 0,\n      \"episode_aggregation_mismatch_count\": 0,\n      \"max_abs_pos_diff_recompute_error\": 4.0365487564031355e-05,\n      \"max_abs_angle_diff_recompute_error\": 4.1326413935394157e-07,\n      \"status_success_count_serialization_warning\": false\n    },\n    \"bypass\": {\n      \"raw_rows\": 2500,\n      \"active_rows\": 2478,\n      \"active_flag_mismatch_count\": 0,\n      \"criterion_recompute_mismatch_count\": 0,\n      \"episode_aggregation_mismatch_count\": 0,\n      \"max_abs_pos_diff_recompute_error\": 4.0365487564031355e-05,\n      \"max_abs_angle_diff_recompute_error\": 4.1326413935394157e-07,\n      \"status_success_count_serialization_warning\": true\n    }\n  }\n}\nVERIFY_RC=0\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "R6/verify.py",
+   "cmd": [
+    "R6/verify.py"
+   ],
+   "rc": 1,
+   "duration_s": 0.173,
+   "stdout_tail": "",
+   "stderr_tail": "Traceback (most recent call last):\n  File \"<HOME>/.hermes/cache/scratch/run_v4/pkg/R6/verify.py\", line 496, in <module>\n    main()\n  File \"<HOME>/.hermes/cache/scratch/run_v4/pkg/R6/verify.py\", line 370, in main\n    assert r5_summary[\"action_metric\"][\"l2_mean\"] == 5.576754154445569\nAssertionError\n",
+   "error": null
+  },
+  {
+   "script": "R7/verify.py",
+   "cmd": [
+    "R7/verify.py"
+   ],
+   "rc": 0,
+   "duration_s": 0.119,
+   "stdout_tail": "{\n  \"rc\": 0,\n  \"verdict\": \"R7_PAIRED_ABLATION_VALID_REACHER_EVAL_SEED0\",\n  \"task\": \"reacher\",\n  \"eval_seed\": 0,\n  \"n\": 50,\n  \"intact_success\": 43,\n  \"bypass_success\": 27,\n  \"mcnemar\": {\n    \"b\": 19,\n    \"c\": 3,\n    \"p\": 0.0008554458618164062,\n    \"p_exact\": \"897/1048576\"\n  },\n  \"real_predictor_calls_total\": {\n    \"intact\": 10,\n    \"bypass\": 0\n  },\n  \"per_solve_real\": {\n    \"intact\": [\n      5,\n      5\n    ],\n    \"bypass\": [\n      0,\n      0\n    ]\n  },\n  \"official_forward_calls_diagnostic_only\": {\n    \"intact\": 10.0,\n    \"bypass\": 10.0\n  },\n  \"paired_action_blocks\": 68,\n  \"action_block_shape\": [\n    5,\n    10\n  ],\n  \"action_block_l2_mean\": 2.5202795065527197,\n  \"action_block_l2_median\": 2.3957148366574508,\n  \"first_div_step_all\": 1,\n  \"first_div_step_counts\": {\n    \"1\": 50\n  },\n  \"criterion_audit\": {\n    \"intact\": {\n      \"raw_rows\": 2500,\n      \"active_rows\": 1038,\n      \"active_flag_mismatch_count\": 0,\n      \"criterion_recompute_mismatch_count\": 0,\n      \"episode_aggregation_mismatch_count\": 0,\n      \"max_abs_max_diff_recompute_error\": 0.0,\n      \"qpos_threshold\": 0.05\n    },\n    \"bypass\": {\n      \"raw_rows\": 2500,\n      \"active_rows\": 1641,\n      \"active_flag_mismatch_count\": 0,\n      \"criterion_recompute_mismatch_count\": 0,\n      \"episode_aggregation_mismatch_count\": 0,\n      \"max_abs_max_diff_recompute_error\": 0.0,\n      \"qpos_threshold\": 0.05\n    }\n  }\n}\nVERIFY_RC=0\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "R8/verify.py",
+   "cmd": [
+    "R8/verify.py"
+   ],
+   "rc": 0,
+   "duration_s": 0.137,
+   "stdout_tail": "BE_EVAL_SEED0\",\n  \"task\": \"cube\",\n  \"eval_seed\": 0,\n  \"n\": 50,\n  \"intact_success\": 50,\n  \"bypass_success\": 33,\n  \"mcnemar\": {\n    \"b\": 17,\n    \"c\": 0,\n    \"p\": 1.52587890625e-05,\n    \"p_exact\": \"1/65536\"\n  },\n  \"real_predictor_calls_total\": {\n    \"intact\": 10,\n    \"bypass\": 0\n  },\n  \"per_solve_real\": {\n    \"intact\": [\n      5,\n      5\n    ],\n    \"bypass\": [\n      0,\n      0\n    ]\n  },\n  \"official_forward_calls_diagnostic_only\": {\n    \"intact\": 10.0,\n    \"bypass\": 10.0\n  },\n  \"paired_action_blocks\": 51,\n  \"action_block_shape\": [\n    5,\n    25\n  ],\n  \"action_block_l2_mean\": 10.242072212777698,\n  \"action_block_l2_median\": 10.43486238081667,\n  \"first_div_step_all\": 1,\n  \"first_div_step_counts\": {\n    \"1\": 50\n  },\n  \"criterion_audit\": {\n    \"intact\": {\n      \"raw_rows\": 1400,\n      \"active_rows\": 506,\n      \"active_flag_mismatch_count\": 0,\n      \"criterion_recompute_mismatch_count\": 0,\n      \"episode_aggregation_mismatch_count\": 0,\n      \"max_abs_distance_recompute_error\": 0.0,\n      \"distance_threshold\": 0.04,\n      \"comparator\": \"<= (inclusive, Euclidean norm on 3D block position)\"\n    },\n    \"bypass\": {\n      \"raw_rows\": 2500,\n      \"active_rows\": 1126,\n      \"active_flag_mismatch_count\": 0,\n      \"criterion_recompute_mismatch_count\": 0,\n      \"episode_aggregation_mismatch_count\": 0,\n      \"max_abs_distance_recompute_error\": 5.551115123125783e-17,\n      \"distance_threshold\": 0.04,\n      \"comparator\": \"<= (inclusive, Euclidean norm on 3D block position)\"\n    }\n  }\n}\nVERIFY_RC=0\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "R9_2/verify.py",
+   "cmd": [
+    "R9_2/verify.py"
+   ],
+   "rc": 0,
+   "duration_s": 0.688,
+   "stdout_tail": "VERIFY_CHECKS=140 FAILED=0\ncalib: success=21/50 cons=21 vs_intact b/c/p=2/24/1.0490417e-05 vs_bypass b/c/p=5/11/0.21011353\nnoise04: success=45/50 cons=45 vs_intact b/c/p=4/2/0.6875 vs_bypass b/c/p=20/2/0.00012111664\nnoise08: success=33/50 cons=33 vs_intact b/c/p=3/13/0.021270752 vs_bypass b/c/p=10/4/0.17956543\nswap: success=20/50 cons=0 vs_intact b/c/p=0/23/2.3841858e-07 vs_bypass b/c/p=6/13/0.16706848\nrandom: success=6/50 cons=6 vs_intact b/c/p=2/39/7.8398443e-10 vs_bypass b/c/p=1/22/5.7220459e-06\nVERIFY_RC=0\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "R9_3/verify.py",
+   "cmd": [
+    "R9_3/verify.py"
+   ],
+   "rc": 0,
+   "duration_s": 0.438,
+   "stdout_tail": "VERIFY_CHECKS=87 FAILED=0\nv2: 25 /50 vs_intact {'b': 2, 'c': 20, 'b_plus_c': 22, 'p_two_sided_exact': 0.00012111663818359375, 'a': 23, 'd': 5} vs_bypass {'b': 7, 'c': 9, 'b_plus_c': 16, 'p_two_sided_exact': 0.803619384765625, 'a': 18, 'd': 16}\nv2 TOST intact: {'d': -0.36, 'se': 0.07879086241436883, 'p_lower': 0.9998100822355024, 'p_upper': 1.1725156560134953e-08, 'ci90': [-0.489599435812909, -0.23040056418709098], 'pass_equivalence': False}\nv2 TOST bypass: {'d': -0.04, 'se': 0.07979974937304002, 'p_lower': 0.30809593850492123, 'p_upper': 0.0663210561945579, 'ci90': [-0.17125890718606335, 0.09125890718606333], 'pass_equivalence': False}\nv1 sensitivity: 27 /50\nBRANCH 3_indistinguishable_from_bypass\nVERIFY_RC=0\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "R9_4/verify.py",
+   "cmd": [
+    "R9_4/verify.py"
+   ],
+   "rc": 0,
+   "duration_s": 0.554,
+   "stdout_tail": "VERIFY_CHECKS=34 FAILED=0\nBRANCH {\"tworoom\": {\"recomputed\": \"state_dependent_strong\", \"stored\": \"state_dependent_strong\"}, \"reacher\": {\"recomputed\": \"state_dependent_strong\", \"stored\": \"state_dependent_strong\"}, \"cube\": {\"recomputed\": \"state_dependent_strong\", \"stored\": \"state_dependent_strong\"}}\nVERIFY_RC=0\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "R9_5/verify.py",
+   "cmd": [
+    "R9_5/verify.py"
+   ],
+   "rc": 0,
+   "duration_s": 0.275,
+   "stdout_tail": "VERIFY_CHECKS=4 FAILED=0\n  C0_input_freeze                        PASS\n  C1_anchor_goal_alone                   PASS\n  C3_reproduction                        PASS\n  C5_causal_manipulation_crosscheck      PASS\n  [tworoom] C1 med=0.939253 anchor=0.939253 | C3 pG|C=0.434455 (0.434455) pC|G=0.715486 (0.715486)\n  [reacher] C1 med=0.983712 anchor=0.983712 | C3 pG|C=0.690545 (0.690545) pC|G=0.670081 (0.670081)\n  [cube] C1 med=0.356437 anchor=0.356437 | C3 pG|C=0.322843 (0.322843) pC|G=0.556775 (0.556775)\nVERIFY_RC=0\nwrote <HOME>/.hermes/cache/scratch/run_v4/pkg/R9_5/verification.json\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "S1/verify_s1_numbers.py",
+   "cmd": [
+    "S1/verify_s1_numbers.py"
+   ],
+   "rc": 1,
+   "duration_s": 0.033,
+   "stdout_tail": "",
+   "stderr_tail": "Traceback (most recent call last):\n  File \"<HOME>/.hermes/cache/scratch/run_v4/pkg/S1/verify_s1_numbers.py\", line 19, in <module>\n    node = io.open(NODE, encoding=\"utf-8\").read().replace(\"−\", \"-\")\nFileNotFoundError: [Errno 2] No such file or directory: '<HOME>/llm-wiki-vault/wiki/cognition-20261226-jepa-round9-tworoom-predictor-consumption.md'\n",
+   "error": null
+  },
+  {
+   "script": "S1_SEEDS/verify_pool.py",
+   "cmd": [
+    "S1_SEEDS/verify_pool.py"
+   ],
+   "rc": 0,
+   "duration_s": 1.78,
+   "stdout_tail": "checks=1837 failed=0\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "T3/T3D/recompute/recompute_independent.py",
+   "cmd": [
+    "T3/T3D/recompute/recompute_independent.py",
+    "T3/T3D/evidence/T3D_EVIDENCE.json",
+    "T3/T3D/recompute/recompute_out_v2.json"
+   ],
+   "rc": 0,
+   "duration_s": 3.256,
+   "stdout_tail": "RECOMPUTE noise_band=0\nTYPE one_step n=2560 mean|Δ|=57.0649548 CI=[54.5332255, 59.6948316] signed=-0.649350405 CI=[-4.20104926,2.70038744] frac>noise=1.0000 elite_overlap=17.70 elite_changed=20 tau=0.4694 perm_rate=1.000\nTYPE full_resample n=2560 mean|Δ|=112.850336 CI=[108.895258, 116.928814] signed=1.47605958 CI=[-4.49968434,7.29267257] frac>noise=1.0000 elite_overlap=6.05 elite_changed=20 tau=-0.0137 perm_rate=1.000\nEFFECT action_var_frac=0.280240 between_frac=0.719760 cand_range=414.768104 ep_range=641.508113 ratio=0.646552\nDECISION 通过\nCOMPARE 39/39 match\nOUT T3/T3D/recompute/recompute_out_v2.json\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "U1/recompute_u1.py",
+   "cmd": [
+    "U1/recompute_u1.py"
+   ],
+   "rc": 1,
+   "duration_s": 2.248,
+   "stdout_tail": "",
+   "stderr_tail": "Traceback (most recent call last):\n  File \"<HOME>/.hermes/cache/scratch/run_v4/pkg/U1/recompute_u1.py\", line 20, in <module>\n    import hdf5plugin  # noqa: F401  (registers H5 compression filters)\nModuleNotFoundError: No module named 'hdf5plugin'\n",
+   "error": null
+  },
+  {
+   "script": "V1/verify.py",
+   "cmd": [
+    "V1/verify.py"
+   ],
+   "rc": 0,
+   "duration_s": 6.398,
+   "stdout_tail": "臂 :: 6/50 p_i=7.84e-10 p_b=5.72e-06\nPASS 数字源比对: R9-3 替代臂（成功率/留出R²/p/TOST/分支） :: 25/50 R²=0.3979 branch=3_indistinguishable_from_bypass tost=False\nPASS 数字源比对: R9-4 tworoom 输入操纵 cos/动作 :: cross=0.0233 goal_cos=1.0000 goal_act=1.1123\nPASS 数字源比对: R9-4 reacher 输入操纵 cos/动作 :: cross=-0.0084 goal_cos=1.0000 goal_act=0.8718\nPASS 数字源比对: R9-4 cube 输入操纵 cos/动作 :: cross=-0.0612 goal_cos=1.0000 goal_act=1.2681\nPASS 数字源比对: R9-1 tworoom 目标嵌入 R² :: median=0.9393 agg=0.5920\nPASS 数字源比对: R9-1 reacher 目标嵌入 R² :: median=0.9837 agg=0.7935\nPASS 数字源比对: R9-1 cube 目标嵌入 R² :: median=0.3564 agg=0.4269\nPASS cube 另选局: 两局均 step0 未满足判据 :: step0_satisfied=[0, 1, 4, 8, 9, 10, 13, 14, 16, 19, 20, 33, 34, 35, 39, 41, 42, 44, 45]\nPASS cube 另选局: 为 eval env 3/7（episode 165/409） :: {'episodes': [165, 409], 'start_steps': [47, 127], 'success_intact': [True, True], 'success_bypass': [False, False], 'step0_criterion_success_intact': [False, False], 'step0_criterion_success_bypass': [False, False], 'match_baseline': [True, True, True, True]}\nPASS cube 另选局: 重跑读数与 R8 冻结评测同 episode 一致 :: [True, True, True, True]\nPASS cube 另选局: step0 criterion 均为 false :: i=[False, False] b=[False, False]\nPASS cube 另选局: 视频含 2 个另选局并排片段且字幕注明 :: ['Cube 另选局 1 · eval 序号 3（episode 165）', 'Cube 另选局 2 · eval 序号 7（episode 409）']\nPASS 字幕/画面数字与重算值一致（逐串存在） :: missing=[]\nPASS 画面: 并排片段可见运动（除 cube 固定局 1 帧外均有帧间变化） :: pair_slides=10 static_non_cube=[]\nPASS 声称边界: 字幕含\"不宣称复现 INTACT-Zero\"\nPASS 声称边界: 未宣称解决 JEPA\nPASS 声称边界: 结论上限句在片内\nVERIFY_CHECKS=47 FAILED=0 rc=0\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "V2/verify.py",
+   "cmd": [
+    "V2/verify.py"
+   ],
+   "rc": 0,
+   "duration_s": 4.786,
+   "stdout_tail": "yer has control #epTabs\nPASS player has control #eventList\nPASS player embedded DATA parses\nPASS embedded DATA equals data.json\nPASS player selftest: no FAIL/EXC\nPASS player selftest: >=15 checks\nPASS video has 1 video stream\nPASS video has audio stream\nPASS video 1280x720\nPASS video 30fps\nPASS video duration in [45,180]s\nPASS video nb_frames == round(dur*30) (within 2)\nPASS manifest frames == ffprobe frames\nPASS manifest has 4 task segments\nPASS subtitle[tworoom] has probe heldout err\nPASS subtitle[tworoom] has single ckpt/seed\nPASS subtitle[tworoom] has not-claim-prediction\nPASS subtitle[pusht] has probe heldout err\nPASS subtitle[pusht] has single ckpt/seed\nPASS subtitle[pusht] has not-claim-prediction\nPASS subtitle[reacher] has probe heldout err\nPASS subtitle[reacher] has single ckpt/seed\nPASS subtitle[reacher] has not-claim-prediction\nPASS subtitle[cube_alt] has probe heldout err\nPASS subtitle[cube_alt] has single ckpt/seed\nPASS subtitle[cube_alt] has not-claim-prediction\nPASS outro subtitle has boundary\nPASS manifest probe values equal data.json\nPASS video frame extract ok\nPASS extracted frame non-blank\nPASS audio non-silent (max_volume > -30dB)\nPASS data boundary mentions single checkpoint/seed\nPASS data boundary mentions not-claim-prediction\nPASS REPORT mentions probe numbers\nPASS REPORT mentions verify rc\nPASS no credential-like strings in player.html\nPASS no credential-like strings in data.json\nPASS no credential-like strings in REPORT.md\n\nVERIFY_CHECKS=241 FAILED=0\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "VIZ/verify.py",
+   "cmd": [
+    "VIZ/verify.py"
+   ],
+   "rc": 1,
+   "duration_s": 0.053,
+   "stdout_tail": "e existing path: prereg\nFAIL absolute existing path: r1_report\nFAIL absolute existing path: r1_recompute\nFAIL absolute existing path: a2_result\nFAIL absolute existing path: a2_audit\nFAIL absolute existing path: pc1_report\nFAIL absolute existing path: h3_verification\nFAIL absolute existing path: panel\nFAIL absolute existing path: kanban\nFAIL absolute existing path: deviations\nFAIL absolute existing path: handoff\nFAIL absolute existing path: r2_report\nFAIL absolute existing path: r2_verification\nFAIL absolute existing path: r4_report\nFAIL absolute existing path: r4_verification\nFAIL absolute existing path: r5_report\nFAIL absolute existing path: r5_verification\nFAIL absolute existing path: r6_report\nFAIL absolute existing path: r6_verification\nFAIL absolute existing path: r6_paired\nFAIL absolute existing path: r7_report\nFAIL absolute existing path: r7_verification\nFAIL absolute existing path: r7_paired\nFAIL absolute existing path: r8_report\nFAIL absolute existing path: r8_verification\nFAIL absolute existing path: r8_paired\nFAIL absolute existing path: readings\nFAIL absolute existing path: assets\nFAIL absolute existing path: z3_report\nFAIL absolute existing path: z3_verify\nFAIL absolute existing path: z4_report\nFAIL absolute existing path: z4_selfcheck\nFAIL absolute existing path: z1_evidence\nFAIL absolute existing path: z1_recall\nFAIL absolute existing path: z2_evidence\nFAIL absolute existing path: z5_evidence\nFAIL absolute existing path: index\nFAIL absolute existing path: data\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "WRITEUP_20261228/recompute_writeup.py",
+   "cmd": [
+    "WRITEUP_20261228/recompute_writeup.py"
+   ],
+   "rc": 1,
+   "duration_s": 0.071,
+   "stdout_tail": "1/50; p=1/2199023255552\n[OK] BYP-06   bypass Reacher seed0 两臂+p                  src=PAPER/PAPER_JEPA_ROUND9_20261227.md        val=43/50 vs 27/50; p=897/1048576\n[OK] BYP-07   bypass Cube seed0 两臂+p                     src=PAPER/PAPER_JEPA_ROUND9_20261227.md        val=50/50 vs 33/50; p=1/65536\n[OK] PAPER-SHA-MD 论文 md 未被改动                                 src=./PAPER/PAPER_JEPA_ROUND9_20261227.md      val=66b2479b5e442db962f18b00cdae53b3062eab917ac5ea4cf216c93f8868b3ce\n[OK] PAPER-SHA-PDF 论文 pdf 未被改动                                src=./PAPER/PAPER_JEPA_ROUND9_20261227.pdf     val=a953aa9aeb795d3b8f40e3ab9e4db3c2118ba8bb83cb62c7f1dba8f9fa754f83\n[OK] PAPER-PAGES 论文页数 21                                    src=./PAPER/PAPER_JEPA_ROUND9_20261227.pdf     val=21\n[FAIL] PAPER-VERIFY 论文自检 403/0                                 src=PAPER/verify_paper.json                    val=369/20\n        expected=403/0 detail=\n------------------------------------------------------------------------------\n[OK] STRUCT ## ①\n[OK] STRUCT ## ②\n[OK] STRUCT ## ③\n[OK] STRUCT ## ④\n[OK] STRUCT ## ⑤\n[OK] STRUCT 待修订占位含 E4 定位\n[OK] STRUCT 待修订占位含 中介分析（M2）\n[OK] STRUCT 待修订占位含 可能修订\n[OK] STRUCT PAPER_TODO 存在\n[OK] STRUCT PAPER_TODO 含不动论文声明\n[OK] STRUCT PAPER_TODO 至少 8 节\n[OK] STRUCT 源锚路径全部存在 (0 条唯一)\n[OK] STRUCT 禁语仅出现在否定行\n[OK] STRUCT 未使用『已验证/已落地』声称\n------------------------------------------------------------------------------\nTOTAL checks=93 pass=92 fail=1 | token_missing=0 | struct_fail=0\nCOMPARE 92/93 match\nDECISION 不通过\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "recompute_assets_index.py",
+   "cmd": [
+    "recompute_assets_index.py"
+   ],
+   "rc": 1,
+   "duration_s": 0.038,
+   "stdout_tail": "  COVERAGE-MISSING <HOME>/.hermes/cache/scratch/run_v4/pkg/ORG/CARD_positive.json\n  COVERAGE-MISSING <HOME>/.hermes/cache/scratch/run_v4/pkg/ORG/PREREG_ORG.md\n  COVERAGE-MISSING <HOME>/.hermes/cache/scratch/run_v4/pkg/ORG/SF_BASEURL_TEST.txt\n  COVERAGE-MISSING <HOME>/.hermes/cache/scratch/run_v4/pkg/ORG/SF_CARD.json\n  COVERAGE-MISSING <HOME>/.hermes/cache/scratch/run_v4/pkg/ORG/SF_KEY_INJECT.txt\n  COVERAGE-MISSING <HOME>/.hermes/cache/scratch/run_v4/pkg/ORG/SF_MODELS.json\n  COVERAGE-MISSING <HOME>/.hermes/cache/scratch/run_v4/pkg/ORG/SF_PANEL_RUN.txt\n  COVERAGE-MISSING <HOME>/.hermes/cache/scratch/run_v4/pkg/ORG/SF_PROBE_COMPARE.json\n  COVERAGE-MISSING <HOME>/.hermes/cache/scratch/run_v4/pkg/ORG/SF_PROBE_MAIN.json\n  COVERAGE-MISSING <HOME>/.hermes/cache/scratch/run_v4/pkg/ORG/SF_PROBE_VERIFY.json\n  COVERAGE-MISSING <HOME>/.hermes/cache/scratch/run_v4/pkg/ORG/SF_REPORT.md\n  COVERAGE-MISSING <HOME>/.hermes/cache/scratch/run_v4/pkg/ORG/accept_dog_verify.py\n  COVERAGE-MISSING <HOME>/.hermes/cache/scratch/run_v4/pkg/ORG/dog_default_run1.txt\n  COVERAGE-MISSING <HOME>/.hermes/cache/scratch/run_v4/pkg/ORG/dog_default_run2.txt\n  COVERAGE-MISSING <HOME>/.hermes/cache/scratch/run_v4/pkg/ORG/dog_dryrun_final.txt\n  COVERAGE-MISSING <HOME>/.hermes/cache/scratch/run_v4/pkg/ORG/dog_fault_injection.txt\n  COVERAGE-MISSING <HOME>/.hermes/cache/scratch/run_v4/pkg/ORG/recompute_orch_acceptance.py\n  ... (53 more)\n",
+   "stderr_tail": "",
+   "error": null
+  },
+  {
+   "script": "verify_round9.py",
+   "cmd": [
+    "verify_round9.py"
+   ],
+   "rc": 1,
+   "duration_s": 4.439,
+   "stdout_tail": "7/PC1/tworoom_pc1_B_r1_train0_eval0_n2_results.txt\", \"group\": \"asset_comparison\"}, {\"error\": \"old path status mismatch: upstream/round7/PC1/tworoom_pc1_B_r1_train0_eval0_n2_results.txt.json\", \"group\": \"asset_comparison\"}, {\"error\": \"old path status mismatch: upstream/round7/PC1/verify_checkpoint.ps1\", \"group\": \"asset_comparison\"}, {\"error\": \"old path status mismatch: upstream/round7/PC1/verify_runtime_hashes.ps1\", \"group\": \"asset_comparison\"}, {\"error\": \"old path status mismatch: upstream/round7/PC1_CARD.md\", \"group\": \"asset_comparison\"}, {\"error\": \"old path status mismatch: upstream/train.py\", \"group\": \"asset_comparison\"}, {\"error\": \"physically_deleted_count mismatch\", \"group\": \"asset_comparison\"}, {\"error\": \"previous manifest snapshot missing: ASSETS_ROUND9.prev_z23.json\", \"group\": \"asset_refresh\"}, {\"error\": \"R1 source missing (preregistered): R1/PREREGISTERED_COPY.json\", \"group\": \"readings\"}, {\"error\": \"R2 source missing (preregistered): R2/PREREGISTERED.json\", \"group\": \"readings\"}, {\"error\": \"R2 source missing (preregistered): R2/PREREGISTERED.json\", \"group\": \"readings\"}], \"method\": \"all manifest path/bytes/sha256 recomputed; disk universe reconciled; previous-round9-manifest new/changed/unchanged/disappeared sets recomputed; R1 raw-record recomputation; R2/R4/R5 paired-outcome, exact McNemar, L2 and first-divergence recomputation\", \"previous_task_id\": \"t_4a37bc9d\", \"rc\": 1, \"readings_total\": 9, \"schema\": \"round9-z8-independent-verification-v2\", \"task_id\": \"t_86c4809f\"}\n",
+   "stderr_tail": "",
+   "error": null
+  }
+ ]
+}

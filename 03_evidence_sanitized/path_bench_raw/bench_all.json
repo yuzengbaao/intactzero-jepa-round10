@@ -1,0 +1,148 @@
+{
+ "reps": [
+  2,
+  3
+ ],
+ "results": [
+  {
+   "path": "fast<HOST>",
+   "direction": "VPS-><HOST>",
+   "leg": "scp",
+   "bytes": 12582912,
+   "sec": 5.335,
+   "mbps": 2.249,
+   "timed_out": false,
+   "note": ""
+  },
+  {
+   "path": "fast<HOST>",
+   "direction": "<HOST>->VPS",
+   "leg": "scp",
+   "bytes": 12582912,
+   "sec": 3.301,
+   "mbps": 3.635,
+   "timed_out": false,
+   "note": ""
+  },
+  {
+   "path": "tailscale",
+   "direction": "VPS-><HOST>",
+   "leg": "scp",
+   "bytes": 8847360,
+   "sec": 30.137,
+   "mbps": 0.28,
+   "timed_out": true,
+   "note": ""
+  },
+  {
+   "path": "tailscale",
+   "direction": "<HOST>->VPS",
+   "leg": "scp",
+   "bytes": 3981312,
+   "sec": 30.117,
+   "mbps": 0.126,
+   "timed_out": true,
+   "note": ""
+  },
+  {
+   "path": "netdisk",
+   "direction": "VPS-><HOST>",
+   "leg": "VPS upload leg",
+   "bytes": 12582912,
+   "sec": 4.699,
+   "mbps": 2.554,
+   "timed_out": false,
+   "note": ""
+  },
+  {
+   "path": "netdisk",
+   "direction": "VPS-><HOST>",
+   "leg": "<HOST> download leg",
+   "bytes": 12582912,
+   "sec": 3.927,
+   "mbps": 3.056,
+   "timed_out": false,
+   "note": ""
+  },
+  {
+   "path": "netdisk",
+   "direction": "VPS-><HOST>",
+   "leg": "end-to-end (sum of legs)",
+   "bytes": 12582912,
+   "sec": 8.626,
+   "mbps": 1.391,
+   "timed_out": false,
+   "note": ""
+  },
+  {
+   "path": "fast<HOST>",
+   "direction": "VPS-><HOST>",
+   "leg": "scp",
+   "bytes": 12582912,
+   "sec": 5.304,
+   "mbps": 2.262,
+   "timed_out": false,
+   "note": ""
+  },
+  {
+   "path": "fast<HOST>",
+   "direction": "<HOST>->VPS",
+   "leg": "scp",
+   "bytes": 12582912,
+   "sec": 3.139,
+   "mbps": 3.823,
+   "timed_out": false,
+   "note": ""
+  },
+  {
+   "path": "tailscale",
+   "direction": "VPS-><HOST>",
+   "leg": "scp",
+   "bytes": 8716288,
+   "sec": 30.077,
+   "mbps": 0.276,
+   "timed_out": true,
+   "note": ""
+  },
+  {
+   "path": "tailscale",
+   "direction": "<HOST>->VPS",
+   "leg": "scp",
+   "bytes": 4374528,
+   "sec": 30.101,
+   "mbps": 0.139,
+   "timed_out": true,
+   "note": ""
+  },
+  {
+   "path": "netdisk",
+   "direction": "VPS-><HOST>",
+   "leg": "VPS upload leg",
+   "bytes": 12582912,
+   "sec": 4.708,
+   "mbps": 2.549,
+   "timed_out": false,
+   "note": ""
+  },
+  {
+   "path": "netdisk",
+   "direction": "VPS-><HOST>",
+   "leg": "<HOST> download leg",
+   "bytes": 12582912,
+   "sec": 4.855,
+   "mbps": 2.472,
+   "timed_out": false,
+   "note": ""
+  },
+  {
+   "path": "netdisk",
+   "direction": "VPS-><HOST>",
+   "leg": "end-to-end (sum of legs)",
+   "bytes": 12582912,
+   "sec": 9.563,
+   "mbps": 1.255,
+   "timed_out": false,
+   "note": ""
+  }
+ ]
+}

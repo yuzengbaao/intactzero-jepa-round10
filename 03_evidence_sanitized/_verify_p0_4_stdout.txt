@@ -1,0 +1,8 @@
+FAIL P10 Task D 15/16 probe_cannot_resolve | n=0/0
+FAIL artifact exists: patch P0-4_repro.md | <HOME>/work/intactzero-full-20261225/round9/PAPER_RULES/patches/P0-4_repro.md
+FAIL artifact exists: round9_code.tar.gz | <HOME>/work/intactzero-full-20261225/round9/round9_code.tar.gz
+FAIL artifact exists: round9_code.sha256 | <HOME>/work/intactzero-full-20261225/round9/round9_code.sha256
+FAIL README referenced source paths exist | missing=['P5B/P5C/P7/P8/P11', 'P6/P9/P10/E1/G2/E2/M2', 'P9/P10', 'R1_recompute/recompute.json', 'R2/R4/R5/R6/R7/R8', 'R9_2/3/4', 'V1/V1']
+
+P0_4_VERIFY_CHECKS=50 FAILED=5
+P0_4_VERIFY_RC=1
