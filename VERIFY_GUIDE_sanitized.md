@@ -3,6 +3,7 @@
 > 仓库：`https://github.com/yuzengbaao/intactzero-jepa-round10`
 > 运行环境：`/usr/bin/python3.10`、CPU（`CUDA_VISIBLE_DEVICES=""`）、干净目录（`git archive HEAD` 解出）
 > 复算时点：2027-01-01 ｜ 本文件记录的命令均在干净目录**原样跑过**，真实输出贴在下方。
+> 复核：2027-01-01 11:15 对第四版论文（`PAPER_ROUND10_REWRITE_v4.*`）重跑全部命令，输出已按本轮实测更新。
 > 输出里本机绝对路径/主机名按 `PATH_MAP.md` 规则置换为占位符；其余逐字未改。
 > 判据、阈值、读数与交付根 `VERIFY_GUIDE.md` 一致（阈值未动）。
 
@@ -79,8 +80,8 @@ cp "$R/02_repro_pkg/manifest.json" /tmp/iz_unpack/REPRO_PKG/manifest.json   # P1
 REPRO_PKG
 4000
 ========================================================================
-verify_package.py  pkg=<HOME>/.hermes/cache/scratch/cleanverify_20270101/unpack/REPRO_PKG
-tar=<HOME>/.hermes/cache/scratch/cleanverify_20270101/repo/02_repro_pkg/REPRO_PKG.tar.gz
+verify_package.py  pkg=/tmp/iz_unpack/REPRO_PKG
+tar=<HOME>/.hermes/cache/scratch/repo_v4/02_repro_pkg/REPRO_PKG.tar.gz
 ========================================================================
 [P1] 完整性  PASS
 [P2] 可跑性  PASS
@@ -98,7 +99,7 @@ RC=0
 ```
 overall PASS exit 0
 P1 PASS manifest_files 4000 checked 4000
-P2 PASS entry run_all.py run_rc 0 dur 9.079 import_problems 0
+P2 PASS entry run_all.py run_rc 0 dur 4.313 import_problems 0
 P3 PASS scanned 1232 hits 0 skipped_bin 2769
 P4 PASS tar_sha 0703c770f43a12f2
 P5 PASS bytes 26211
@@ -117,29 +118,29 @@ P4 tar sha 与 manifest 一致、P5 `FAILURES.md` 存在且非空（26,211 B）�
 
 ```bash
 /usr/bin/python3.10 "$R/04_verify_portable/recompute_structure.py" \
-  --md "$R/01_paper/PAPER_ROUND10_REWRITE_v3.md" \
+  --md "$R/01_paper/PAPER_ROUND10_REWRITE_v4.md" \
   --json-out /tmp/iz_recompute.json; echo "RC=$?"
 ```
 
 **真实输出**
 
 ```
-md: <HOME>/.hermes/cache/scratch/cleanverify_20270101/repo/01_paper/PAPER_ROUND10_REWRITE_v3.md
+md: <HOME>/.hermes/cache/scratch/repo_v4/01_paper/PAPER_ROUND10_REWRITE_v4.md
 baseline body_cjk=19723 -> limit=11833
   h2_count               value=13       INFO
-  h3_count               value=16       INFO
-  results_subsections    value=8        PASS (thr <= 8)
+  h3_count               value=15       INFO
+  results_subsections    value=7        PASS (thr <= 8)
   table_rows             value=74       PASS (thr <= 120)
-  body_cjk               value=7461     PASS (thr <= 11833)
+  body_cjk               value=7960     PASS (thr <= 11833)
   images                 value=1        PASS (thr >= 1)
-  abstract_cjk           value=260      PASS (thr <= 300)
+  abstract_cjk           value=285      PASS (thr <= 300)
   leak_hits              value=0        PASS (thr == 0)
 overall_pass=True exit_code=0
 RC=0
 ```
 
 判据：`overall_pass=True`、`RC=0`，六项有阈值量逐项与交付根 `VERIFY_GUIDE.md §1` 一致
-（8 / 74 / 7461 / 1 / 260 / 0）；基线 `19723 → limit 11833` 一致。
+（7 / 74 / 7960 / 1 / 285 / 0）；基线 `19723 → limit 11833` 一致。
 
 ## §4 发布索引 / 指纹自校验
 
